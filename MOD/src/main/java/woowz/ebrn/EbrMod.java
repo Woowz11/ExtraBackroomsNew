@@ -13,6 +13,9 @@
  */
 package woowz.ebrn;
 
+import woowz.ebrn.init.EbrModItems;
+import woowz.ebrn.init.EbrModBlocks;
+
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
 
@@ -46,6 +49,9 @@ public class EbrMod {
 	public EbrMod() {
 		MinecraftForge.EVENT_BUS.register(this);
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+
+		EbrModBlocks.REGISTRY.register(bus);
+		EbrModItems.REGISTRY.register(bus);
 
 	}
 

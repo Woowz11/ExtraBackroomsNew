@@ -27,7 +27,7 @@ public class InstallProcedure {
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_DOMOBLOOT).set(false, world.getServer());
 		if (world instanceof ServerLevel _level)
 			_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
-					"kill @e[type!=player]");
+					"/kill @e[type=!minecraft:player]");
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_DOMOBLOOT).set(true, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_DOMOBSPAWNING).set(false, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_ANNOUNCE_ADVANCEMENTS).set(false, world.getServer());
