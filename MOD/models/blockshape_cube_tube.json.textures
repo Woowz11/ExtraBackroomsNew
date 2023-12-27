@@ -1,0 +1,18 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "wallpaper",
+        "2": "wallpaper"
+      },
+      "name": "default"
+    },
+    "smooth": {
+      "map": {
+        "1": "wallpaper3",
+        "2": "wallpaper3"
+      },
+      "name": "smooth"
+    }
+  }
+}

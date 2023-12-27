@@ -1,0 +1,9 @@
+{
+  "parent": "block/template_glass_pane_side",
+  "textures": {
+    "particle": "ebr:block/invisible",
+    "edge": "ebr:block/wallpaper3",
+    "pane": "ebr:block/wallpaper3"
+  },
+  "render_type": "solid"
+}

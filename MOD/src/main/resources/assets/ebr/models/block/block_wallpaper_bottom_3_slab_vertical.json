@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/blockshape_slab_vertical",
+  "textures": {
+    "all": "ebr:block/wallpaper_bottom2",
+    "particle": "ebr:block/invisible",
+    "1": "ebr:block/wallpaper_bottom2",
+    "2": "ebr:block/wallpaper"
+  },
+  "render_type": "solid"
+}

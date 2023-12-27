@@ -1,0 +1,9 @@
+{
+  "parent": "block/template_glass_pane_side_alt",
+  "textures": {
+    "particle": "ebr:block/invisible",
+    "edge": "ebr:block/wallpaper",
+    "pane": "ebr:block/wallpaper_bottom2"
+  },
+  "render_type": "solid"
+}

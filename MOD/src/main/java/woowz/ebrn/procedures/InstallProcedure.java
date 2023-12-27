@@ -39,7 +39,7 @@ public class InstallProcedure {
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_MOBGRIEFING).set(false, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_MAX_ENTITY_CRAMMING).set(0, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_NATURAL_REGENERATION).set(false, world.getServer());
-		world.getLevelData().getGameRules().getRule(GameRules.RULE_RANDOMTICKING).set(64, world.getServer());
+		world.getLevelData().getGameRules().getRule(GameRules.RULE_RANDOMTICKING).set((int) (BoolArgumentType.getBool(arguments, "build") ? 0 : 64), world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_REDUCEDDEBUGINFO).set((BoolArgumentType.getBool(arguments, "public")), world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_SHOWDEATHMESSAGES).set((!BoolArgumentType.getBool(arguments, "public")), world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_SPAWN_RADIUS).set(0, world.getServer());

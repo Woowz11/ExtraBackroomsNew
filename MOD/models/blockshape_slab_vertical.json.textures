@@ -1,0 +1,39 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "wallpaper",
+        "2": "wallpaper"
+      },
+      "name": "default"
+    },
+    "bottom": {
+      "map": {
+        "1": "wallpaper_bottom2",
+        "2": "wallpaper"
+      },
+      "name": "bottom"
+    },
+    "smooth": {
+      "map": {
+        "1": "wallpaper3",
+        "2": "wallpaper3"
+      },
+      "name": "smooth"
+    },
+    "points": {
+      "map": {
+        "1": "wallpaper1",
+        "2": "wallpaper1"
+      },
+      "name": "points"
+    },
+    "points_bottom": {
+      "map": {
+        "1": "wallpaper1_bottom",
+        "2": "wallpaper1"
+      },
+      "name": "points_bottom"
+    }
+  }
+}

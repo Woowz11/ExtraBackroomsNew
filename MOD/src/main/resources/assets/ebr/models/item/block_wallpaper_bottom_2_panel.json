@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ebr:block/wallpaper_bottom2"
+  },
+  "render_type": "solid"
+}

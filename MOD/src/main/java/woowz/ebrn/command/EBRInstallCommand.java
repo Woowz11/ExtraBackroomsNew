@@ -22,7 +22,7 @@ import com.mojang.brigadier.arguments.BoolArgumentType;
 public class EBRInstallCommand {
 	@SubscribeEvent
 	public static void registerCommand(RegisterCommandsEvent event) {
-		event.getDispatcher().register(Commands.literal("ebr_install").requires(s -> s.hasPermission(4)).then(Commands.argument("public", BoolArgumentType.bool()).executes(arguments -> {
+		event.getDispatcher().register(Commands.literal("ebr_install").requires(s -> s.hasPermission(4)).then(Commands.argument("public", BoolArgumentType.bool()).then(Commands.argument("build", BoolArgumentType.bool()).executes(arguments -> {
 			Level world = arguments.getSource().getUnsidedLevel();
 			double x = arguments.getSource().getPosition().x();
 			double y = arguments.getSource().getPosition().y();
@@ -36,6 +36,6 @@ public class EBRInstallCommand {
 
 			InstallProcedure.execute(world, x, y, z, arguments, entity);
 			return 0;
-		})));
+		}))));
 	}
 }
