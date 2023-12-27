@@ -1,0 +1,15 @@
+MOD/.gradle
+MOD/.mcreator
+MOD/.settings
+MOD/build
+MOD/gradle
+MOD/run
+MOD/.classpath
+MOD/.project
+MOD/build.gradle
+MOD/gradle.properties
+MOD/gradlew
+MOD/gradlew.bat
+MOD/mcreator.gradle
+MOD/settings.gradle
+MOD/src/test

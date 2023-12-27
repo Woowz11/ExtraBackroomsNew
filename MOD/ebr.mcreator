@@ -1,0 +1,123 @@
+{
+  "mod_elements": [
+    {
+      "name": "EBRInstall",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ebr_install",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/command/EBRInstallCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "Install",
+      "type": "procedure",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "install",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/InstallProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Base"
+    },
+    {
+      "name": "InstallWarning",
+      "type": "procedure",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "install_warning",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/InstallWarningProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Base"
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "Installed",
+      "type": "logic",
+      "scope": "map",
+      "value": "false"
+    }
+  ],
+  "sound_elements": [],
+  "language_map": {
+    "en_us": {}
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Commands",
+        "children": []
+      },
+      {
+        "name": "Base",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "ebr",
+    "modName": "ExtraBackroomsNew",
+    "version": "0.0.1",
+    "author": "Woowz11",
+    "license": "Custom license",
+    "disableForgeVersionCheck": true,
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.19.4",
+    "modElementsPackage": "woowz.ebrn",
+    "lockBaseModFiles": false
+  },
+  "mcreatorVersion": 202300451615
+}
