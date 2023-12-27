@@ -4,11 +4,12 @@ license="Custom license"
 
 [[mods]]
 modId="ebr"
-version="0.0.2"
+version="2.1"
 displayName="ExtraBackroomsNew"
 displayURL="https://mcreator.net"
 credits="Created using mod maker MCreator - https://mcreator.net/about"
 authors="Woowz11"
+description="Special for ExtraBackrooms Server"
 
 [[dependencies.ebr]]
     modId="minecraft"

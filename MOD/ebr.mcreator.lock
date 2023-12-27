@@ -1,0 +1,1017 @@
+{
+  "mod_elements": [
+    {
+      "name": "EBRInstall",
+      "type": "command",
+      "sortid": 26,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ebr_install",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/command/EBRInstallCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "Install",
+      "type": "procedure",
+      "sortid": 27,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "install",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/InstallProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Base"
+    },
+    {
+      "name": "InstallWarning",
+      "type": "procedure",
+      "sortid": 28,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "install_warning",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/InstallWarningProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Base"
+    },
+    {
+      "name": "EBRDarkness",
+      "type": "dimension",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ebr_darkness",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ebr/dimension_type/ebr_darkness.json",
+          "src/main/resources/data/ebr/dimension/ebr_darkness.json",
+          "src/main/java/woowz/ebrn/world/dimension/EBRDarknessDimension.java"
+        ]
+      },
+      "path": "~/Dimensions"
+    },
+    {
+      "name": "EBRSwitch",
+      "type": "command",
+      "sortid": 29,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ebr_switch",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/command/EBRSwitchCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "CommandSwitchDimension",
+      "type": "procedure",
+      "sortid": 30,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_switch_dimension",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/CommandSwitchDimensionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Base"
+    },
+    {
+      "name": "SkyRender1",
+      "type": "procedure",
+      "sortid": 31,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sky_render_1",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/SkyRender1Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "dimension",
+            "type": "dimensiontype"
+          }
+        ]
+      },
+      "path": "~/Base/Render/Sky"
+    },
+    {
+      "name": "Backrooms",
+      "type": "biome",
+      "sortid": 32,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "backrooms",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ebr/worldgen/biome/backrooms.json",
+          "src/main/resources/data/ebr/worldgen/configured_feature/backrooms_tree.json",
+          "src/main/resources/data/ebr/worldgen/placed_feature/backrooms_tree.json"
+        ]
+      },
+      "path": "~/Dimensions/Biomes"
+    },
+    {
+      "name": "EBRTestCatergory",
+      "type": "tab",
+      "sortid": 33,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ebr_test_catergory",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "BlockConcrete",
+      "type": "block",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_concrete",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_concrete.json",
+          "src/main/resources/assets/ebr/blockstates/block_concrete.json",
+          "src/main/resources/assets/ebr/models/block/block_concrete.json",
+          "src/main/java/woowz/ebrn/block/BlockConcreteBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockConcreteSlab",
+      "type": "block",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_concrete_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_concrete_slab_full.json",
+          "src/main/java/woowz/ebrn/block/BlockConcreteSlabBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_concrete_slab_top.json",
+          "src/main/resources/assets/ebr/blockstates/block_concrete_slab.json",
+          "src/main/resources/assets/ebr/models/block/block_concrete_slab.json",
+          "src/main/resources/assets/ebr/models/item/block_concrete_slab.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockConcreteStairs",
+      "type": "block",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_concrete_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_concrete_stairs_outer.json",
+          "src/main/resources/assets/ebr/models/block/block_concrete_stairs.json",
+          "src/main/resources/assets/ebr/models/item/block_concrete_stairs.json",
+          "src/main/resources/assets/ebr/models/block/block_concrete_stairs_inner.json",
+          "src/main/java/woowz/ebrn/block/BlockConcreteStairsBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_concrete_stairs.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper",
+      "type": "block",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaperBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper1",
+      "type": "block",
+      "sortid": 12,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_1.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper1Block.java",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_1.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_1.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper2",
+      "type": "block",
+      "sortid": 11,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_2.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_2.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_2.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper2Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper3",
+      "type": "block",
+      "sortid": 16,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_3.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_3.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper3Block.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaperBottom",
+      "type": "block",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_bottom",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_bottom.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaperBottomBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_bottom.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_bottom.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper1Bottom",
+      "type": "block",
+      "sortid": 13,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_1_bottom",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_1_bottom.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_1_bottom.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper1BottomBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_1_bottom.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper3Bottom",
+      "type": "block",
+      "sortid": 17,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_3_bottom",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockWallpaper3BottomBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3_bottom.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_3_bottom.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_3_bottom.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaperBottom1",
+      "type": "block",
+      "sortid": 9,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_bottom_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_bottom_1.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_bottom_1.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_bottom_1.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaperBottom1Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaperBottom2",
+      "type": "block",
+      "sortid": 10,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_bottom_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_bottom_2.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_bottom_2.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_bottom_2.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaperBottom2Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper1Bottom1",
+      "type": "block",
+      "sortid": 14,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_1_bottom_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_1_bottom_1.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_1_bottom_1.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_1_bottom_1.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper1Bottom1Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper1Bottom2",
+      "type": "block",
+      "sortid": 15,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_1_bottom_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_1_bottom_2.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper1Bottom2Block.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_1_bottom_2.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_1_bottom_2.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper3Bottom1",
+      "type": "block",
+      "sortid": 18,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_3_bottom_1",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockWallpaper3Bottom1Block.java",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_3_bottom_1.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_3_bottom_1.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3_bottom_1.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper3Bottom2",
+      "type": "block",
+      "sortid": 19,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_3_bottom_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3_bottom_2.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_3_bottom_2.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper3Bottom2Block.java",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_3_bottom_2.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper4",
+      "type": "block",
+      "sortid": 20,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_4",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockWallpaper4Block.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_4.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_4.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_4.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper5",
+      "type": "block",
+      "sortid": 21,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_5",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_5.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_5.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_5.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper5Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper6",
+      "type": "block",
+      "sortid": 22,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_6",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_6.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_6.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_6.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper6Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper7",
+      "type": "block",
+      "sortid": 23,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_7",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_7.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_7.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper7Block.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_7.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockBlack",
+      "type": "block",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_black",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_black.json",
+          "src/main/java/woowz/ebrn/block/BlockBlackBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_black.json",
+          "src/main/resources/assets/ebr/models/block/block_black.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWhite",
+      "type": "block",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_white",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockWhiteBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_white.json",
+          "src/main/resources/assets/ebr/models/item/block_white.json",
+          "src/main/resources/assets/ebr/blockstates/block_white.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCarpet",
+      "type": "block",
+      "sortid": 24,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_carpet",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_carpet.json",
+          "src/main/resources/assets/ebr/models/block/block_carpet.json",
+          "src/main/java/woowz/ebrn/block/BlockCarpetBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_carpet.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCeiling",
+      "type": "block",
+      "sortid": 25,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_ceiling",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_ceiling.json",
+          "src/main/java/woowz/ebrn/block/BlockCeilingBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_ceiling.json",
+          "src/main/resources/assets/ebr/models/block/block_ceiling.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCarpet1",
+      "type": "block",
+      "sortid": 34,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_carpet_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_carpet_1.json",
+          "src/main/java/woowz/ebrn/block/BlockCarpet1Block.java",
+          "src/main/resources/assets/ebr/models/block/block_carpet_1.json",
+          "src/main/resources/assets/ebr/models/item/block_carpet_1.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCarpet2",
+      "type": "block",
+      "sortid": 35,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_carpet_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_carpet_2.json",
+          "src/main/java/woowz/ebrn/block/BlockCarpet2Block.java",
+          "src/main/resources/assets/ebr/models/item/block_carpet_2.json",
+          "src/main/resources/assets/ebr/blockstates/block_carpet_2.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCarpet3",
+      "type": "block",
+      "sortid": 36,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_carpet_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_carpet_3.json",
+          "src/main/resources/assets/ebr/models/block/block_carpet_3.json",
+          "src/main/resources/assets/ebr/blockstates/block_carpet_3.json",
+          "src/main/java/woowz/ebrn/block/BlockCarpet3Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper8",
+      "type": "block",
+      "sortid": 37,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_8",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_8.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_8.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper8Block.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_8.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper9",
+      "type": "block",
+      "sortid": 38,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_9",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_9.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper9Block.java",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_9.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_9.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper8Bottom",
+      "type": "block",
+      "sortid": 39,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_8_bottom",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_8_bottom.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_8_bottom.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_8_bottom.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper8BottomBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper9Bottom",
+      "type": "block",
+      "sortid": 40,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_9_bottom",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_9_bottom.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_9_bottom.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_9_bottom.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper9BottomBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCeilingLamp",
+      "type": "block",
+      "sortid": 41,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_ceiling_lamp",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_ceiling_lamp.json",
+          "src/main/resources/assets/ebr/models/block/block_ceiling_lamp.json",
+          "src/main/resources/assets/ebr/models/item/block_ceiling_lamp.json",
+          "src/main/java/woowz/ebrn/block/BlockCeilingLampBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCeilingLampOff",
+      "type": "block",
+      "sortid": 42,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_ceiling_lamp_off",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_ceiling_lamp_off.json",
+          "src/main/java/woowz/ebrn/block/BlockCeilingLampOffBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_ceiling_lamp_off.json",
+          "src/main/resources/assets/ebr/models/block/block_ceiling_lamp_off.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaperSlab",
+      "type": "block",
+      "sortid": 43,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_slab_top.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaperSlabBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_slab.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_slab.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_slab.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_slab_full.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaperStairs",
+      "type": "block",
+      "sortid": 44,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_stairs_inner.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_stairs_outer.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaperStairsBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_stairs.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_stairs.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_stairs.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper3Slab",
+      "type": "block",
+      "sortid": 45,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_3_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3_slab_full.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3_slab_top.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_3_slab.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3_slab.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper3SlabBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_3_slab.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper3Stairs",
+      "type": "block",
+      "sortid": 46,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_3_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3_stairs_inner.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_3_stairs.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_3_stairs.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3_stairs.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3_stairs_outer.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper3StairsBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCeilingLampGlitching",
+      "type": "block",
+      "sortid": 47,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_ceiling_lamp_glitching",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_ceiling_lamp_glitching.json",
+          "src/main/java/woowz/ebrn/block/BlockCeilingLampGlitchingBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_ceiling_lamp_glitching.json",
+          "src/main/resources/assets/ebr/models/block/block_ceiling_lamp_glitching.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCeilingLampGlitchingOff",
+      "type": "block",
+      "sortid": 48,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_ceiling_lamp_glitching_off",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_ceiling_lamp_glitching_off.json",
+          "src/main/resources/assets/ebr/models/item/block_ceiling_lamp_glitching_off.json",
+          "src/main/resources/assets/ebr/models/block/block_ceiling_lamp_glitching_off.json",
+          "src/main/java/woowz/ebrn/block/BlockCeilingLampGlitchingOffBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCeilingLampGlitchingProcedure",
+      "type": "procedure",
+      "sortid": 49,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_ceiling_lamp_glitching_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/BlockCeilingLampGlitchingProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Blocks/Procedures"
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "Installed",
+      "type": "logic",
+      "scope": "map",
+      "value": "false"
+    }
+  ],
+  "sound_elements": [],
+  "language_map": {
+    "en_us": {
+      "block.ebr.block_wallpaper_5": "Обои (бледные)",
+      "block.ebr.block_wallpaper_6": "Обои (тёмные, пустые)",
+      "block.ebr.block_wallpaper_7": "Обои (тёмные)",
+      "block.ebr.block_wallpaper_8": "Обои (серые)",
+      "block.ebr.block_wallpaper_1": "Обои (в горошек)",
+      "block.ebr.block_wallpaper_bottom": "Обои (навесной плинтус)",
+      "block.ebr.block_wallpaper_3_stairs": "Обои (пустые) (ступеньки)",
+      "block.ebr.block_wallpaper_2": "Обои (линии)",
+      "block.ebr.block_wallpaper_3": "Обои (пустые)",
+      "block.ebr.block_ceiling_lamp_glitching_off": "Потолочная лампа (мигающая) (выключенная)",
+      "block.ebr.block_wallpaper_4": "Обои (бледные, пустые)",
+      "block.ebr.block_wallpaper_slab": "Обои (плита)",
+      "block.ebr.block_ceiling_lamp_glitching": "Потолочная лампа (мигающая)",
+      "item_group.ebr.ebr_test_catergory": "EBR",
+      "block.ebr.block_wallpaper_3_slab": "Обои (пустые) (плита)",
+      "block.ebr.block_wallpaper_3_bottom_2": "Обои (пустые) (плинтус)",
+      "block.ebr.block_wallpaper_3_bottom_1": "Обои (пустые) (белый плинтус)",
+      "block.ebr.block_carpet_1": "Ковёр (яркий)",
+      "block.ebr.block_wallpaper_9_bottom": "Обои (серые, пустые) (плинтус)",
+      "block.ebr.block_carpet_3": "Ковёр (бледный)",
+      "block.ebr.block_wallpaper_8_bottom": "Обои (серые) (плинтус)",
+      "block.ebr.block_wallpaper_3_bottom": "Обои (пустые) (навесной плинтус)",
+      "block.ebr.block_wallpaper_1_bottom": "Обои (в горошек) (навесной плинтус)",
+      "block.ebr.block_carpet_2": "Ковёр (тёмный)",
+      "block.ebr.block_wallpaper_9": "Обои (серые, пустые)",
+      "block.ebr.block_carpet": "Ковёр",
+      "block.ebr.block_wallpaper_stairs": "Обои (ступеньки)",
+      "block.ebr.block_ceiling_lamp": "Потолочная лампа",
+      "block.ebr.block_wallpaper_1_bottom_1": "Обои (в горошек) (белый плинтус)",
+      "block.ebr.block_wallpaper_1_bottom_2": "Обои (в горошек) (плинтус)",
+      "block.ebr.block_ceiling": "Потолок",
+      "block.ebr.block_wallpaper": "Обои",
+      "block.ebr.block_concrete_slab": "Бетон (плита)",
+      "biome.ebr.backrooms": "Backrooms",
+      "block.ebr.block_white": "Белый",
+      "block.ebr.block_wallpaper_bottom_1": "Обои (белый плинтус)",
+      "block.ebr.block_concrete": "Бетон",
+      "block.ebr.block_wallpaper_bottom_2": "Обои (плинтус)",
+      "block.ebr.block_ceiling_lamp_off": "Потолочная лампа (выключенная)",
+      "block.ebr.block_concrete_stairs": "Бетон (ступеньки)",
+      "block.ebr.block_black": "Чёрный"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Commands",
+        "children": []
+      },
+      {
+        "name": "Base",
+        "children": [
+          {
+            "name": "Render",
+            "children": [
+              {
+                "name": "Sky",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dimensions",
+        "children": [
+          {
+            "name": "Biomes",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Blocks",
+        "children": [
+          {
+            "name": "Procedures",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Items",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "ebr",
+    "modName": "ExtraBackroomsNew",
+    "version": "2.1",
+    "description": "Special for ExtraBackrooms Server",
+    "author": "Woowz11",
+    "websiteURL": "https://mcreator.net",
+    "license": "Custom license",
+    "disableForgeVersionCheck": true,
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.19.4",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "woowz.ebrn",
+    "lockBaseModFiles": false
+  },
+  "mcreatorVersion": 202300451615
+}

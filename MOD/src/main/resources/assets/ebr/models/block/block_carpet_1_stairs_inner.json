@@ -1,0 +1,10 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "ebr:block/invisible",
+    "bottom": "ebr:block/carpet1",
+    "top": "ebr:block/carpet1",
+    "side": "ebr:block/carpet1"
+  },
+  "render_type": "solid"
+}
