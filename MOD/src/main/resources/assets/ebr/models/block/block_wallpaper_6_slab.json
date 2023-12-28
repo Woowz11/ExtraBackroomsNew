@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "ebr:block/invisible",
+    "bottom": "ebr:block/wallpaper6",
+    "top": "ebr:block/wallpaper6",
+    "side": "ebr:block/wallpaper6"
+  },
+  "render_type": "solid"
+}

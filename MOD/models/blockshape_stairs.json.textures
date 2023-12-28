@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "carpet",
+        "1": "wallpaper",
+        "2": "wallpaper_carpet_stairs"
+      },
+      "name": "default"
+    }
+  }
+}

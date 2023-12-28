@@ -42,7 +42,7 @@ ao:true
 prioritizeChunkUpdates:2
 biomeBlendRadius:2
 renderClouds:"false"
-resourcePacks:["vanilla","mod_resources"]
+resourcePacks:["vanilla","mod_resources","file/ExtraBackrooms TexturePack"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:ru_ru
@@ -53,7 +53,7 @@ chatLineSpacing:0.0
 textBackgroundOpacity:0.5
 backgroundForChatOnly:true
 hideServerAddress:false
-advancedItemTooltips:false
+advancedItemTooltips:true
 pauseOnLostFocus:true
 overrideWidth:0
 overrideHeight:0
@@ -75,7 +75,7 @@ glDebugVerbosity:1
 skipMultiplayerWarning:false
 skipRealms32bitWarning:false
 hideMatchedNames:true
-joinedFirstServer:false
+joinedFirstServer:true
 hideBundleTutorial:false
 syncChunkWrites:true
 showAutosaveIndicator:false
@@ -130,7 +130,7 @@ key_key.voice_chat_group:key.keyboard.g
 key_key.voice_chat_toggle_recording:key.keyboard.unknown
 key_key.voice_chat_adjust_volumes:key.keyboard.unknown
 key_key.prone:key.keyboard.unknown
-key_key.prone.toggle:key.keyboard.unknown
+key_key.prone.toggle:key.keyboard.c
 key_key.firstperson.toggle:key.keyboard.unknown
 soundCategory_master:1.0
 soundCategory_music:0.0

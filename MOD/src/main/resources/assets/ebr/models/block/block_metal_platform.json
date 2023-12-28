@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_rustplatform",
+  "textures": {
+    "all": "ebr:block/model_rustplatform",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/model_rustplatform"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "ebr:custom/blockshape_stairs",
+  "textures": {
+    "all": "ebr:block/wallpaper_carpet_stairs",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/carpet",
+    "1": "ebr:block/wallpaper",
+    "2": "ebr:block/wallpaper_carpet_stairs"
+  },
+  "render_type": "solid"
+}

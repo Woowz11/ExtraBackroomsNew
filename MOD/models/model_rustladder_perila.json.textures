@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "model_rustladder"
+      },
+      "name": "default"
+    },
+    "clear": {
+      "map": {
+        "0": "model_rustladder1"
+      },
+      "name": "clear"
+    }
+  }
+}

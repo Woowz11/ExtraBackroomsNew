@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_window_middle"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_window_middle",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_window_middle",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_window_middle",
+      "y": 270
+    }
+  }
+}

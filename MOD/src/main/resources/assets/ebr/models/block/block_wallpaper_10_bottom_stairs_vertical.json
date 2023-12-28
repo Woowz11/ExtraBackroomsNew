@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/blockshape_stairs_vertical",
+  "textures": {
+    "all": "ebr:block/wallpaper10_bottom2",
+    "particle": "ebr:block/invisible",
+    "1": "ebr:block/wallpaper10_bottom2",
+    "2": "ebr:block/wallpaper10"
+  },
+  "render_type": "solid"
+}

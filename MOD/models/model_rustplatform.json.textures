@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "model_rustplatform"
+      },
+      "name": "default"
+    },
+    "clear": {
+      "map": {
+        "0": "model_rustplatform1"
+      },
+      "name": "clear"
+    }
+  }
+}

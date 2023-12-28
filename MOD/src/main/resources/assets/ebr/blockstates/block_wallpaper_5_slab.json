@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ebr:block/block_wallpaper_5_slab"
+    },
+    "type=top": {
+      "model": "ebr:block/block_wallpaper_5_slab_top"
+    },
+    "type=double": {
+      "model": "ebr:block/block_wallpaper_5_slab_full"
+    }
+  }
+}

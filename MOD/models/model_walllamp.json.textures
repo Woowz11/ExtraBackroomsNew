@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "model_walllamp"
+      },
+      "name": "default"
+    },
+    "old": {
+      "map": {
+        "0": "model_walllamp1"
+      },
+      "name": "old"
+    }
+  }
+}

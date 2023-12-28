@@ -39,7 +39,7 @@ public class InstallProcedure {
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_MOBGRIEFING).set(false, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_MAX_ENTITY_CRAMMING).set(0, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_NATURAL_REGENERATION).set(false, world.getServer());
-		world.getLevelData().getGameRules().getRule(GameRules.RULE_RANDOMTICKING).set((int) (BoolArgumentType.getBool(arguments, "build") ? 0 : 64), world.getServer());
+		world.getLevelData().getGameRules().getRule(GameRules.RULE_RANDOMTICKING).set((int) (BoolArgumentType.getBool(arguments, "build") ? 0 : 128), world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_REDUCEDDEBUGINFO).set((BoolArgumentType.getBool(arguments, "public")), world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_SHOWDEATHMESSAGES).set((!BoolArgumentType.getBool(arguments, "public")), world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_SPAWN_RADIUS).set(0, world.getServer());
@@ -52,7 +52,7 @@ public class InstallProcedure {
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_DO_VINES_SPREAD).set(false, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_DO_WARDEN_SPAWNING).set(false, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_LAVA_SOURCE_CONVERSION).set(false, world.getServer());
-		world.getLevelData().getGameRules().getRule(GameRules.RULE_COMMAND_MODIFICATION_BLOCK_LIMIT).set(64000, world.getServer());
+		world.getLevelData().getGameRules().getRule(GameRules.RULE_COMMAND_MODIFICATION_BLOCK_LIMIT).set((int) (BoolArgumentType.getBool(arguments, "build") ? 2000000 : 64000), world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_SNOW_ACCUMULATION_HEIGHT).set(0, world.getServer());
 		if (world instanceof ServerLevel _level)
 			_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(), "difficulty hard");

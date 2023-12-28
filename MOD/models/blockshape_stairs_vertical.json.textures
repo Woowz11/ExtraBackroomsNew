@@ -13,6 +13,20 @@
         "2": "wallpaper3"
       },
       "name": "smooth"
+    },
+    "blue": {
+      "map": {
+        "1": "wallpaper10",
+        "2": "wallpaper10"
+      },
+      "name": "blue"
+    },
+    "blue_bottom": {
+      "map": {
+        "1": "wallpaper10_bottom2",
+        "2": "wallpaper10"
+      },
+      "name": "blue_bottom"
     }
   }
 }
