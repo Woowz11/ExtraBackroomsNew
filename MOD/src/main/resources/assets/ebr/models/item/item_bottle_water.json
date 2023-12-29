@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_bottle",
+  "textures": {
+    "0": "ebr:block/bottle_water",
+    "particle": "ebr:item/bottle_water"
+  }
+}

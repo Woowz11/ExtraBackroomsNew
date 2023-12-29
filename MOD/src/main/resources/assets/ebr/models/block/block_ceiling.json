@@ -1,8 +1,9 @@
 {
-  "parent": "block/cube_all",
+  "parent": "ebr:custom/model_ceiling",
   "textures": {
     "all": "ebr:block/ceiling",
-    "particle": "ebr:block/invisible"
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/ceiling"
   },
   "render_type": "solid"
 }

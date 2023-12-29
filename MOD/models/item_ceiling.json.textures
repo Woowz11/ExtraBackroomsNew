@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "ceiling"
+      },
+      "name": "default"
+    },
+    "default_inverse": {
+      "map": {
+        "0": "ceiling1"
+      },
+      "name": "default_inverse"
+    }
+  }
+}

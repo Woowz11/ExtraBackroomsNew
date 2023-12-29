@@ -4,6 +4,23 @@
  */
 package woowz.ebrn.init;
 
+import woowz.ebrn.item.ItemCeilingItem;
+import woowz.ebrn.item.ItemCeiling1Item;
+import woowz.ebrn.item.ItemBottleWaterItem;
+import woowz.ebrn.item.ItemBottleWaterHalfItem;
+import woowz.ebrn.item.ItemBottlePainItem;
+import woowz.ebrn.item.ItemBottlePainHalfItem;
+import woowz.ebrn.item.ItemBottleMindalItem;
+import woowz.ebrn.item.ItemBottleMindalHalfItem;
+import woowz.ebrn.item.ItemBottleJuiceRedItem;
+import woowz.ebrn.item.ItemBottleJuiceRedHalfItem;
+import woowz.ebrn.item.ItemBottleJuiceItem;
+import woowz.ebrn.item.ItemBottleJuiceHalfItem;
+import woowz.ebrn.item.ItemBottleItem;
+import woowz.ebrn.item.ItemBottleColaItem;
+import woowz.ebrn.item.ItemBottleColaHalfItem;
+import woowz.ebrn.item.ItemBottleBloodItem;
+import woowz.ebrn.item.ItemBottleBloodHalfItem;
 import woowz.ebrn.EbrMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -134,6 +151,7 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_14_BOTTOM_CEILING = block(EbrModBlocks.BLOCK_WALLPAPER_14_BOTTOM_CEILING);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_14_BOTTOM_CEILING_1 = block(EbrModBlocks.BLOCK_WALLPAPER_14_BOTTOM_CEILING_1);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_14_TOP_CARPET_2 = block(EbrModBlocks.BLOCK_WALLPAPER_14_TOP_CARPET_2);
+	public static final RegistryObject<Item> BLOCK_CEILING_EMPTY = block(EbrModBlocks.BLOCK_CEILING_EMPTY);
 	public static final RegistryObject<Item> BLOCK_CEILING = block(EbrModBlocks.BLOCK_CEILING);
 	public static final RegistryObject<Item> BLOCK_CEILING_1 = block(EbrModBlocks.BLOCK_CEILING_1);
 	public static final RegistryObject<Item> BLOCK_CARPET = block(EbrModBlocks.BLOCK_CARPET);
@@ -148,6 +166,7 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_CARPET_3_STAIRS = block(EbrModBlocks.BLOCK_CARPET_3_STAIRS);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_TILES = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_TILES);
 	public static final RegistryObject<Item> BLOCK_TILES = block(EbrModBlocks.BLOCK_TILES);
+	public static final RegistryObject<Item> BLOCK_BRICKS = block(EbrModBlocks.BLOCK_BRICKS);
 	public static final RegistryObject<Item> BLOCK_PLANKS = block(EbrModBlocks.BLOCK_PLANKS);
 	public static final RegistryObject<Item> BLOCK_PLANKS_1 = block(EbrModBlocks.BLOCK_PLANKS_1);
 	public static final RegistryObject<Item> BLOCK_PLANKS_2 = block(EbrModBlocks.BLOCK_PLANKS_2);
@@ -174,7 +193,47 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_CEILING_GENERATOR = block(EbrModBlocks.BLOCK_CEILING_GENERATOR);
 	public static final RegistryObject<Item> BLOCK_CEILING_1_GENERATOR = block(EbrModBlocks.BLOCK_CEILING_1_GENERATOR);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_GENERATOR = block(EbrModBlocks.BLOCK_CEILING_LAMP_GENERATOR);
+	public static final RegistryObject<Item> ITEM_CEILING = REGISTRY.register("item_ceiling", () -> new ItemCeilingItem());
+	public static final RegistryObject<Item> ITEM_CEILING_1 = REGISTRY.register("item_ceiling_1", () -> new ItemCeiling1Item());
+	public static final RegistryObject<Item> LAY_CEILING = block(EbrModBlocks.LAY_CEILING);
+	public static final RegistryObject<Item> LAY_CEILING_2 = block(EbrModBlocks.LAY_CEILING_2);
+	public static final RegistryObject<Item> LAY_CEILING_3 = block(EbrModBlocks.LAY_CEILING_3);
+	public static final RegistryObject<Item> LAY_CEILING_4 = block(EbrModBlocks.LAY_CEILING_4);
+	public static final RegistryObject<Item> LAY_CEILING_5 = block(EbrModBlocks.LAY_CEILING_5);
+	public static final RegistryObject<Item> LAY_CEILING_6 = block(EbrModBlocks.LAY_CEILING_6);
+	public static final RegistryObject<Item> LAY_CEILING_7 = block(EbrModBlocks.LAY_CEILING_7);
+	public static final RegistryObject<Item> LAY_CEILING_8 = block(EbrModBlocks.LAY_CEILING_8);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_GLITCHING_OFF = block(EbrModBlocks.BLOCK_CEILING_LAMP_GLITCHING_OFF);
+	public static final RegistryObject<Item> ITEM_BOTTLE = REGISTRY.register("item_bottle", () -> new ItemBottleItem());
+	public static final RegistryObject<Item> LAY_BOTTLE = block(EbrModBlocks.LAY_BOTTLE);
+	public static final RegistryObject<Item> ITEM_BOTTLE_WATER = REGISTRY.register("item_bottle_water", () -> new ItemBottleWaterItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_WATER_HALF = REGISTRY.register("item_bottle_water_half", () -> new ItemBottleWaterHalfItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_MINDAL = REGISTRY.register("item_bottle_mindal", () -> new ItemBottleMindalItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_MINDAL_HALF = REGISTRY.register("item_bottle_mindal_half", () -> new ItemBottleMindalHalfItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_COLA = REGISTRY.register("item_bottle_cola", () -> new ItemBottleColaItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_COLA_HALF = REGISTRY.register("item_bottle_cola_half", () -> new ItemBottleColaHalfItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_JUICE = REGISTRY.register("item_bottle_juice", () -> new ItemBottleJuiceItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_JUICE_HALF = REGISTRY.register("item_bottle_juice_half", () -> new ItemBottleJuiceHalfItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_JUICE_RED = REGISTRY.register("item_bottle_juice_red", () -> new ItemBottleJuiceRedItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_JUICE_RED_HALF = REGISTRY.register("item_bottle_juice_red_half", () -> new ItemBottleJuiceRedHalfItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_PAIN = REGISTRY.register("item_bottle_pain", () -> new ItemBottlePainItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_PAIN_HALF = REGISTRY.register("item_bottle_pain_half", () -> new ItemBottlePainHalfItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_BLOOD = REGISTRY.register("item_bottle_blood", () -> new ItemBottleBloodItem());
+	public static final RegistryObject<Item> ITEM_BOTTLE_BLOOD_HALF = REGISTRY.register("item_bottle_blood_half", () -> new ItemBottleBloodHalfItem());
+	public static final RegistryObject<Item> LAY_BOTTLE_BLOOD = block(EbrModBlocks.LAY_BOTTLE_BLOOD);
+	public static final RegistryObject<Item> LAY_BOTTLE_BLOOD_HALF = block(EbrModBlocks.LAY_BOTTLE_BLOOD_HALF);
+	public static final RegistryObject<Item> LAY_BOTTLE_COLA = block(EbrModBlocks.LAY_BOTTLE_COLA);
+	public static final RegistryObject<Item> LAY_BOTTLE_COLA_HALF = block(EbrModBlocks.LAY_BOTTLE_COLA_HALF);
+	public static final RegistryObject<Item> LAY_BOTTLE_WATER = block(EbrModBlocks.LAY_BOTTLE_WATER);
+	public static final RegistryObject<Item> LAY_BOTTLE_WATER_HALF = block(EbrModBlocks.LAY_BOTTLE_WATER_HALF);
+	public static final RegistryObject<Item> LAY_BOTTLE_MINDAL = block(EbrModBlocks.LAY_BOTTLE_MINDAL);
+	public static final RegistryObject<Item> LAY_BOTTLE_MINDAL_HALF = block(EbrModBlocks.LAY_BOTTLE_MINDAL_HALF);
+	public static final RegistryObject<Item> LAY_BOTTLE_JUICE = block(EbrModBlocks.LAY_BOTTLE_JUICE);
+	public static final RegistryObject<Item> LAY_BOTTLE_JUICE_HALF = block(EbrModBlocks.LAY_BOTTLE_JUICE_HALF);
+	public static final RegistryObject<Item> LAY_BOTTLE_JUICE_RED = block(EbrModBlocks.LAY_BOTTLE_JUICE_RED);
+	public static final RegistryObject<Item> LAY_BOTTLE_JUICE_RED_HALF = block(EbrModBlocks.LAY_BOTTLE_JUICE_RED_HALF);
+	public static final RegistryObject<Item> LAY_BOTTLE_PAIN = block(EbrModBlocks.LAY_BOTTLE_PAIN);
+	public static final RegistryObject<Item> LAY_BOTTLE_PAIN_HALF = block(EbrModBlocks.LAY_BOTTLE_PAIN_HALF);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));

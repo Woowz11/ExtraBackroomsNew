@@ -16,8 +16,8 @@ import net.minecraft.network.chat.Component;
 public class EbrModTabs {
 	@SubscribeEvent
 	public static void buildTabContentsModded(CreativeModeTabEvent.Register event) {
-		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_test_catergory"),
-				builder -> builder.title(Component.translatable("item_group.ebr.ebr_test_catergory")).icon(() -> new ItemStack(EbrModBlocks.BLOCK_WALLPAPER.get())).displayItems((parameters, tabData) -> {
+		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_blocks"),
+				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_blocks")).icon(() -> new ItemStack(EbrModBlocks.BLOCK_WALLPAPER.get())).displayItems((parameters, tabData) -> {
 					tabData.accept(EbrModBlocks.BLOCK_WHITE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_BLACK.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WIP.get().asItem());
@@ -136,6 +136,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_14_BOTTOM_CEILING.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_14_BOTTOM_CEILING_1.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_14_TOP_CARPET_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_EMPTY.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_1.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CARPET.get().asItem());
@@ -150,6 +151,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_CARPET_3_STAIRS.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_TILES.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_TILES.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_BRICKS.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PLANKS.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PLANKS_1.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PLANKS_2.get().asItem());
@@ -173,9 +175,62 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_1.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_AVENUE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_RIVOLI.get().asItem());
+				}).withSearchBar());
+		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
+				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_CEILING.get())).displayItems((parameters, tabData) -> {
+					tabData.accept(EbrModItems.ITEM_CEILING.get());
+					tabData.accept(EbrModItems.ITEM_CEILING_1.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_WATER.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_WATER_HALF.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_MINDAL.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_MINDAL_HALF.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_COLA.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_COLA_HALF.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_JUICE.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_JUICE_HALF.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_JUICE_RED.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_JUICE_RED_HALF.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_PAIN.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_PAIN_HALF.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_BLOOD.get());
+					tabData.accept(EbrModItems.ITEM_BOTTLE_BLOOD_HALF.get());
+				}).withSearchBar());
+		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_lays"),
+				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_CEILING.get())).displayItems((parameters, tabData) -> {
+					tabData.accept(EbrModBlocks.LAY_CEILING.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CEILING_2.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CEILING_3.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CEILING_4.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CEILING_5.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CEILING_6.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CEILING_7.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CEILING_8.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_BLOOD.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_BLOOD_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_COLA.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_COLA_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_WATER.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_WATER_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_MINDAL.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_MINDAL_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_JUICE.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_JUICE_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_JUICE_RED.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_JUICE_RED_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_PAIN.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BOTTLE_PAIN_HALF.get().asItem());
+				})
+
+		);
+		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_generators"),
+				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_generators")).icon(() -> new ItemStack(EbrModBlocks.BLOCK_CEILING_GENERATOR.get())).displayItems((parameters, tabData) -> {
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_1_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_LAMP_GENERATOR.get().asItem());
-				}).withSearchBar());
+				})
+
+		);
 	}
 }

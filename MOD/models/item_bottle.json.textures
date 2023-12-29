@@ -1,0 +1,94 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "bottle"
+      },
+      "name": "default"
+    },
+    "blood": {
+      "map": {
+        "0": "bottle_blood"
+      },
+      "name": "blood"
+    },
+    "blood_half": {
+      "map": {
+        "0": "bottle_blood_half"
+      },
+      "name": "blood_half"
+    },
+    "juice": {
+      "map": {
+        "0": "bottle_juice"
+      },
+      "name": "juice"
+    },
+    "juice_half": {
+      "map": {
+        "0": "bottle_juice_half"
+      },
+      "name": "juice_half"
+    },
+    "juice_red": {
+      "map": {
+        "0": "bottle_juice_red"
+      },
+      "name": "juice_red"
+    },
+    "juice_red_half": {
+      "map": {
+        "0": "bottle_juice_red_half"
+      },
+      "name": "juice_red_half"
+    },
+    "pain": {
+      "map": {
+        "0": "bottle_pain"
+      },
+      "name": "pain"
+    },
+    "pain_half": {
+      "map": {
+        "0": "bottle_pain_half"
+      },
+      "name": "pain_half"
+    },
+    "mindal": {
+      "map": {
+        "0": "bottle_mindal"
+      },
+      "name": "mindal"
+    },
+    "mindal_half": {
+      "map": {
+        "0": "bottle_mindal_half"
+      },
+      "name": "mindal_half"
+    },
+    "water": {
+      "map": {
+        "0": "bottle_water"
+      },
+      "name": "water"
+    },
+    "water_half": {
+      "map": {
+        "0": "bottle_water_half"
+      },
+      "name": "water_half"
+    },
+    "cola": {
+      "map": {
+        "0": "bottle_cola"
+      },
+      "name": "cola"
+    },
+    "cola_half": {
+      "map": {
+        "0": "bottle_cola_half"
+      },
+      "name": "cola_half"
+    }
+  }
+}

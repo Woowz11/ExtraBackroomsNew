@@ -13,7 +13,7 @@
             "name": "ReturnPlayerValueDebugOverlayFood"
           },
           "color": {
-            "value": -1,
+            "value": -3355444,
             "falpha": 0.0
           },
           "anchorPoint": "TOP_LEFT",
@@ -30,7 +30,7 @@
             "name": "ReturnPlayerValueDebugOverlayWater"
           },
           "color": {
-            "value": -1,
+            "value": -3355444,
             "falpha": 0.0
           },
           "anchorPoint": "TOP_LEFT",
@@ -47,7 +47,7 @@
             "name": "ReturnPlayerValueDebugOverlayMental"
           },
           "color": {
-            "value": -1,
+            "value": -3355444,
             "falpha": 0.0
           },
           "anchorPoint": "TOP_LEFT",
@@ -64,7 +64,7 @@
             "name": "ReturnPlayerValueDebugOverlayVitaminec"
           },
           "color": {
-            "value": -1,
+            "value": -3355444,
             "falpha": 0.0
           },
           "anchorPoint": "TOP_LEFT",
@@ -81,7 +81,7 @@
             "name": "ReturnPlayerValueDebugOverlayIntoxication"
           },
           "color": {
-            "value": -1,
+            "value": -3355444,
             "falpha": 0.0
           },
           "anchorPoint": "TOP_LEFT",
@@ -98,7 +98,7 @@
             "name": "ReturnPlayerValueDebugOverlaySurvival"
           },
           "color": {
-            "value": -1,
+            "value": -3355444,
             "falpha": 0.0
           },
           "anchorPoint": "TOP_LEFT",
@@ -115,7 +115,7 @@
             "name": "ReturnPlayerValueDebugOverlayTemperature"
           },
           "color": {
-            "value": -1,
+            "value": -3355444,
             "falpha": 0.0
           },
           "anchorPoint": "TOP_LEFT",
@@ -132,7 +132,7 @@
             "name": "ReturnPlayerValueDebugOverlayHealth"
           },
           "color": {
-            "value": -1,
+            "value": -3355444,
             "falpha": 0.0
           },
           "anchorPoint": "TOP_LEFT",
@@ -152,6 +152,23 @@
           "anchorPoint": "TOP_RIGHT",
           "x": 384,
           "y": 62
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_zhidkaia_bol_false",
+          "text": {
+            "fixedValue": "Жидкая боль: false",
+            "name": "ReturnPlayerValueDebugOverlayDrinkPain"
+          },
+          "color": {
+            "value": -3355444,
+            "falpha": 0.0
+          },
+          "anchorPoint": "CENTER_LEFT",
+          "x": 330,
+          "y": 125
         }
       }
     ],

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_bottle",
+  "textures": {
+    "all": "ebr:block/bottle_mindal",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/bottle_mindal"
+  },
+  "render_type": "translucent"
+}

@@ -1,0 +1,70 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Items",
+    "items": [
+      {
+        "value": "CUSTOM:ItemCeiling"
+      },
+      {
+        "value": "CUSTOM:ItemCeiling1"
+      },
+      {
+        "value": "Blocks.AIR"
+      },
+      {
+        "value": "CUSTOM:ItemBottle"
+      },
+      {
+        "value": "CUSTOM:ItemBottleWater"
+      },
+      {
+        "value": "CUSTOM:ItemBottleWaterHalf"
+      },
+      {
+        "value": "CUSTOM:ItemBottleMindal"
+      },
+      {
+        "value": "CUSTOM:ItemBottleMindalHalf"
+      },
+      {
+        "value": "CUSTOM:ItemBottleCola"
+      },
+      {
+        "value": "CUSTOM:ItemBottleColaHalf"
+      },
+      {
+        "value": "CUSTOM:ItemBottleJuice"
+      },
+      {
+        "value": "CUSTOM:ItemBottleJuiceHalf"
+      },
+      {
+        "value": "CUSTOM:ItemBottleJuiceRed"
+      },
+      {
+        "value": "CUSTOM:ItemBottleJuiceRedHalf"
+      },
+      {
+        "value": "CUSTOM:ItemBottlePain"
+      },
+      {
+        "value": "CUSTOM:ItemBottlePainHalf"
+      },
+      {
+        "value": "CUSTOM:ItemBottleBlood"
+      },
+      {
+        "value": "CUSTOM:ItemBottleBloodHalf"
+      }
+    ],
+    "blocks": [],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "items",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_bottle",
+  "textures": {
+    "all": "ebr:block/bottle_juice_red_half",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/bottle_juice_red_half"
+  },
+  "render_type": "translucent"
+}

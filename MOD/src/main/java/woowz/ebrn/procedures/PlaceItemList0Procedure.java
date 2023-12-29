@@ -1,0 +1,74 @@
+package woowz.ebrn.procedures;
+
+import woowz.ebrn.init.EbrModItems;
+import woowz.ebrn.init.EbrModBlocks;
+
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.core.BlockPos;
+
+public class PlaceItemList0Procedure {
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+		if (entity == null)
+			return;
+		if (EbrModItems.ITEM_CEILING.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()
+				|| EbrModItems.ITEM_CEILING_1.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			if (EbrModBlocks.BLOCK_CEILING_EMPTY.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				if (EbrModItems.ITEM_CEILING.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING.get().defaultBlockState(), 3);
+				} else {
+					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_1.get().defaultBlockState(), 3);
+				}
+			} else {
+				PlaceItemCeilingProcedure.execute(world, x, y, z, entity);
+			}
+		}
+		if (EbrModItems.ITEM_BOTTLE.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_WATER.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_WATER.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_WATER_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_WATER_HALF.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_MINDAL.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_MINDAL.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_MINDAL_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_MINDAL_HALF.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_COLA.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_COLA.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_COLA_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_COLA_HALF.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_JUICE.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_JUICE.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_JUICE_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_JUICE_HALF.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_JUICE_RED.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_JUICE_RED.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_JUICE_RED_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_JUICE_RED_HALF.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_PAIN.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_PAIN.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_PAIN_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_PAIN_HALF.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_BLOOD.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_BLOOD.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_BLOOD_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_BLOOD_HALF.get().defaultBlockState(), 3);
+		}
+	}
+}

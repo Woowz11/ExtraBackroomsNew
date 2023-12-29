@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "ebr:item_bottle_mindal_half",
+    "ebr:item_bottle_water_half",
+    "ebr:item_bottle_cola",
+    "ebr:item_bottle_juice_red_half",
+    "ebr:item_ceiling",
+    "ebr:item_bottle_juice",
+    "ebr:item_bottle_blood_half",
+    "ebr:item_bottle_juice_red",
+    "ebr:item_bottle_cola_half",
+    "ebr:item_bottle_juice_half",
+    "ebr:item_bottle_pain",
+    "ebr:item_bottle_water",
+    "ebr:item_bottle_mindal",
+    "minecraft:air",
+    "ebr:item_bottle_blood",
+    "ebr:item_ceiling_1",
+    "ebr:item_bottle",
+    "ebr:item_bottle_pain_half"
+  ]
+}

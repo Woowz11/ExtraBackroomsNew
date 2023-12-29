@@ -1,0 +1,10 @@
+{
+  "empty": {
+    "sounds": [
+      {
+        "name": "ebr:empty",
+        "stream": false
+      }
+    ]
+  }
+}

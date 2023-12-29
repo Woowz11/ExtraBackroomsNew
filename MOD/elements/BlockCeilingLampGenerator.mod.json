@@ -42,7 +42,7 @@
     "hasGravity": false,
     "isWaterloggable": false,
     "creativeTab": {
-      "value": "CUSTOM:EBRTestCatergory"
+      "value": "CUSTOM:EBRCategoryGenerators"
     },
     "destroyTool": "Not specified",
     "customDrop": {

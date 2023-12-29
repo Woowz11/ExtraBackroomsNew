@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "ebr:item_bottle_juice_red_half"
+    }
+  },
+  "result": {
+    "item": "ebr:item_bottle",
+    "count": 1
+  }
+}

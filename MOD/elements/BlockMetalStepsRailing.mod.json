@@ -43,92 +43,38 @@
       },
       {
         "mx": 0.0,
-        "my": 15.0,
+        "my": 12.0,
         "mz": 0.0,
         "Mx": 1.0,
-        "My": 18.0,
-        "Mz": 3.0,
-        "subtract": false
-      },
-      {
-        "mx": 0.0,
-        "my": 18.0,
-        "mz": 3.0,
-        "Mx": 1.0,
-        "My": 21.0,
-        "Mz": 6.0,
+        "My": 23.0,
+        "Mz": 8.0,
         "subtract": false
       },
       {
         "mx": 0.0,
         "my": 21.0,
-        "mz": 6.0,
+        "mz": 8.0,
         "Mx": 1.0,
-        "My": 24.0,
-        "Mz": 9.0,
-        "subtract": false
-      },
-      {
-        "mx": 0.0,
-        "my": 24.0,
-        "mz": 9.0,
-        "Mx": 1.0,
-        "My": 27.0,
-        "Mz": 12.0,
-        "subtract": false
-      },
-      {
-        "mx": 0.0,
-        "my": 27.0,
-        "mz": 12.0,
-        "Mx": 1.0,
-        "My": 30.0,
-        "Mz": 15.0,
+        "My": 32.0,
+        "Mz": 16.0,
         "subtract": false
       },
       {
         "mx": 15.0,
-        "my": 15.0,
+        "my": 12.0,
         "mz": 0.0,
         "Mx": 16.0,
-        "My": 18.0,
-        "Mz": 3.0,
-        "subtract": false
-      },
-      {
-        "mx": 15.0,
-        "my": 18.0,
-        "mz": 3.0,
-        "Mx": 16.0,
-        "My": 21.0,
-        "Mz": 6.0,
+        "My": 23.0,
+        "Mz": 8.0,
         "subtract": false
       },
       {
         "mx": 15.0,
         "my": 21.0,
-        "mz": 6.0,
+        "mz": 8.0,
         "Mx": 16.0,
-        "My": 24.0,
-        "Mz": 9.0,
-        "subtract": false
-      },
-      {
-        "mx": 15.0,
-        "my": 24.0,
-        "mz": 9.0,
-        "Mx": 16.0,
-        "My": 27.0,
-        "Mz": 12.0,
-        "subtract": false
-      },
-      {
-        "mx": 15.0,
-        "my": 27.0,
-        "mz": 12.0,
-        "Mx": 16.0,
-        "My": 30.0,
-        "Mz": 15.0,
+        "My": 32.0,
+        "Mz": 16.0,
         "subtract": false
       }
     ],
@@ -180,7 +126,7 @@
     "isNotColidable": false,
     "isCustomSoundType": false,
     "soundOnStep": {
-      "value": "METAL"
+      "value": "ANVIL"
     },
     "breakSound": {
       "value": ""

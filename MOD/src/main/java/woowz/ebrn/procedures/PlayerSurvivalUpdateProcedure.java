@@ -2,11 +2,12 @@ package woowz.ebrn.procedures;
 
 import woowz.ebrn.network.EbrModVariables;
 
+import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.Entity;
 
 public class PlayerSurvivalUpdateProcedure {
-	public static void execute(double x, double y, double z, Entity entity) {
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
 		if (entity == null)
 			return;
 		if (entity instanceof Player _player)
@@ -14,7 +15,8 @@ public class PlayerSurvivalUpdateProcedure {
 		if (entity instanceof Player _player)
 			_player.getFoodData().setFoodLevel((int) ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).food < 30
 					|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).water < 30 ? 4 : 10));
-		PlayerTemperatureProcedure.execute(entity);
-		PlayerNutritionalProcedure.execute(entity);
+		PlayerTemperatureProcedure.execute(world, y, entity);
+		PlayerNutritionalProcedure.execute(world, x, y, z, entity);
+		UpdateInventoryProcedure.execute(world, x, y, z, entity);
 	}
 }

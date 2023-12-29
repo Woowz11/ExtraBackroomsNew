@@ -1,0 +1,11 @@
+{
+  "_fv": 57,
+  "_type": "tab",
+  "definition": {
+    "name": "Предметы",
+    "icon": {
+      "value": "CUSTOM:ItemCeiling"
+    },
+    "showSearch": true
+  }
+}

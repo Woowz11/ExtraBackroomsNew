@@ -81,6 +81,7 @@ public class EbrModVariables {
 				clone.vitamine_c = original.vitamine_c;
 				clone.intoxication = original.intoxication;
 				clone.temperature = original.temperature;
+				clone.Drinked_Liquid_Pain = original.Drinked_Liquid_Pain;
 			}
 		}
 
@@ -257,6 +258,7 @@ public class EbrModVariables {
 		public double intoxication = 0;
 		public boolean survival = false;
 		public double temperature = 20.0;
+		public boolean Drinked_Liquid_Pain = false;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -273,6 +275,7 @@ public class EbrModVariables {
 			nbt.putDouble("intoxication", intoxication);
 			nbt.putBoolean("survival", survival);
 			nbt.putDouble("temperature", temperature);
+			nbt.putBoolean("Drinked_Liquid_Pain", Drinked_Liquid_Pain);
 			return nbt;
 		}
 
@@ -286,6 +289,7 @@ public class EbrModVariables {
 			intoxication = nbt.getDouble("intoxication");
 			survival = nbt.getBoolean("survival");
 			temperature = nbt.getDouble("temperature");
+			Drinked_Liquid_Pain = nbt.getBoolean("Drinked_Liquid_Pain");
 		}
 	}
 
@@ -318,6 +322,7 @@ public class EbrModVariables {
 					variables.intoxication = message.data.intoxication;
 					variables.survival = message.data.survival;
 					variables.temperature = message.data.temperature;
+					variables.Drinked_Liquid_Pain = message.data.Drinked_Liquid_Pain;
 				}
 			});
 			context.setPacketHandled(true);

@@ -10,6 +10,7 @@ import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayMentalProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayIntoxicationProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayHealthProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayFoodProcedure;
+import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayDrinkPainProcedure;
 import woowz.ebrn.procedures.ReturnPlayerProcedure;
 
 import org.checkerframework.checker.units.qual.h;
@@ -46,28 +47,31 @@ public class DebugOverlay0Overlay {
 		if (ShowDebugOverlay0Procedure.execute(entity)) {
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayFoodProcedure.execute(entity), 15, 35, -1);
+					ReturnPlayerValueDebugOverlayFoodProcedure.execute(entity), 15, 35, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayWaterProcedure.execute(entity), 15, 53, -1);
+					ReturnPlayerValueDebugOverlayWaterProcedure.execute(entity), 15, 53, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayMentalProcedure.execute(entity), 15, 71, -1);
+					ReturnPlayerValueDebugOverlayMentalProcedure.execute(entity), 15, 71, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayVitaminecProcedure.execute(entity), 15, 89, -1);
+					ReturnPlayerValueDebugOverlayVitaminecProcedure.execute(entity), 15, 89, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayIntoxicationProcedure.execute(entity), 15, 107, -1);
+					ReturnPlayerValueDebugOverlayIntoxicationProcedure.execute(entity), 15, 107, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlaySurvivalProcedure.execute(entity), 15, 143, -1);
+					ReturnPlayerValueDebugOverlaySurvivalProcedure.execute(entity), 15, 143, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayTemperatureProcedure.execute(entity), 15, 125, -1);
+					ReturnPlayerValueDebugOverlayTemperatureProcedure.execute(entity), 15, 125, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayHealthProcedure.execute(entity), 15, 17, -1);
+					ReturnPlayerValueDebugOverlayHealthProcedure.execute(entity), 15, 17, -3355444);
+			Minecraft.getInstance().font.draw(event.getPoseStack(),
+
+					ReturnPlayerValueDebugOverlayDrinkPainProcedure.execute(entity), 330, h / 2 + 5, -3355444);
 			if (ReturnPlayerProcedure.execute(entity) instanceof LivingEntity livingEntity) {
 				InventoryScreen.renderEntityInInventoryFollowsAngle(event.getPoseStack(), w - 33, 82, 30, 0.75f, 0, livingEntity);
 			}

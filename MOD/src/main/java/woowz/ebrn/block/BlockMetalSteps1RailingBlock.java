@@ -37,7 +37,7 @@ public class BlockMetalSteps1RailingBlock extends Block implements SimpleWaterlo
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 
 	public BlockMetalSteps1RailingBlock() {
-		super(BlockBehaviour.Properties.of(Material.METAL).sound(SoundType.METAL).strength(-1, 3600000).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
+		super(BlockBehaviour.Properties.of(Material.METAL).sound(SoundType.ANVIL).strength(-1, 3600000).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(WATERLOGGED, false));
 	}
 
@@ -64,14 +64,10 @@ public class BlockMetalSteps1RailingBlock extends Block implements SimpleWaterlo
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return switch (state.getValue(FACING)) {
-			default -> Shapes.or(box(0, 2, 8, 16, 4, 16), box(0, 9, 0, 16, 11, 8), box(15, 15, 13, 16, 18, 16), box(15, 18, 10, 16, 21, 13), box(15, 21, 7, 16, 24, 10), box(15, 24, 4, 16, 27, 7), box(15, 27, 1, 16, 30, 4), box(0, 15, 13, 1, 18, 16),
-					box(0, 18, 10, 1, 21, 13), box(0, 21, 7, 1, 24, 10), box(0, 24, 4, 1, 27, 7), box(0, 27, 1, 1, 30, 4));
-			case NORTH -> Shapes.or(box(0, 2, 0, 16, 4, 8), box(0, 9, 8, 16, 11, 16), box(0, 15, 0, 1, 18, 3), box(0, 18, 3, 1, 21, 6), box(0, 21, 6, 1, 24, 9), box(0, 24, 9, 1, 27, 12), box(0, 27, 12, 1, 30, 15), box(15, 15, 0, 16, 18, 3),
-					box(15, 18, 3, 16, 21, 6), box(15, 21, 6, 16, 24, 9), box(15, 24, 9, 16, 27, 12), box(15, 27, 12, 16, 30, 15));
-			case EAST -> Shapes.or(box(8, 2, 0, 16, 4, 16), box(0, 9, 0, 8, 11, 16), box(13, 15, 0, 16, 18, 1), box(10, 18, 0, 13, 21, 1), box(7, 21, 0, 10, 24, 1), box(4, 24, 0, 7, 27, 1), box(1, 27, 0, 4, 30, 1), box(13, 15, 15, 16, 18, 16),
-					box(10, 18, 15, 13, 21, 16), box(7, 21, 15, 10, 24, 16), box(4, 24, 15, 7, 27, 16), box(1, 27, 15, 4, 30, 16));
-			case WEST -> Shapes.or(box(0, 2, 0, 8, 4, 16), box(8, 9, 0, 16, 11, 16), box(0, 15, 15, 3, 18, 16), box(3, 18, 15, 6, 21, 16), box(6, 21, 15, 9, 24, 16), box(9, 24, 15, 12, 27, 16), box(12, 27, 15, 15, 30, 16), box(0, 15, 0, 3, 18, 1),
-					box(3, 18, 0, 6, 21, 1), box(6, 21, 0, 9, 24, 1), box(9, 24, 0, 12, 27, 1), box(12, 27, 0, 15, 30, 1));
+			default -> Shapes.or(box(0, 2, 8, 16, 4, 16), box(0, 9, 0, 16, 11, 8), box(15, 12, 8, 16, 23, 16), box(15, 21, 0, 16, 32, 8), box(0, 12, 8, 1, 23, 16), box(0, 21, 0, 1, 32, 8));
+			case NORTH -> Shapes.or(box(0, 2, 0, 16, 4, 8), box(0, 9, 8, 16, 11, 16), box(0, 12, 0, 1, 23, 8), box(0, 21, 8, 1, 32, 16), box(15, 12, 0, 16, 23, 8), box(15, 21, 8, 16, 32, 16));
+			case EAST -> Shapes.or(box(8, 2, 0, 16, 4, 16), box(0, 9, 0, 8, 11, 16), box(8, 12, 0, 16, 23, 1), box(0, 21, 0, 8, 32, 1), box(8, 12, 15, 16, 23, 16), box(0, 21, 15, 8, 32, 16));
+			case WEST -> Shapes.or(box(0, 2, 0, 8, 4, 16), box(8, 9, 0, 16, 11, 16), box(0, 12, 15, 8, 23, 16), box(8, 21, 15, 16, 32, 16), box(0, 12, 0, 8, 23, 1), box(8, 21, 0, 16, 32, 1));
 		};
 	}
 

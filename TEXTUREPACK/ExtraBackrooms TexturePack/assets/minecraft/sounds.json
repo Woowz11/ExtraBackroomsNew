@@ -24,6 +24,11 @@
 		"woowz/empty"
     ]
   },
+  "entity.player.burp": {
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
   
   "block.lava.ambient": {
     "replace" : true,

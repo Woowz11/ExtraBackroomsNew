@@ -13,6 +13,7 @@
  */
 package woowz.ebrn;
 
+import woowz.ebrn.init.EbrModSounds;
 import woowz.ebrn.init.EbrModItems;
 import woowz.ebrn.init.EbrModBlocks;
 
@@ -49,7 +50,7 @@ public class EbrMod {
 	public EbrMod() {
 		MinecraftForge.EVENT_BUS.register(this);
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
-
+		EbrModSounds.REGISTRY.register(bus);
 		EbrModBlocks.REGISTRY.register(bus);
 		EbrModItems.REGISTRY.register(bus);
 

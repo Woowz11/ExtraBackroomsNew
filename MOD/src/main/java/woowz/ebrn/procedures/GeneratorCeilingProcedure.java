@@ -11,10 +11,14 @@ public class GeneratorCeilingProcedure {
 		if (world.getBlockState(BlockPos.containing(x, y - 1, z)).canOcclude()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CONCRETE_WALL.get().defaultBlockState(), 3);
 		} else {
-			if (EbrModBlocks.BLOCK_CEILING_GENERATOR.get() == blockstate.getBlock()) {
-				world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING.get().defaultBlockState(), 3);
-			} else if (EbrModBlocks.BLOCK_CEILING_1_GENERATOR.get() == blockstate.getBlock()) {
-				world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_1.get().defaultBlockState(), 3);
+			if (Math.random() > 0.995) {
+				world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_EMPTY.get().defaultBlockState(), 3);
+			} else {
+				if (EbrModBlocks.BLOCK_CEILING_GENERATOR.get() == blockstate.getBlock()) {
+					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING.get().defaultBlockState(), 3);
+				} else if (EbrModBlocks.BLOCK_CEILING_1_GENERATOR.get() == blockstate.getBlock()) {
+					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_1.get().defaultBlockState(), 3);
+				}
 			}
 		}
 		if (!world.getBlockState(BlockPos.containing(x, y + 1, z)).canOcclude()) {
