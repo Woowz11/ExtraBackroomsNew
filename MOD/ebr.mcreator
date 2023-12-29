@@ -3,7 +3,7 @@
     {
       "name": "EBRInstall",
       "type": "command",
-      "sortid": 135,
+      "sortid": 160,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_install",
@@ -17,7 +17,7 @@
     {
       "name": "Install",
       "type": "procedure",
-      "sortid": 136,
+      "sortid": 161,
       "compiles": true,
       "locked_code": false,
       "registry_name": "install",
@@ -57,7 +57,7 @@
     {
       "name": "InstallWarning",
       "type": "procedure",
-      "sortid": 137,
+      "sortid": 162,
       "compiles": true,
       "locked_code": false,
       "registry_name": "install_warning",
@@ -97,7 +97,7 @@
     {
       "name": "EBRSwitch",
       "type": "command",
-      "sortid": 138,
+      "sortid": 163,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_switch",
@@ -111,7 +111,7 @@
     {
       "name": "CommandSwitchDimension",
       "type": "procedure",
-      "sortid": 139,
+      "sortid": 164,
       "compiles": true,
       "locked_code": false,
       "registry_name": "command_switch_dimension",
@@ -139,7 +139,7 @@
     {
       "name": "SkyRender1",
       "type": "procedure",
-      "sortid": 140,
+      "sortid": 165,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sky_render_1",
@@ -159,7 +159,7 @@
     {
       "name": "Backrooms",
       "type": "biome",
-      "sortid": 141,
+      "sortid": 166,
       "compiles": true,
       "locked_code": false,
       "registry_name": "backrooms",
@@ -175,7 +175,7 @@
     {
       "name": "EBRTestCatergory",
       "type": "tab",
-      "sortid": 142,
+      "sortid": 167,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_test_catergory",
@@ -186,7 +186,7 @@
     {
       "name": "BlockConcrete",
       "type": "block",
-      "sortid": 10,
+      "sortid": 11,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete",
@@ -203,7 +203,7 @@
     {
       "name": "BlockConcreteSlab",
       "type": "block",
-      "sortid": 12,
+      "sortid": 13,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_slab",
@@ -222,7 +222,7 @@
     {
       "name": "BlockConcreteStairs",
       "type": "block",
-      "sortid": 11,
+      "sortid": 12,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_stairs",
@@ -241,7 +241,7 @@
     {
       "name": "BlockWallpaper",
       "type": "block",
-      "sortid": 22,
+      "sortid": 26,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper",
@@ -258,7 +258,7 @@
     {
       "name": "BlockWallpaper1",
       "type": "block",
-      "sortid": 50,
+      "sortid": 56,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_1",
@@ -275,7 +275,7 @@
     {
       "name": "BlockWallpaper2",
       "type": "block",
-      "sortid": 49,
+      "sortid": 55,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_2",
@@ -292,7 +292,7 @@
     {
       "name": "BlockWallpaper3",
       "type": "block",
-      "sortid": 58,
+      "sortid": 64,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3",
@@ -309,7 +309,7 @@
     {
       "name": "BlockWallpaperBottom",
       "type": "block",
-      "sortid": 37,
+      "sortid": 41,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_bottom",
@@ -326,7 +326,7 @@
     {
       "name": "BlockWallpaper1Bottom",
       "type": "block",
-      "sortid": 53,
+      "sortid": 59,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_1_bottom",
@@ -343,7 +343,7 @@
     {
       "name": "BlockWallpaper3Bottom",
       "type": "block",
-      "sortid": 72,
+      "sortid": 78,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_bottom",
@@ -360,7 +360,7 @@
     {
       "name": "BlockWallpaperBottom1",
       "type": "block",
-      "sortid": 39,
+      "sortid": 43,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_bottom_1",
@@ -377,7 +377,7 @@
     {
       "name": "BlockWallpaperBottom2",
       "type": "block",
-      "sortid": 40,
+      "sortid": 44,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_bottom_2",
@@ -394,7 +394,7 @@
     {
       "name": "BlockWallpaper1Bottom1",
       "type": "block",
-      "sortid": 56,
+      "sortid": 62,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_1_bottom_1",
@@ -411,7 +411,7 @@
     {
       "name": "BlockWallpaper1Bottom2",
       "type": "block",
-      "sortid": 57,
+      "sortid": 63,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_1_bottom_2",
@@ -428,7 +428,7 @@
     {
       "name": "BlockWallpaper3Bottom1",
       "type": "block",
-      "sortid": 73,
+      "sortid": 79,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_bottom_1",
@@ -445,7 +445,7 @@
     {
       "name": "BlockWallpaper3Bottom2",
       "type": "block",
-      "sortid": 74,
+      "sortid": 80,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_bottom_2",
@@ -462,7 +462,7 @@
     {
       "name": "BlockWallpaper4",
       "type": "block",
-      "sortid": 84,
+      "sortid": 91,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_4",
@@ -479,7 +479,7 @@
     {
       "name": "BlockWallpaper5",
       "type": "block",
-      "sortid": 86,
+      "sortid": 94,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_5",
@@ -496,7 +496,7 @@
     {
       "name": "BlockWallpaper6",
       "type": "block",
-      "sortid": 88,
+      "sortid": 97,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_6",
@@ -513,7 +513,7 @@
     {
       "name": "BlockWallpaper7",
       "type": "block",
-      "sortid": 90,
+      "sortid": 100,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_7",
@@ -564,7 +564,7 @@
     {
       "name": "BlockCarpet",
       "type": "block",
-      "sortid": 101,
+      "sortid": 122,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_carpet",
@@ -581,7 +581,7 @@
     {
       "name": "BlockCeiling",
       "type": "block",
-      "sortid": 99,
+      "sortid": 120,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling",
@@ -598,7 +598,7 @@
     {
       "name": "BlockCarpet1",
       "type": "block",
-      "sortid": 105,
+      "sortid": 126,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_carpet_1",
@@ -615,7 +615,7 @@
     {
       "name": "BlockCarpet2",
       "type": "block",
-      "sortid": 107,
+      "sortid": 128,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_carpet_2",
@@ -632,7 +632,7 @@
     {
       "name": "BlockCarpet3",
       "type": "block",
-      "sortid": 109,
+      "sortid": 130,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_carpet_3",
@@ -649,7 +649,7 @@
     {
       "name": "BlockWallpaper8",
       "type": "block",
-      "sortid": 76,
+      "sortid": 83,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_8",
@@ -666,7 +666,7 @@
     {
       "name": "BlockWallpaper9",
       "type": "block",
-      "sortid": 80,
+      "sortid": 87,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_9",
@@ -683,7 +683,7 @@
     {
       "name": "BlockWallpaper8Bottom",
       "type": "block",
-      "sortid": 78,
+      "sortid": 85,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_8_bottom",
@@ -700,7 +700,7 @@
     {
       "name": "BlockWallpaper9Bottom",
       "type": "block",
-      "sortid": 82,
+      "sortid": 89,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_9_bottom",
@@ -717,7 +717,7 @@
     {
       "name": "BlockCeilingLamp",
       "type": "block",
-      "sortid": 113,
+      "sortid": 138,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp",
@@ -734,7 +734,7 @@
     {
       "name": "BlockCeilingLampOff",
       "type": "block",
-      "sortid": 114,
+      "sortid": 139,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp_off",
@@ -751,7 +751,7 @@
     {
       "name": "BlockWallpaperSlab",
       "type": "block",
-      "sortid": 25,
+      "sortid": 29,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_slab",
@@ -770,7 +770,7 @@
     {
       "name": "BlockWallpaperStairs",
       "type": "block",
-      "sortid": 23,
+      "sortid": 27,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_stairs",
@@ -789,7 +789,7 @@
     {
       "name": "BlockWallpaper3Slab",
       "type": "block",
-      "sortid": 60,
+      "sortid": 66,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_slab",
@@ -808,7 +808,7 @@
     {
       "name": "BlockWallpaper3Stairs",
       "type": "block",
-      "sortid": 59,
+      "sortid": 65,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_stairs",
@@ -827,7 +827,7 @@
     {
       "name": "BlockCeilingLampGlitching",
       "type": "block",
-      "sortid": 115,
+      "sortid": 140,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp_glitching",
@@ -844,7 +844,7 @@
     {
       "name": "BlockCeilingLampGlitchingOff",
       "type": "block",
-      "sortid": 143,
+      "sortid": 168,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp_glitching_off",
@@ -861,7 +861,7 @@
     {
       "name": "BlockCeilingLampGlitchingProcedure",
       "type": "procedure",
-      "sortid": 144,
+      "sortid": 169,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp_glitching_procedure",
@@ -914,7 +914,7 @@
     {
       "name": "BlockWallpaperTop",
       "type": "block",
-      "sortid": 44,
+      "sortid": 48,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_top",
@@ -931,7 +931,7 @@
     {
       "name": "BlockWallpaper3Top",
       "type": "block",
-      "sortid": 75,
+      "sortid": 81,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_top",
@@ -948,7 +948,7 @@
     {
       "name": "BlockCeiling1",
       "type": "block",
-      "sortid": 100,
+      "sortid": 121,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_1",
@@ -965,7 +965,7 @@
     {
       "name": "BlockWallpaper10",
       "type": "block",
-      "sortid": 95,
+      "sortid": 108,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_10",
@@ -982,7 +982,7 @@
     {
       "name": "BlockConcrete1",
       "type": "block",
-      "sortid": 18,
+      "sortid": 21,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_1",
@@ -999,7 +999,7 @@
     {
       "name": "BlockConcrete2",
       "type": "block",
-      "sortid": 14,
+      "sortid": 16,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_2",
@@ -1033,7 +1033,7 @@
     {
       "name": "BlockConcrete1Slab",
       "type": "block",
-      "sortid": 20,
+      "sortid": 23,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_1_slab",
@@ -1052,7 +1052,7 @@
     {
       "name": "BlockConcrete2Slab",
       "type": "block",
-      "sortid": 16,
+      "sortid": 18,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_2_slab",
@@ -1090,7 +1090,7 @@
     {
       "name": "BlockConcrete1Stairs",
       "type": "block",
-      "sortid": 19,
+      "sortid": 22,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_1_stairs",
@@ -1109,7 +1109,7 @@
     {
       "name": "BlockConcrete2Stairs",
       "type": "block",
-      "sortid": 15,
+      "sortid": 17,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_2_stairs",
@@ -1147,7 +1147,7 @@
     {
       "name": "BlockWallpaper8BottomConcrete",
       "type": "block",
-      "sortid": 79,
+      "sortid": 86,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_8_bottom_concrete",
@@ -1164,7 +1164,7 @@
     {
       "name": "BlockWallpaper9BottomConcrete",
       "type": "block",
-      "sortid": 83,
+      "sortid": 90,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_9_bottom_concrete",
@@ -1181,7 +1181,7 @@
     {
       "name": "BlockWallpaper10Bottom",
       "type": "block",
-      "sortid": 97,
+      "sortid": 110,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_10_bottom",
@@ -1198,7 +1198,7 @@
     {
       "name": "BlockCarpetStairs",
       "type": "block",
-      "sortid": 104,
+      "sortid": 125,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_carpet_stairs",
@@ -1217,7 +1217,7 @@
     {
       "name": "BlockCarpet1Stairs",
       "type": "block",
-      "sortid": 106,
+      "sortid": 127,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_carpet_1_stairs",
@@ -1236,7 +1236,7 @@
     {
       "name": "BlockCarpet2Stairs",
       "type": "block",
-      "sortid": 108,
+      "sortid": 129,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_carpet_2_stairs",
@@ -1255,7 +1255,7 @@
     {
       "name": "BlockCarpet3Stairs",
       "type": "block",
-      "sortid": 110,
+      "sortid": 131,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_carpet_3_stairs",
@@ -1291,7 +1291,7 @@
     {
       "name": "BlockWallpaperBottomCeiling",
       "type": "block",
-      "sortid": 45,
+      "sortid": 50,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_bottom_ceiling",
@@ -1308,7 +1308,7 @@
     {
       "name": "BlockWallpaperBottomCeiling1",
       "type": "block",
-      "sortid": 46,
+      "sortid": 51,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_bottom_ceiling_1",
@@ -1325,7 +1325,7 @@
     {
       "name": "BlockWallpaperTopCarpet",
       "type": "block",
-      "sortid": 48,
+      "sortid": 54,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_top_carpet",
@@ -1342,7 +1342,7 @@
     {
       "name": "BlockTiles",
       "type": "block",
-      "sortid": 112,
+      "sortid": 133,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_tiles",
@@ -1359,7 +1359,7 @@
     {
       "name": "BlockWallpaperBottomTiles",
       "type": "block",
-      "sortid": 111,
+      "sortid": 132,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_bottom_tiles",
@@ -1376,7 +1376,7 @@
     {
       "name": "BlockWallpaperTopCarpetBottomCeiling",
       "type": "block",
-      "sortid": 47,
+      "sortid": 52,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_top_carpet_bottom_ceiling",
@@ -1393,7 +1393,7 @@
     {
       "name": "BlockWallpaperCubeTube",
       "type": "block",
-      "sortid": 26,
+      "sortid": 30,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_cube_tube",
@@ -1410,7 +1410,7 @@
     {
       "name": "BlockWallpaperWall",
       "type": "block",
-      "sortid": 27,
+      "sortid": 31,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_wall",
@@ -1427,7 +1427,7 @@
     {
       "name": "BlockWallpaperWallCorner",
       "type": "block",
-      "sortid": 28,
+      "sortid": 32,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_wall_corner",
@@ -1444,7 +1444,7 @@
     {
       "name": "BlockWallpaperStairsVertical",
       "type": "block",
-      "sortid": 29,
+      "sortid": 33,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_stairs_vertical",
@@ -1461,7 +1461,7 @@
     {
       "name": "BlockWallpaperWallSlim",
       "type": "block",
-      "sortid": 30,
+      "sortid": 34,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_wall_slim",
@@ -1478,7 +1478,7 @@
     {
       "name": "BlockWallpaperWallBottom",
       "type": "block",
-      "sortid": 31,
+      "sortid": 35,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_wall_bottom",
@@ -1495,7 +1495,7 @@
     {
       "name": "BlockWallpaperWallSide",
       "type": "block",
-      "sortid": 32,
+      "sortid": 36,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_wall_side",
@@ -1512,7 +1512,7 @@
     {
       "name": "BlockWallpaperSlabVertical",
       "type": "block",
-      "sortid": 33,
+      "sortid": 37,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_slab_vertical",
@@ -1529,7 +1529,7 @@
     {
       "name": "BlockWallpaperSlabVerticalSlim",
       "type": "block",
-      "sortid": 34,
+      "sortid": 38,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_slab_vertical_slim",
@@ -1546,7 +1546,7 @@
     {
       "name": "BlockWallpaperWallTopHalf",
       "type": "block",
-      "sortid": 35,
+      "sortid": 39,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_wall_top_half",
@@ -1563,7 +1563,7 @@
     {
       "name": "BlockWallpaperBottom3SlabVertical",
       "type": "block",
-      "sortid": 41,
+      "sortid": 45,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_bottom_3_slab_vertical",
@@ -1580,7 +1580,7 @@
     {
       "name": "BlockWallpaperBottom3SlabVerticalSlim",
       "type": "block",
-      "sortid": 42,
+      "sortid": 46,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_bottom_3_slab_vertical_slim",
@@ -1597,7 +1597,7 @@
     {
       "name": "BlockWallpaper3CubeTube",
       "type": "block",
-      "sortid": 61,
+      "sortid": 67,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_cube_tube",
@@ -1614,7 +1614,7 @@
     {
       "name": "BlockWallpaper3Wall",
       "type": "block",
-      "sortid": 62,
+      "sortid": 68,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_wall",
@@ -1631,7 +1631,7 @@
     {
       "name": "BlockWallpaper3WallCorner",
       "type": "block",
-      "sortid": 63,
+      "sortid": 69,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_wall_corner",
@@ -1648,7 +1648,7 @@
     {
       "name": "BlockWallpaper3StairsVertical",
       "type": "block",
-      "sortid": 64,
+      "sortid": 70,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_stairs_vertical",
@@ -1665,7 +1665,7 @@
     {
       "name": "BlockWallpaper3WallSlim",
       "type": "block",
-      "sortid": 65,
+      "sortid": 71,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_wall_slim",
@@ -1682,7 +1682,7 @@
     {
       "name": "BlockWallpaper3WallBottom",
       "type": "block",
-      "sortid": 66,
+      "sortid": 72,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_wall_bottom",
@@ -1699,7 +1699,7 @@
     {
       "name": "BlockWallpaper3WallSide",
       "type": "block",
-      "sortid": 67,
+      "sortid": 73,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_wall_side",
@@ -1716,7 +1716,7 @@
     {
       "name": "BlockWallpaper3SlabVertical",
       "type": "block",
-      "sortid": 68,
+      "sortid": 74,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_slab_vertical",
@@ -1733,7 +1733,7 @@
     {
       "name": "BlockWallpaper3SlabVerticalSlim",
       "type": "block",
-      "sortid": 69,
+      "sortid": 75,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_slab_vertical_slim",
@@ -1750,7 +1750,7 @@
     {
       "name": "BlockWallpaper3WallTopHalf",
       "type": "block",
-      "sortid": 70,
+      "sortid": 76,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_wall_top_half",
@@ -1767,7 +1767,7 @@
     {
       "name": "BlockWallpaperBottomWall",
       "type": "block",
-      "sortid": 38,
+      "sortid": 42,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_bottom_wall",
@@ -1784,7 +1784,7 @@
     {
       "name": "BlockWallpaper1SlabVertical",
       "type": "block",
-      "sortid": 51,
+      "sortid": 57,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_1_slab_vertical",
@@ -1801,7 +1801,7 @@
     {
       "name": "BlockWallpaper1SlabVerticalSlim",
       "type": "block",
-      "sortid": 52,
+      "sortid": 58,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_1_slab_vertical_slim",
@@ -1818,7 +1818,7 @@
     {
       "name": "BlockWallpaper1BottomSlabVertical",
       "type": "block",
-      "sortid": 54,
+      "sortid": 60,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_1_bottom_slab_vertical",
@@ -1835,7 +1835,7 @@
     {
       "name": "BlockWallpaper1BottomSlabVerticalSlim",
       "type": "block",
-      "sortid": 55,
+      "sortid": 61,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_1_bottom_slab_vertical_slim",
@@ -1852,7 +1852,7 @@
     {
       "name": "BlockWallpaperPanel",
       "type": "block",
-      "sortid": 36,
+      "sortid": 40,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_panel",
@@ -1873,7 +1873,7 @@
     {
       "name": "BlockWallpaper3Panel",
       "type": "block",
-      "sortid": 71,
+      "sortid": 77,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_3_panel",
@@ -1894,7 +1894,7 @@
     {
       "name": "BlockWallpaperBottom2Panel",
       "type": "block",
-      "sortid": 43,
+      "sortid": 47,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_bottom_2_panel",
@@ -1915,7 +1915,7 @@
     {
       "name": "ReturnDebugOverlayId",
       "type": "procedure",
-      "sortid": 145,
+      "sortid": 170,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_debug_overlay_id",
@@ -1936,7 +1936,7 @@
     {
       "name": "DebugOverlay",
       "type": "overlay",
-      "sortid": 146,
+      "sortid": 171,
       "compiles": true,
       "locked_code": false,
       "registry_name": "debug_overlay",
@@ -1950,7 +1950,7 @@
     {
       "name": "ShowDebugOverlay",
       "type": "procedure",
-      "sortid": 147,
+      "sortid": 172,
       "compiles": true,
       "locked_code": false,
       "registry_name": "show_debug_overlay",
@@ -1971,7 +1971,7 @@
     {
       "name": "EBRDebug",
       "type": "command",
-      "sortid": 148,
+      "sortid": 173,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_debug",
@@ -1985,7 +1985,7 @@
     {
       "name": "DebugOverlayCommand",
       "type": "procedure",
-      "sortid": 149,
+      "sortid": 174,
       "compiles": true,
       "locked_code": false,
       "registry_name": "debug_overlay_command",
@@ -2009,7 +2009,7 @@
     {
       "name": "DebugOverlay0",
       "type": "overlay",
-      "sortid": 150,
+      "sortid": 175,
       "compiles": true,
       "locked_code": false,
       "registry_name": "debug_overlay_0",
@@ -2023,7 +2023,7 @@
     {
       "name": "ShowDebugOverlay0",
       "type": "procedure",
-      "sortid": 151,
+      "sortid": 176,
       "compiles": true,
       "locked_code": false,
       "registry_name": "show_debug_overlay_0",
@@ -2044,7 +2044,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayFood",
       "type": "procedure",
-      "sortid": 152,
+      "sortid": 177,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_food",
@@ -2065,7 +2065,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayWater",
       "type": "procedure",
-      "sortid": 153,
+      "sortid": 178,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_water",
@@ -2086,7 +2086,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayMental",
       "type": "procedure",
-      "sortid": 154,
+      "sortid": 179,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_mental",
@@ -2107,7 +2107,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayIntoxication",
       "type": "procedure",
-      "sortid": 155,
+      "sortid": 180,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_intoxication",
@@ -2128,7 +2128,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayVitaminec",
       "type": "procedure",
-      "sortid": 156,
+      "sortid": 181,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_vitaminec",
@@ -2149,7 +2149,7 @@
     {
       "name": "PlayerSurvivalUpdate",
       "type": "procedure",
-      "sortid": 157,
+      "sortid": 182,
       "compiles": true,
       "locked_code": false,
       "registry_name": "player_survival_update",
@@ -2157,14 +2157,31 @@
         "files": [
           "src/main/java/woowz/ebrn/procedures/PlayerSurvivalUpdateProcedure.java"
         ],
-        "dependencies": []
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          }
+        ]
       },
       "path": "~/Player"
     },
     {
       "name": "PlayerUpdate",
       "type": "procedure",
-      "sortid": 158,
+      "sortid": 183,
       "compiles": true,
       "locked_code": false,
       "registry_name": "player_update",
@@ -2176,6 +2193,18 @@
           {
             "name": "entity",
             "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
           }
         ]
       },
@@ -2184,7 +2213,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlaySurvival",
       "type": "procedure",
-      "sortid": 159,
+      "sortid": 184,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_survival",
@@ -2205,7 +2234,7 @@
     {
       "name": "BlockMetalSteps",
       "type": "block",
-      "sortid": 120,
+      "sortid": 145,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps",
@@ -2222,7 +2251,7 @@
     {
       "name": "BlockMetalStepsRailing",
       "type": "block",
-      "sortid": 121,
+      "sortid": 146,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_railing",
@@ -2239,7 +2268,7 @@
     {
       "name": "BlockMetalPlatform",
       "type": "block",
-      "sortid": 123,
+      "sortid": 148,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_platform",
@@ -2256,7 +2285,7 @@
     {
       "name": "BlockMetalSteps1",
       "type": "block",
-      "sortid": 124,
+      "sortid": 149,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_1",
@@ -2273,7 +2302,7 @@
     {
       "name": "BlockMetalSteps1Railing",
       "type": "block",
-      "sortid": 125,
+      "sortid": 150,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_1_railing",
@@ -2290,7 +2319,7 @@
     {
       "name": "BlockMetalPtalform1",
       "type": "block",
-      "sortid": 127,
+      "sortid": 152,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_ptalform_1",
@@ -2307,7 +2336,7 @@
     {
       "name": "BlockWalllamp",
       "type": "block",
-      "sortid": 128,
+      "sortid": 153,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp",
@@ -2324,7 +2353,7 @@
     {
       "name": "BlockWalllamp1",
       "type": "block",
-      "sortid": 129,
+      "sortid": 154,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp_1",
@@ -2341,7 +2370,7 @@
     {
       "name": "BlockWallpaper10StairsVertical",
       "type": "block",
-      "sortid": 96,
+      "sortid": 109,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_10_stairs_vertical",
@@ -2358,7 +2387,7 @@
     {
       "name": "BlockWallpaper10BottomStairsVertical",
       "type": "block",
-      "sortid": 98,
+      "sortid": 111,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_10_bottom_stairs_vertical",
@@ -2375,7 +2404,7 @@
     {
       "name": "BlockConcreteSlabVertical",
       "type": "block",
-      "sortid": 13,
+      "sortid": 14,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_slab_vertical",
@@ -2392,7 +2421,7 @@
     {
       "name": "BlockConcrete1SlabVertical",
       "type": "block",
-      "sortid": 21,
+      "sortid": 24,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_1_slab_vertical",
@@ -2409,7 +2438,7 @@
     {
       "name": "BlockConcrete2SlabVertical",
       "type": "block",
-      "sortid": 17,
+      "sortid": 19,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_2_slab_vertical",
@@ -2426,7 +2455,7 @@
     {
       "name": "BlockConcrete3SlabVertical",
       "type": "block",
-      "sortid": 9,
+      "sortid": 10,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_concrete_3_slab_vertical",
@@ -2443,7 +2472,7 @@
     {
       "name": "BlockWalllampAvenue",
       "type": "block",
-      "sortid": 130,
+      "sortid": 155,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp_avenue",
@@ -2460,7 +2489,7 @@
     {
       "name": "BlockWalllampRivoli",
       "type": "block",
-      "sortid": 131,
+      "sortid": 156,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp_rivoli",
@@ -2477,7 +2506,7 @@
     {
       "name": "BlockWindow",
       "type": "block",
-      "sortid": 116,
+      "sortid": 141,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_window",
@@ -2494,7 +2523,7 @@
     {
       "name": "BlockWindowTop",
       "type": "block",
-      "sortid": 117,
+      "sortid": 142,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_window_top",
@@ -2511,7 +2540,7 @@
     {
       "name": "BlockWindowMiddle",
       "type": "block",
-      "sortid": 118,
+      "sortid": 143,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_window_middle",
@@ -2528,7 +2557,7 @@
     {
       "name": "BlockWindowBottom",
       "type": "block",
-      "sortid": 119,
+      "sortid": 144,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_window_bottom",
@@ -2545,7 +2574,7 @@
     {
       "name": "BlockWallpaperTopCarpetStairs",
       "type": "block",
-      "sortid": 24,
+      "sortid": 28,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_top_carpet_stairs",
@@ -2562,7 +2591,7 @@
     {
       "name": "BlockMetalRailing",
       "type": "block",
-      "sortid": 122,
+      "sortid": 147,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_railing",
@@ -2579,7 +2608,7 @@
     {
       "name": "BlockMetalRailing1",
       "type": "block",
-      "sortid": 126,
+      "sortid": 151,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_railing_1",
@@ -2596,7 +2625,7 @@
     {
       "name": "BlockCarpetTopConcrete",
       "type": "block",
-      "sortid": 102,
+      "sortid": 123,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_carpet_top_concrete",
@@ -2613,7 +2642,7 @@
     {
       "name": "BlockCarpetTopConcrete2",
       "type": "block",
-      "sortid": 103,
+      "sortid": 124,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_carpet_top_concrete_2",
@@ -2630,7 +2659,7 @@
     {
       "name": "BlockWallpaper6Slab",
       "type": "block",
-      "sortid": 89,
+      "sortid": 99,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_6_slab",
@@ -2649,7 +2678,7 @@
     {
       "name": "BlockWallpaper7Slab",
       "type": "block",
-      "sortid": 91,
+      "sortid": 102,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_7_slab",
@@ -2668,7 +2697,7 @@
     {
       "name": "BlockWallpaper7TopConcrete1",
       "type": "block",
-      "sortid": 94,
+      "sortid": 106,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_7_top_concrete_1",
@@ -2685,7 +2714,7 @@
     {
       "name": "BlockWallpaper7TopCarpet2",
       "type": "block",
-      "sortid": 93,
+      "sortid": 105,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_7_top_carpet_2",
@@ -2702,7 +2731,7 @@
     {
       "name": "BlockWallpaper7SlabVertical",
       "type": "block",
-      "sortid": 92,
+      "sortid": 103,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_7_slab_vertical",
@@ -2719,7 +2748,7 @@
     {
       "name": "BlockCeilingGenerator",
       "type": "block",
-      "sortid": 132,
+      "sortid": 157,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_generator",
@@ -2736,7 +2765,7 @@
     {
       "name": "BlockCeiling1Generator",
       "type": "block",
-      "sortid": 133,
+      "sortid": 158,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_1_generator",
@@ -2753,7 +2782,7 @@
     {
       "name": "BlockCeilingLampGenerator",
       "type": "block",
-      "sortid": 134,
+      "sortid": 159,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp_generator",
@@ -2770,7 +2799,7 @@
     {
       "name": "GeneratorCeiling",
       "type": "procedure",
-      "sortid": 160,
+      "sortid": 185,
       "compiles": true,
       "locked_code": false,
       "registry_name": "generator_ceiling",
@@ -2806,7 +2835,7 @@
     {
       "name": "GeneratorCeilingLamp",
       "type": "procedure",
-      "sortid": 161,
+      "sortid": 186,
       "compiles": true,
       "locked_code": false,
       "registry_name": "generator_ceiling_lamp",
@@ -2838,7 +2867,7 @@
     {
       "name": "BlockWallpaper8Slab",
       "type": "block",
-      "sortid": 77,
+      "sortid": 84,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_8_slab",
@@ -2857,7 +2886,7 @@
     {
       "name": "BlockWallpaper9Slab",
       "type": "block",
-      "sortid": 81,
+      "sortid": 88,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_9_slab",
@@ -2876,7 +2905,7 @@
     {
       "name": "BlockWallpaper4Slab",
       "type": "block",
-      "sortid": 85,
+      "sortid": 92,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_4_slab",
@@ -2895,7 +2924,7 @@
     {
       "name": "BlockWallpaper5Slab",
       "type": "block",
-      "sortid": 87,
+      "sortid": 95,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_5_slab",
@@ -2914,7 +2943,7 @@
     {
       "name": "BlockWallpaper11",
       "type": "block",
-      "sortid": 162,
+      "sortid": 113,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_11",
@@ -2931,7 +2960,7 @@
     {
       "name": "BlockWallpaper12",
       "type": "block",
-      "sortid": 163,
+      "sortid": 114,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_12",
@@ -2948,7 +2977,7 @@
     {
       "name": "BlockWallpaper13",
       "type": "block",
-      "sortid": 164,
+      "sortid": 115,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_13",
@@ -2965,7 +2994,7 @@
     {
       "name": "BlockWallpaper14",
       "type": "block",
-      "sortid": 165,
+      "sortid": 116,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_wallpaper_14",
@@ -2982,7 +3011,7 @@
     {
       "name": "BlockPlanks",
       "type": "block",
-      "sortid": 166,
+      "sortid": 134,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_planks",
@@ -2999,7 +3028,7 @@
     {
       "name": "BlockPlanks1",
       "type": "block",
-      "sortid": 167,
+      "sortid": 135,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_planks_1",
@@ -3016,7 +3045,7 @@
     {
       "name": "BlockPlanks2",
       "type": "block",
-      "sortid": 168,
+      "sortid": 136,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_planks_2",
@@ -3033,7 +3062,7 @@
     {
       "name": "BlockPlanks3",
       "type": "block",
-      "sortid": 169,
+      "sortid": 137,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_planks_3",
@@ -3046,6 +3075,516 @@
         ]
       },
       "path": "~/Blocks"
+    },
+    {
+      "name": "ReturnPlayerValueDebugOverlayTemperature",
+      "type": "procedure",
+      "sortid": 187,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "return_player_value_debug_overlay_temperature",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/ReturnPlayerValueDebugOverlayTemperatureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Overlays/Procedures"
+    },
+    {
+      "name": "EBRFullUpPlayerValues",
+      "type": "command",
+      "sortid": 188,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ebr_full_up_player_values",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/command/EBRFullUpPlayerValuesCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "FullUpPlayerValues",
+      "type": "procedure",
+      "sortid": 189,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "full_up_player_values",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/FullUpPlayerValuesProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures"
+    },
+    {
+      "name": "BlockWallpaper5SlabVertical",
+      "type": "block",
+      "sortid": 96,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_5_slab_vertical",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockWallpaper5SlabVerticalBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_5_slab_vertical.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_5_slab_vertical.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_5_slab_vertical.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper4SlabVertical",
+      "type": "block",
+      "sortid": 93,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_4_slab_vertical",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockWallpaper4SlabVerticalBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_4_slab_vertical.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_4_slab_vertical.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_4_slab_vertical.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper10TopCarpet2",
+      "type": "block",
+      "sortid": 112,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_10_top_carpet_2",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockWallpaper10TopCarpet2Block.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_10_top_carpet_2.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_10_top_carpet_2.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_10_top_carpet_2.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper14TopCarpet2",
+      "type": "block",
+      "sortid": 119,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_14_top_carpet_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_14_top_carpet_2.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper14TopCarpet2Block.java",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_14_top_carpet_2.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_14_top_carpet_2.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaperTopCarpet2",
+      "type": "block",
+      "sortid": 53,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_top_carpet_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_top_carpet_2.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaperTopCarpet2Block.java",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_top_carpet_2.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_top_carpet_2.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper6Stairs",
+      "type": "block",
+      "sortid": 98,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_6_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_6_stairs_outer.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_6_stairs_inner.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_6_stairs.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_6_stairs.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper6StairsBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_6_stairs.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper7Stairs",
+      "type": "block",
+      "sortid": 101,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_7_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_7_stairs.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_7_stairs_inner.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper7StairsBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_7_stairs_outer.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_7_stairs.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_7_stairs.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper7StairsVertical",
+      "type": "block",
+      "sortid": 104,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_7_stairs_vertical",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_7_stairs_vertical.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper7StairsVerticalBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_7_stairs_vertical.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_7_stairs_vertical.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaperTop1",
+      "type": "block",
+      "sortid": 49,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_top_1",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockWallpaperTop1Block.java",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_top_1.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_top_1.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_top_1.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper3Top1",
+      "type": "block",
+      "sortid": 82,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_3_top_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_3_top_1.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_3_top_1.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_3_top_1.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper3Top1Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper14BottomCeiling",
+      "type": "block",
+      "sortid": 117,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_14_bottom_ceiling",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_14_bottom_ceiling.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper14BottomCeilingBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_14_bottom_ceiling.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_14_bottom_ceiling.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper14BottomCeiling1",
+      "type": "block",
+      "sortid": 118,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_14_bottom_ceiling_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_14_bottom_ceiling_1.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_14_bottom_ceiling_1.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper14BottomCeiling1Block.java",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_14_bottom_ceiling_1.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockConcreteWallTopHalf",
+      "type": "block",
+      "sortid": 15,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_concrete_wall_top_half",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_concrete_wall_top_half.json",
+          "src/main/java/woowz/ebrn/block/BlockConcreteWallTopHalfBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_concrete_wall_top_half.json",
+          "src/main/resources/assets/ebr/models/block/block_concrete_wall_top_half.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockConcrete1WallTopHalf",
+      "type": "block",
+      "sortid": 25,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_concrete_1_wall_top_half",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_concrete_1_wall_top_half.json",
+          "src/main/resources/assets/ebr/models/block/block_concrete_1_wall_top_half.json",
+          "src/main/java/woowz/ebrn/block/BlockConcrete1WallTopHalfBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_concrete_1_wall_top_half.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockConcrete2WallTopHalf",
+      "type": "block",
+      "sortid": 20,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_concrete_2_wall_top_half",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockConcrete2WallTopHalfBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_concrete_2_wall_top_half.json",
+          "src/main/resources/assets/ebr/models/block/block_concrete_2_wall_top_half.json",
+          "src/main/resources/assets/ebr/models/item/block_concrete_2_wall_top_half.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockConcrete3WallTopHalf",
+      "type": "block",
+      "sortid": 9,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_concrete_3_wall_top_half",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_concrete_3_wall_top_half.json",
+          "src/main/resources/assets/ebr/models/block/block_concrete_3_wall_top_half.json",
+          "src/main/java/woowz/ebrn/block/BlockConcrete3WallTopHalfBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_concrete_3_wall_top_half.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaper7FrontWallpaper14",
+      "type": "block",
+      "sortid": 107,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_7_front_wallpaper_14",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_7_front_wallpaper_14.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_7_front_wallpaper_14.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaper7FrontWallpaper14Block.java",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_7_front_wallpaper_14.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "ReturnPlayerValueDebugOverlayHealth",
+      "type": "procedure",
+      "sortid": 190,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "return_player_value_debug_overlay_health",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/ReturnPlayerValueDebugOverlayHealthProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Overlays/Procedures"
+    },
+    {
+      "name": "ReturnPlayer",
+      "type": "procedure",
+      "sortid": 191,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "return_player",
+      "metadata": {
+        "return_type": "entity",
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/ReturnPlayerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Player"
+    },
+    {
+      "name": "PlayerTemperature",
+      "type": "procedure",
+      "sortid": 192,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_temperature",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/PlayerTemperatureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Player"
+    },
+    {
+      "name": "PlayerNutritional",
+      "type": "procedure",
+      "sortid": 193,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_nutritional",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/PlayerNutritionalProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Player"
+    },
+    {
+      "name": "EBRsetvalue",
+      "type": "command",
+      "sortid": 194,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eb_rsetvalue",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/command/EBRsetvalueCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "SetPlayerValueFWMVI",
+      "type": "procedure",
+      "sortid": 195,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "set_player_value_fwmvi",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/SetPlayerValueFWMVIProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures"
+    },
+    {
+      "name": "EBRSetHealth",
+      "type": "command",
+      "sortid": 196,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ebr_set_health",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/command/EBRSetHealthCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "SetHealthCommand",
+      "type": "procedure",
+      "sortid": 197,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "set_health_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/SetHealthCommandProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures"
     }
   ],
   "variable_elements": [
@@ -3092,18 +3631,35 @@
       "value": "0"
     },
     {
-      "name": "Survival",
+      "name": "survival",
       "type": "logic",
       "scope": "player_persistent",
       "value": "false"
+    },
+    {
+      "name": "temperature",
+      "type": "number",
+      "scope": "player_lifetime",
+      "value": "20.0"
     }
   ],
-  "sound_elements": [],
+  "sound_elements": [
+    {
+      "name": "empty",
+      "files": [
+        "empty"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    }
+  ],
   "language_map": {
     "en_us": {
       "block.ebr.block_wallpaper_slab_vertical_slim": "Обои (повёрнутая тонкая плита)",
+      "block.ebr.block_wallpaper_4_slab_vertical": "Обои (бледные, пустые) (повёрнутая плита)",
       "block.ebr.block_wallpaper_wall_side": "Обои (крайний столб)",
       "block.ebr.block_concrete_3_stairs": "Бетон (светлый) (ступеньки)",
+      "block.ebr.block_wallpaper_7_front_wallpaper_14": "Обои (тёмные) (спереди обои (старые))",
       "block.ebr.block_metal_steps_railing": "Металические ступеньки (ржавые) (с перилами)",
       "block.ebr.block_wallpaper_3_slab_vertical_slim": "Обои (пустые) (повёрнутая тонкая плита)",
       "block.ebr.block_wallpaper_top_carpet": "Обои (сверху ковёр)",
@@ -3117,8 +3673,8 @@
       "block.ebr.block_carpet_2": "Ковёр (тёмный)",
       "block.ebr.block_wallpaper_wall_bottom": "Обои (стена плита)",
       "block.ebr.block_carpet": "Ковёр",
-      "block.ebr.block_carpet_top_concrete": "Ковёр (сверху бетон)",
       "block.ebr.block_walllamp_1": "Настенная лампа (старая)",
+      "block.ebr.block_carpet_top_concrete": "Ковёр (сверху бетон)",
       "block.ebr.block_ceiling_lamp": "Потолочная лампа",
       "block.ebr.block_wallpaper_1_bottom_1": "Обои (в горошек) (белый плинтус)",
       "block.ebr.block_wallpaper_1_bottom_2": "Обои (в горошек) (плинтус)",
@@ -3127,25 +3683,30 @@
       "block.ebr.block_concrete_slab": "Бетон (плита)",
       "block.ebr.block_wallpaper_bottom_ceiling": "Обои (снизу потолок)",
       "block.ebr.block_wallpaper_wall_slim": "Обои (тонкая стена)",
+      "block.ebr.block_wallpaper_3_top_1": "Обои (пустые) (тёмная галтель)",
       "block.ebr.block_metal_ptalform_1": "Металлическая платформа",
       "block.ebr.block_ceiling_lamp_off": "Потолочная лампа (выключенная)",
       "block.ebr.block_wallpaper_1_slab_vertical": "Обои (в горошек) (повёрнутая плита)",
       "block.ebr.block_metal_platform": "Металлическая платформа (ржавая)",
       "block.ebr.block_ceiling_lamp_generator": "Потолочная лампа [ГЕНЕРАТОР]",
       "block.ebr.block_wallpaper_stairs_vertical": "Обои (повёрнутая лестница)",
+      "block.ebr.block_wallpaper_top_1": "Обои (тёмная галтель)",
       "block.ebr.block_metal_steps_1_railing": "Металические ступеньки (с перилами)",
       "block.ebr.block_black": "Чёрный",
       "block.ebr.block_concrete_2_stairs": "Бетон (жёлтый) (ступеньки)",
+      "block.ebr.block_wallpaper_7_stairs": "Обои (тёмные) (ступеньки)",
       "block.ebr.block_wallpaper_bottom_ceiling_1": "Обои (снизу потолок (инвертированный))",
       "block.ebr.block_ceiling_generator": "Потолок [ГЕНЕРАТОР]",
       "block.ebr.block_wallpaper_3_wall": "Обои (пустые) (стена)",
       "block.ebr.block_wallpaper_3_stairs": "Обои (пустые) (ступеньки)",
       "block.ebr.block_wallpaper_bottom_2_panel": "Обои (панель) (плинтус)",
       "block.ebr.block_metal_railing": "Перила (ржавые)",
+      "block.ebr.block_concrete_3_wall_top_half": "Бетон (светлый) (половина плиты сверху)",
       "block.ebr.block_window_top": "Окно (верх)",
       "item_group.ebr.ebr_test_catergory": "EBR",
       "block.ebr.block_walllamp": "Настенная лампа",
       "block.ebr.block_wallpaper_wall": "Обои (стена)",
+      "block.ebr.block_concrete_2_wall_top_half": "Бетон (жёлтый) (половина плиты сверху)",
       "block.ebr.block_walllamp_avenue": "Настенная лампа (уличная)",
       "block.ebr.block_wallpaper_4_slab": "Обои (бледные, пустые) (плита)",
       "block.ebr.block_metal_steps": "Металические ступеньки (ржавые)",
@@ -3162,6 +3723,8 @@
       "block.ebr.block_wallpaper_bottom_2": "Обои (плинтус)",
       "block.ebr.block_wip": "В разработке",
       "block.ebr.block_metal_steps_1": "Металические ступеньки",
+      "block.ebr.block_wallpaper_top_carpet_2": "Обои (сверху ковёр (тёмный))",
+      "block.ebr.block_wallpaper_14_bottom_ceiling": "Обои (старые) (снизу потолок)",
       "block.ebr.block_concrete_1_slab": "Бетон (тёмный) (плита)",
       "block.ebr.block_wallpaper_slab_vertical": "Обои (повёрнутая плита)",
       "block.ebr.block_window": "Окно",
@@ -3172,12 +3735,14 @@
       "block.ebr.block_wallpaper_1": "Обои (в горошек)",
       "block.ebr.block_wallpaper_bottom": "Обои (навесной плинтус)",
       "block.ebr.block_window_bottom": "Окно (низ)",
+      "block.ebr.block_wallpaper_14_top_carpet_2": "Обои (старые) (сверху ковёр (тёмный))",
       "block.ebr.block_wallpaper_2": "Обои (линии)",
       "block.ebr.block_wallpaper_3": "Обои (пустые)",
       "block.ebr.block_wallpaper_3_wall_slim": "Обои (пустые) (тонкая стена)",
       "block.ebr.block_wallpaper_4": "Обои (бледные, пустые)",
       "block.ebr.block_ceiling_lamp_glitching": "Потолочная лампа (мигающая)",
       "block.ebr.block_window_middle": "Окно (середина)",
+      "block.ebr.block_concrete_1_wall_top_half": "Бетон (тёмный) (половина плиты сверху)",
       "block.ebr.block_wallpaper_3_bottom_2": "Обои (пустые) (плинтус)",
       "block.ebr.block_wallpaper_1_slab_vertical_slim": "Обои (в горошек) (повёрнутая тонкая плита)",
       "block.ebr.block_wallpaper_3_bottom_1": "Обои (пустые) (белый плинтус)",
@@ -3187,7 +3752,10 @@
       "block.ebr.block_wallpaper_3_bottom": "Обои (пустые) (навесной плинтус)",
       "block.ebr.block_wallpaper_9": "Обои (серые, пустые)",
       "block.ebr.block_ceiling_1_generator": "Потолок (инвертированный) [ГЕНЕРАТОР]",
+      "block.ebr.block_wallpaper_7_stairs_vertical": "Обои (тёмные) (повёрнутая лестница)",
       "block.ebr.block_wallpaper_1_bottom_slab_vertical_slim": "Обои (в горошек) (навесной плинтус) (повёрнутая тонкая плита)",
+      "block.ebr.block_wallpaper_5_slab_vertical": "Обои (бледные) (повёрнутая плита)",
+      "block.ebr.block_concrete_wall_top_half": "Бетон (половина плиты сверху)",
       "block.ebr.block_concrete_1_slab_vertical": "Бетон (тёмный) (повёрнутая плита)",
       "block.ebr.block_wallpaper_3_top": "Обои (пустые) (галтель)",
       "block.ebr.block_wallpaper_3_panel": "Обои (пустые) (панель)",
@@ -3199,6 +3767,7 @@
       "block.ebr.block_wallpaper_panel": "Обои (панель)",
       "block.ebr.block_wallpaper_top": "Обои (галтель)",
       "block.ebr.block_concrete_wall": "Бетон (стена)",
+      "block.ebr.block_wallpaper_6_stairs": "Обои (тёмные, пустые) (ступеньки)",
       "block.ebr.block_metal_railing_1": "Перила",
       "block.ebr.block_ceiling_lamp_glitching_off": "Потолочная лампа (мигающая) (выключенная)",
       "block.ebr.block_carpet_stairs": "Ковёр (ступеньки)",
@@ -3235,6 +3804,7 @@
       "block.ebr.block_wallpaper_3_wall_corner": "Обои (пустые) (угол)",
       "block.ebr.block_concrete_1": "Бетон (тёмный)",
       "block.ebr.block_planks": "Доски",
+      "block.ebr.block_wallpaper_14_bottom_ceiling_1": "Обои (старые) (снизу потолок (инвертированный))",
       "block.ebr.block_wallpaper_3_wall_side": "Обои (пустые) (крайний столб)",
       "block.ebr.block_wallpaper_3_cube_tube": "Обои (пустые) (столб)",
       "block.ebr.block_concrete_2_slab_vertical": "Бетон (жёлтый) (повёрнутая плита)",
@@ -3243,6 +3813,8 @@
       "block.ebr.block_wallpaper_3_wall_top_half": "Обои (пустые) (половина плиты сверху)",
       "block.ebr.block_carpet_top_concrete_2": "Ковёр (сверху бетон (жёлтый))",
       "block.ebr.block_concrete_stairs": "Бетон (ступеньки)",
+      "block.ebr.block_wallpaper_10_top_carpet_2": "Обои (с голубым) (сверху ковёр (тёмный))",
+      "subtitles.empty": "",
       "block.ebr.block_concrete_1_stairs": "Бетон (тёмный) (ступеньки)",
       "block.ebr.block_wallpaper_7_top_carpet_2": "Обои (тёмные) (сверху ковёр (тёмный))"
     }

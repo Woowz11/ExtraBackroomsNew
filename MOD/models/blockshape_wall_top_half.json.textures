@@ -13,6 +13,34 @@
         "2": "wallpaper3"
       },
       "name": "smooth"
+    },
+    "concrete": {
+      "map": {
+        "1": "concrete",
+        "2": "concrete"
+      },
+      "name": "concrete"
+    },
+    "concrete1": {
+      "map": {
+        "1": "concrete_1",
+        "2": "concrete_1"
+      },
+      "name": "concrete1"
+    },
+    "concrete2": {
+      "map": {
+        "1": "concrete_2",
+        "2": "concrete_2"
+      },
+      "name": "concrete2"
+    },
+    "concrete3": {
+      "map": {
+        "1": "concrete_3",
+        "2": "concrete_3"
+      },
+      "name": "concrete3"
     }
   }
 }

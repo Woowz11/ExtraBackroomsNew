@@ -1,0 +1,65 @@
+package woowz.ebrn.procedures;
+
+import woowz.ebrn.network.EbrModVariables;
+
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.network.chat.Component;
+import net.minecraft.commands.arguments.EntityArgument;
+import net.minecraft.commands.CommandSourceStack;
+
+import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import com.mojang.brigadier.context.CommandContext;
+
+public class FullUpPlayerValuesProcedure {
+	public static void execute(CommandContext<CommandSourceStack> arguments, Entity entity) {
+		if (entity == null)
+			return;
+		try {
+			for (Entity entityiterator : EntityArgument.getEntities(arguments, "plr")) {
+				if (entity instanceof Player _player && !_player.level.isClientSide())
+					_player.displayClientMessage(Component.literal(
+							("\u00A7a\u0423\u0441\u043F\u0435\u0448\u043D\u043E \u0432\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u044B \u043F\u043E\u0442\u0440\u0435\u0431\u043D\u043E\u0441\u0442\u0438 \u0438\u0433\u0440\u043E\u043A\u0430 [\u00A72"
+									+ entityiterator.getDisplayName().getString() + "\u00A7a]!")),
+							false);
+				{
+					double _setval = 100;
+					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.food = _setval;
+						capability.syncPlayerVariables(entityiterator);
+					});
+				}
+				{
+					double _setval = 100;
+					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.water = _setval;
+						capability.syncPlayerVariables(entityiterator);
+					});
+				}
+				{
+					double _setval = 100;
+					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.mental = _setval;
+						capability.syncPlayerVariables(entityiterator);
+					});
+				}
+				{
+					double _setval = 100;
+					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.vitamine_c = _setval;
+						capability.syncPlayerVariables(entityiterator);
+					});
+				}
+				{
+					double _setval = 0;
+					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.intoxication = _setval;
+						capability.syncPlayerVariables(entityiterator);
+					});
+				}
+			}
+		} catch (CommandSyntaxException e) {
+			e.printStackTrace();
+		}
+	}
+}

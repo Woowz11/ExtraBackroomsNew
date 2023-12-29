@@ -132,14 +132,14 @@ key_key.voice_chat_adjust_volumes:key.keyboard.unknown
 key_key.prone:key.keyboard.unknown
 key_key.prone.toggle:key.keyboard.c
 key_key.firstperson.toggle:key.keyboard.unknown
-soundCategory_master:1.0
+soundCategory_master:0.5
 soundCategory_music:0.0
 soundCategory_record:1.0
 soundCategory_weather:1.0
 soundCategory_block:1.0
 soundCategory_hostile:1.0
 soundCategory_neutral:1.0
-soundCategory_player:1.0
+soundCategory_player:0.5
 soundCategory_ambient:1.0
 soundCategory_voice:1.0
 modelPart_cape:true

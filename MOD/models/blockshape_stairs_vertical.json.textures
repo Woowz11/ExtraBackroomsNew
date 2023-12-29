@@ -27,6 +27,13 @@
         "2": "wallpaper10"
       },
       "name": "blue_bottom"
+    },
+    "dark": {
+      "map": {
+        "1": "wallpaper7",
+        "2": "wallpaper7"
+      },
+      "name": "dark"
     }
   }
 }

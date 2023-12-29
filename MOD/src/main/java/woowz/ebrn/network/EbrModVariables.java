@@ -73,13 +73,14 @@ public class EbrModVariables {
 			PlayerVariables original = ((PlayerVariables) event.getOriginal().getCapability(PLAYER_VARIABLES_CAPABILITY, null).orElse(new PlayerVariables()));
 			PlayerVariables clone = ((PlayerVariables) event.getEntity().getCapability(PLAYER_VARIABLES_CAPABILITY, null).orElse(new PlayerVariables()));
 			clone.debug_overlay_id = original.debug_overlay_id;
-			clone.Survival = original.Survival;
+			clone.survival = original.survival;
 			if (!event.isWasDeath()) {
 				clone.food = original.food;
 				clone.water = original.water;
 				clone.mental = original.mental;
 				clone.vitamine_c = original.vitamine_c;
 				clone.intoxication = original.intoxication;
+				clone.temperature = original.temperature;
 			}
 		}
 
@@ -254,7 +255,8 @@ public class EbrModVariables {
 		public double mental = 100.0;
 		public double vitamine_c = 100.0;
 		public double intoxication = 0;
-		public boolean Survival = false;
+		public boolean survival = false;
+		public double temperature = 20.0;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -269,7 +271,8 @@ public class EbrModVariables {
 			nbt.putDouble("mental", mental);
 			nbt.putDouble("vitamine_c", vitamine_c);
 			nbt.putDouble("intoxication", intoxication);
-			nbt.putBoolean("Survival", Survival);
+			nbt.putBoolean("survival", survival);
+			nbt.putDouble("temperature", temperature);
 			return nbt;
 		}
 
@@ -281,7 +284,8 @@ public class EbrModVariables {
 			mental = nbt.getDouble("mental");
 			vitamine_c = nbt.getDouble("vitamine_c");
 			intoxication = nbt.getDouble("intoxication");
-			Survival = nbt.getBoolean("Survival");
+			survival = nbt.getBoolean("survival");
+			temperature = nbt.getDouble("temperature");
 		}
 	}
 
@@ -312,7 +316,8 @@ public class EbrModVariables {
 					variables.mental = message.data.mental;
 					variables.vitamine_c = message.data.vitamine_c;
 					variables.intoxication = message.data.intoxication;
-					variables.Survival = message.data.Survival;
+					variables.survival = message.data.survival;
+					variables.temperature = message.data.temperature;
 				}
 			});
 			context.setPacketHandled(true);

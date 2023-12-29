@@ -69,6 +69,20 @@
         "2": "wallpaper7"
       },
       "name": "dark"
+    },
+    "light": {
+      "map": {
+        "1": "wallpaper5",
+        "2": "wallpaper5"
+      },
+      "name": "light"
+    },
+    "light_smooth": {
+      "map": {
+        "1": "wallpaper4",
+        "2": "wallpaper4"
+      },
+      "name": "light_smooth"
     }
   }
 }

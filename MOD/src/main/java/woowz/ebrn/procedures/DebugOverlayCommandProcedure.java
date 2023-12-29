@@ -14,11 +14,11 @@ public class DebugOverlayCommandProcedure {
 	public static void execute(CommandContext<CommandSourceStack> arguments, Entity entity) {
 		if (entity == null)
 			return;
-		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).debug_overlay_id == DoubleArgumentType.getDouble(arguments, "id")) {
+		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).debug_overlay_id == Math.round(DoubleArgumentType.getDouble(arguments, "id"))) {
 			if (entity instanceof Player _player && !_player.level.isClientSide())
 				_player.displayClientMessage(Component.literal("\u00A7c\u0423\u0436\u0435 \u0432\u044B\u0431\u0440\u0430\u043D \u044D\u0442\u043E\u0442 \u0430\u0439\u0434\u0438!"), false);
 		} else {
-			if (DoubleArgumentType.getDouble(arguments, "id") == -1) {
+			if (Math.round(DoubleArgumentType.getDouble(arguments, "id")) == -1) {
 				if (entity instanceof Player _player && !_player.level.isClientSide())
 					_player.displayClientMessage(
 							Component.literal(
@@ -30,7 +30,7 @@ public class DebugOverlayCommandProcedure {
 			}
 		}
 		{
-			double _setval = DoubleArgumentType.getDouble(arguments, "id");
+			double _setval = Math.round(DoubleArgumentType.getDouble(arguments, "id"));
 			entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
 				capability.debug_overlay_id = _setval;
 				capability.syncPlayerVariables(entity);

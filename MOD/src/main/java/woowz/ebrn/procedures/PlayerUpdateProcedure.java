@@ -20,15 +20,15 @@ public class PlayerUpdateProcedure {
 	@SubscribeEvent
 	public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
 		if (event.phase == TickEvent.Phase.END) {
-			execute(event, event.player);
+			execute(event, event.player.getX(), event.player.getY(), event.player.getZ(), event.player);
 		}
 	}
 
-	public static void execute(Entity entity) {
-		execute(null, entity);
+	public static void execute(double x, double y, double z, Entity entity) {
+		execute(null, x, y, z, entity);
 	}
 
-	private static void execute(@Nullable Event event, Entity entity) {
+	private static void execute(@Nullable Event event, double x, double y, double z, Entity entity) {
 		if (entity == null)
 			return;
 		{
@@ -54,12 +54,12 @@ public class PlayerUpdateProcedure {
 				}
 			}.checkGamemode(entity);
 			entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-				capability.Survival = _setval;
+				capability.survival = _setval;
 				capability.syncPlayerVariables(entity);
 			});
 		}
-		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).Survival) {
-			PlayerSurvivalUpdateProcedure.execute();
+		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
+			PlayerSurvivalUpdateProcedure.execute(x, y, z, entity);
 		}
 	}
 }
