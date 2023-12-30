@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "side": "ebr:block/ceiling_side",
+        "end": "ebr:block/ceiling"
+    }
+}

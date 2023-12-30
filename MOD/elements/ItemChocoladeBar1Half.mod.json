@@ -1,0 +1,61 @@
+{
+  "_fv": 57,
+  "_type": "item",
+  "definition": {
+    "renderType": 1,
+    "texture": "chocolade_bar2",
+    "customModelName": "model_chocolade_bar_half:yellow",
+    "customProperties": {},
+    "states": [],
+    "name": "Шоколадный батончик",
+    "rarity": "COMMON",
+    "creativeTab": {
+      "value": "CUSTOM:EBRCategoryItems"
+    },
+    "stackSize": 2,
+    "enchantability": 0,
+    "useDuration": 40,
+    "toolType": 1.0,
+    "damageCount": 0,
+    "recipeRemainder": {
+      "value": ""
+    },
+    "destroyAnyBlock": false,
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "specialInformation": {
+      "fixedValue": [
+        "§7Состав: сахар, какао-масло, молоко сухое цельное, какао тертое, сыворотка молочная сухая, молочный жир, Е476, фундук целый, жир специального назначения, молоко сухое обезжиренное"
+      ]
+    },
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "guiBoundTo": "<NONE>",
+    "inventorySize": 9,
+    "inventoryStackSize": 64,
+    "onRightClickedOnBlock": {
+      "name": "PlaceItem"
+    },
+    "onFinishUsingItem": {
+      "name": "EatChocoladeBar"
+    },
+    "enableRanged": false,
+    "shootConstantly": false,
+    "projectile": {
+      "value": "Arrow"
+    },
+    "isFood": true,
+    "nutritionalValue": 0,
+    "saturation": 0.0,
+    "eatResultItem": {
+      "value": ""
+    },
+    "isMeat": false,
+    "isAlwaysEdible": true,
+    "animation": "eat"
+  }
+}

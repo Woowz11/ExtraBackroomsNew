@@ -28,7 +28,7 @@
     "damageVsEntity": 0.0,
     "specialInformation": {
       "fixedValue": [
-        "Внутри жидкость красного непрозрачного цвета"
+        "§7Внутри жидкость красного непрозрачного цвета"
       ]
     },
     "glowCondition": {

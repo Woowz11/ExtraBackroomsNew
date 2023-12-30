@@ -59,6 +59,7 @@ public class PlayerUpdateProcedure {
 				capability.syncPlayerVariables(entity);
 			});
 		}
+		LookedPositionProcedure.execute(entity);
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
 			PlayerSurvivalUpdateProcedure.execute(world, x, y, z, entity);
 		}

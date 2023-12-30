@@ -1,0 +1,55 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Blocks",
+    "items": [],
+    "blocks": [
+      {
+        "value": "CUSTOM:BlockConcreteSlab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaperSlab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper3Slab"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete1Slab"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete2Slab"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete3Slab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper6Slab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper7Slab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper8Slab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper9Slab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper4Slab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper5Slab"
+      },
+      {
+        "value": "CUSTOM:BlockBricksSlab"
+      }
+    ],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "slabs",
+    "namespace": "minecraft"
+  }
+}

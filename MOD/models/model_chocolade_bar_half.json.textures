@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "chocolade_bar"
+      },
+      "name": "default"
+    },
+    "yellow": {
+      "map": {
+        "0": "chocolade_bar2"
+      },
+      "name": "yellow"
+    }
+  }
+}

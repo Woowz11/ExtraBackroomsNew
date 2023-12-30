@@ -1,0 +1,58 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Blocks",
+    "items": [],
+    "blocks": [
+      {
+        "value": "CUSTOM:BlockConcreteStairs"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaperStairs"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper3Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete1Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete2Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete3Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockCarpetStairs"
+      },
+      {
+        "value": "CUSTOM:BlockCarpet1Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockCarpet2Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockCarpet3Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaperTopCarpetStairs"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper6Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper7Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockBricksStairs"
+      }
+    ],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "strairs",
+    "namespace": "minecraft"
+  }
+}

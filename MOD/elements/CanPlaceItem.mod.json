@@ -1,0 +1,22 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Blocks",
+    "items": [],
+    "blocks": [
+      {
+        "value": "CUSTOM:BlockMetalPlatform"
+      },
+      {
+        "value": "CUSTOM:BlockMetalPtalform1"
+      }
+    ],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "can_place_item",
+    "namespace": "mod"
+  }
+}

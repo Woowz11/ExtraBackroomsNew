@@ -1,0 +1,6 @@
+{
+  "parent": "ebr:block/lc_6",
+  "textures": {
+    "texture": "ebr:block/ceiling"
+  }
+}

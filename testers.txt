@@ -1,2 +1,3 @@
-Тир лист тестеров!!!! ник : дискорд
-[1] your local russian : your_local_russian
+Тир лист тестеров!!!! ник : дискорд : значимость
+[1] cyberpaul red. : cyberpaul_red : построил [1 крутой уровень]
+[2] your local russian : your_local_russian : построил [2 обычных уровня]

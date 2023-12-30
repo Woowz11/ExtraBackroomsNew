@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "ebr:block/bricks",
+    "up": "ebr:block/concrete_2",
+    "north": "ebr:block/bricks_top_concrete2",
+    "east": "ebr:block/bricks_top_concrete2",
+    "south": "ebr:block/bricks_top_concrete2",
+    "west": "ebr:block/bricks_top_concrete2",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_stairs_perila_right",
+  "textures": {
+    "all": "ebr:block/model_rustladder",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/model_rustladder"
+  },
+  "render_type": "cutout"
+}

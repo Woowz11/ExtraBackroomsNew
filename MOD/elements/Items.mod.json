@@ -57,6 +57,18 @@
       },
       {
         "value": "CUSTOM:ItemBottleBloodHalf"
+      },
+      {
+        "value": "CUSTOM:ItemChocoladeBar"
+      },
+      {
+        "value": "CUSTOM:ItemChocoladeBarHalf"
+      },
+      {
+        "value": "CUSTOM:ItemChocoladeBar1"
+      },
+      {
+        "value": "CUSTOM:ItemChocoladeBar1Half"
       }
     ],
     "blocks": [],

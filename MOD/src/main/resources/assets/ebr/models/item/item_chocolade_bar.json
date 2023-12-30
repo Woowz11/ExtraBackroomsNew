@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/model_chocolade_bar",
+  "textures": {
+    "0": "ebr:block/chocolade_bar",
+    "particle": "ebr:item/chocolade_bar"
+  }
+}

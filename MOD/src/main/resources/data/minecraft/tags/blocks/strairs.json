@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "ebr:block_bricks_stairs",
+    "ebr:block_concrete_3_stairs",
+    "ebr:block_carpet_1_stairs",
+    "ebr:block_carpet_stairs",
+    "ebr:block_concrete_stairs",
+    "ebr:block_concrete_1_stairs",
+    "ebr:block_carpet_3_stairs",
+    "ebr:block_wallpaper_top_carpet_stairs",
+    "ebr:block_wallpaper_3_stairs",
+    "ebr:block_concrete_2_stairs",
+    "ebr:block_wallpaper_6_stairs",
+    "ebr:block_wallpaper_stairs",
+    "ebr:block_wallpaper_7_stairs",
+    "ebr:block_carpet_2_stairs"
+  ]
+}

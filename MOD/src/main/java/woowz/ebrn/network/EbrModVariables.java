@@ -17,6 +17,7 @@ import net.minecraftforge.common.capabilities.CapabilityToken;
 import net.minecraftforge.common.capabilities.CapabilityManager;
 import net.minecraftforge.common.capabilities.Capability;
 
+import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.saveddata.SavedData;
 import net.minecraft.world.level.ServerLevelAccessor;
 import net.minecraft.world.level.LevelAccessor;
@@ -28,6 +29,8 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.nbt.Tag;
+import net.minecraft.nbt.ListTag;
+import net.minecraft.nbt.DoubleTag;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.core.Direction;
 import net.minecraft.client.Minecraft;
@@ -82,6 +85,7 @@ public class EbrModVariables {
 				clone.intoxication = original.intoxication;
 				clone.temperature = original.temperature;
 				clone.Drinked_Liquid_Pain = original.Drinked_Liquid_Pain;
+				clone.LookedPosition = original.LookedPosition;
 			}
 		}
 
@@ -259,6 +263,7 @@ public class EbrModVariables {
 		public boolean survival = false;
 		public double temperature = 20.0;
 		public boolean Drinked_Liquid_Pain = false;
+		public Vec3 LookedPosition = Vec3.ZERO;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -276,6 +281,13 @@ public class EbrModVariables {
 			nbt.putBoolean("survival", survival);
 			nbt.putDouble("temperature", temperature);
 			nbt.putBoolean("Drinked_Liquid_Pain", Drinked_Liquid_Pain);
+			{
+				ListTag LookedPositionListTag = new ListTag();
+				LookedPositionListTag.add(DoubleTag.valueOf(LookedPosition.x()));
+				LookedPositionListTag.add(DoubleTag.valueOf(LookedPosition.y()));
+				LookedPositionListTag.add(DoubleTag.valueOf(LookedPosition.z()));
+				nbt.put("LookedPosition", LookedPositionListTag);
+			}
 			return nbt;
 		}
 
@@ -290,6 +302,10 @@ public class EbrModVariables {
 			survival = nbt.getBoolean("survival");
 			temperature = nbt.getDouble("temperature");
 			Drinked_Liquid_Pain = nbt.getBoolean("Drinked_Liquid_Pain");
+			{
+				ListTag LookedPositionListTag = nbt.getList("LookedPosition", 6);
+				LookedPosition = new Vec3(LookedPositionListTag.getDouble(0), LookedPositionListTag.getDouble(1), LookedPositionListTag.getDouble(2));
+			}
 		}
 	}
 
@@ -323,6 +339,7 @@ public class EbrModVariables {
 					variables.survival = message.data.survival;
 					variables.temperature = message.data.temperature;
 					variables.Drinked_Liquid_Pain = message.data.Drinked_Liquid_Pain;
+					variables.LookedPosition = message.data.LookedPosition;
 				}
 			});
 			context.setPacketHandled(true);

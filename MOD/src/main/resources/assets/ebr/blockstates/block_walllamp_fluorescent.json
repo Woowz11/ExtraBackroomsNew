@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_walllamp_fluorescent"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_walllamp_fluorescent",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_walllamp_fluorescent",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_walllamp_fluorescent",
+      "y": 270
+    }
+  }
+}

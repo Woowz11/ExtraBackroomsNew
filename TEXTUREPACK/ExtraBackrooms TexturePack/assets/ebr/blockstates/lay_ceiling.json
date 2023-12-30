@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "ceiling_1=0": {
+      "model": "ebr:block/lc0"
+    },
+    "ceiling_1=1": {
+      "model": "ebr:block/lc1"
+    }
+  }
+}

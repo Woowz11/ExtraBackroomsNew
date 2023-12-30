@@ -1,0 +1,53 @@
+
+package woowz.ebrn.item;
+
+import woowz.ebrn.procedures.PlaceItemProcedure;
+import woowz.ebrn.procedures.EatChocoladeBarProcedure;
+
+import net.minecraft.world.level.Level;
+import net.minecraft.world.item.context.UseOnContext;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.network.chat.Component;
+
+import java.util.List;
+
+public class ItemChocoladeBar1HalfItem extends Item {
+	public ItemChocoladeBar1HalfItem() {
+		super(new Item.Properties().stacksTo(2).fireResistant().rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(0).saturationMod(0f).alwaysEat().build()));
+	}
+
+	@Override
+	public int getUseDuration(ItemStack itemstack) {
+		return 40;
+	}
+
+	@Override
+	public void appendHoverText(ItemStack itemstack, Level world, List<Component> list, TooltipFlag flag) {
+		super.appendHoverText(itemstack, world, list, flag);
+		list.add(Component.literal(
+				"\u00A77\u0421\u043E\u0441\u0442\u0430\u0432: \u0441\u0430\u0445\u0430\u0440, \u043A\u0430\u043A\u0430\u043E-\u043C\u0430\u0441\u043B\u043E, \u043C\u043E\u043B\u043E\u043A\u043E \u0441\u0443\u0445\u043E\u0435 \u0446\u0435\u043B\u044C\u043D\u043E\u0435, \u043A\u0430\u043A\u0430\u043E \u0442\u0435\u0440\u0442\u043E\u0435, \u0441\u044B\u0432\u043E\u0440\u043E\u0442\u043A\u0430 \u043C\u043E\u043B\u043E\u0447\u043D\u0430\u044F \u0441\u0443\u0445\u0430\u044F, \u043C\u043E\u043B\u043E\u0447\u043D\u044B\u0439 \u0436\u0438\u0440, \u0415476, \u0444\u0443\u043D\u0434\u0443\u043A \u0446\u0435\u043B\u044B\u0439, \u0436\u0438\u0440 \u0441\u043F\u0435\u0446\u0438\u0430\u043B\u044C\u043D\u043E\u0433\u043E \u043D\u0430\u0437\u043D\u0430\u0447\u0435\u043D\u0438\u044F, \u043C\u043E\u043B\u043E\u043A\u043E \u0441\u0443\u0445\u043E\u0435 \u043E\u0431\u0435\u0437\u0436\u0438\u0440\u0435\u043D\u043D\u043E\u0435"));
+	}
+
+	@Override
+	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
+		ItemStack retval = super.finishUsingItem(itemstack, world, entity);
+		double x = entity.getX();
+		double y = entity.getY();
+		double z = entity.getZ();
+		EatChocoladeBarProcedure.execute(entity);
+		return retval;
+	}
+
+	@Override
+	public InteractionResult useOn(UseOnContext context) {
+		super.useOn(context);
+		PlaceItemProcedure.execute(context.getLevel(), context.getClickedPos().getX(), context.getClickedPos().getY(), context.getClickedPos().getZ(), context.getPlayer());
+		return InteractionResult.SUCCESS;
+	}
+}

@@ -83,6 +83,20 @@
         "2": "wallpaper4"
       },
       "name": "light_smooth"
+    },
+    "bricks": {
+      "map": {
+        "1": "bricks",
+        "2": "bricks"
+      },
+      "name": "bricks"
+    },
+    "carpet": {
+      "map": {
+        "1": "carpet",
+        "2": "carpet"
+      },
+      "name": "carpet"
     }
   }
 }

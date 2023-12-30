@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_chocolade_bar_b",
+  "textures": {
+    "all": "ebr:block/chocolade_bar",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/chocolade_bar"
+  },
+  "render_type": "translucent"
+}

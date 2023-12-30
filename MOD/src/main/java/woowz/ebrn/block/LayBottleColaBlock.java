@@ -1,6 +1,7 @@
 
 package woowz.ebrn.block;
 
+import woowz.ebrn.procedures.LayItemFallingProcedure;
 import woowz.ebrn.init.EbrModItems;
 
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -21,6 +22,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.item.TooltipFlag;
@@ -102,5 +104,11 @@ public class LayBottleColaBlock extends Block implements SimpleWaterloggedBlock 
 		if (!dropsOriginal.isEmpty())
 			return dropsOriginal;
 		return Collections.singletonList(new ItemStack(EbrModItems.ITEM_BOTTLE_COLA.get()));
+	}
+
+	@Override
+	public void neighborChanged(BlockState blockstate, Level world, BlockPos pos, Block neighborBlock, BlockPos fromPos, boolean moving) {
+		super.neighborChanged(blockstate, world, pos, neighborBlock, fromPos, moving);
+		LayItemFallingProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
 	}
 }

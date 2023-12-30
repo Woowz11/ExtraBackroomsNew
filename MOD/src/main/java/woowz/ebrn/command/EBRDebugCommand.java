@@ -22,7 +22,7 @@ import com.mojang.brigadier.arguments.DoubleArgumentType;
 public class EBRDebugCommand {
 	@SubscribeEvent
 	public static void registerCommand(RegisterCommandsEvent event) {
-		event.getDispatcher().register(Commands.literal("ebr_debug_overlay").requires(s -> s.hasPermission(3)).then(Commands.argument("id", DoubleArgumentType.doubleArg(-1, 0)).executes(arguments -> {
+		event.getDispatcher().register(Commands.literal("ebr_debug_overlay").requires(s -> s.hasPermission(3)).then(Commands.argument("id", DoubleArgumentType.doubleArg(-1, 1)).executes(arguments -> {
 			Level world = arguments.getSource().getUnsidedLevel();
 			double x = arguments.getSource().getPosition().x();
 			double y = arguments.getSource().getPosition().y();
