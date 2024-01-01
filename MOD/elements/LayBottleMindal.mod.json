@@ -33,7 +33,7 @@
         "subtract": false
       }
     ],
-    "name": "Л. Предмет (Бутылка с миндальной водой)",
+    "name": "Л. Предмет (бутылка с миндальной водой)",
     "specialInformation": {
       "fixedValue": []
     },
@@ -78,7 +78,7 @@
     "speedFactor": 1.0,
     "jumpFactor": 1.0,
     "reactionToPushing": "NORMAL",
-    "isNotColidable": false,
+    "isNotColidable": true,
     "isCustomSoundType": false,
     "soundOnStep": {
       "value": "CORAL"

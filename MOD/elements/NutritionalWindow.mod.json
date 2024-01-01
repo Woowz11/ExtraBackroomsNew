@@ -1,0 +1,303 @@
+{
+  "_fv": 57,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 206,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_okno_potriebnostiei",
+          "text": {
+            "fixedValue": "Окно потребностей:"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 168,
+          "y": 44
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "nutritional_window_icon_water.png",
+          "use1Xscale": false,
+          "x": 132,
+          "y": 71
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "nutritional_window_icon_food.png",
+          "use1Xscale": false,
+          "x": 132,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "nutritional_window_icon_mental.png",
+          "use1Xscale": false,
+          "x": 132,
+          "y": 107
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "nutritional_window_icon_toxic.png",
+          "use1Xscale": false,
+          "x": 132,
+          "y": 125
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "nutritional_window_icon_vitamine.png",
+          "use1Xscale": false,
+          "x": 132,
+          "y": 161
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "nutritional_window_icon_temperature.png",
+          "use1Xscale": false,
+          "x": 132,
+          "y": 143
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_potriebnost",
+          "text": {
+            "fixedValue": "ПОТРЕБНОСТЬ",
+            "name": "NurtitionalWindowReturnWater"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 154,
+          "y": 74
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_potriebnost1",
+          "text": {
+            "fixedValue": "ПОТРЕБНОСТЬ",
+            "name": "NutritionalWindowReturnFood"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 154,
+          "y": 93
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_potriebnost2",
+          "text": {
+            "fixedValue": "ПОТРЕБНОСТЬ",
+            "name": "NutritionalWindowReturnMental"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 154,
+          "y": 110
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_potriebnost3",
+          "text": {
+            "fixedValue": "ПОТРЕБНОСТЬ",
+            "name": "NutritionalWindowReturnToxic"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 154,
+          "y": 128
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_potriebnost4",
+          "text": {
+            "fixedValue": "ПОТРЕБНОСТЬ",
+            "name": "NutritionalWindowReturnTemperature"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 154,
+          "y": 146
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_potriebnost5",
+          "text": {
+            "fixedValue": "ПОТРЕБНОСТЬ",
+            "name": "NutritionalWindowReturnVitamine"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 154,
+          "y": 163
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_pokazatiel_zhazhdy",
+          "text": {
+            "fixedValue": "Показатель жажды"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 128,
+          "y": 66
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_pokazatiel_gholoda",
+          "text": {
+            "fixedValue": "Показатель голода"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 128,
+          "y": 84
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_pokazatiel_rassudka",
+          "text": {
+            "fixedValue": "Показатель рассудка"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 128,
+          "y": 102
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_pokazatiel_otravlieniia",
+          "text": {
+            "fixedValue": "Показатель отравления"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 128,
+          "y": 120
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_pokazatiel_tiempieratury",
+          "text": {
+            "fixedValue": "Показатель температуры"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 128,
+          "y": 137
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_pokazatiel_vitamina_s",
+          "text": {
+            "fixedValue": "Показатель витамина С"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 128,
+          "y": 155
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "nutritional_window_icon_health.png",
+          "use1Xscale": false,
+          "x": 132,
+          "y": 178
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_potriebnost6",
+          "text": {
+            "fixedValue": "ПОТРЕБНОСТЬ",
+            "name": "NutritionalWindowReturnHealth"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "x": 154,
+          "y": 181
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_pokazatiel_zdorovia",
+          "text": {
+            "fixedValue": "Показатель здоровья"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 128,
+          "y": 174
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 9,
+      "sy": 9,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

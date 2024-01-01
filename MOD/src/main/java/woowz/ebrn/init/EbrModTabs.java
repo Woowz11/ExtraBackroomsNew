@@ -205,6 +205,17 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_RAILING_RIGHT.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_RAILING_1_LEFT.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_RAILING_1_RIGHT.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_METAL_RAILINGCLEAR.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_METAL_RAILING_1CLEAR.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_SOFA_RIGHT.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_SOFA_LEFT.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_CANDLE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_LADDER.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_LADDER_1.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_METAL_STEPS_FRAGILE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_METAL_STEPS_1_FRAGILE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_METAL_STEPS_BROKEN.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_METAL_STEPS_1_BROKEN.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_CEILING.get())).displayItems((parameters, tabData) -> {
@@ -229,6 +240,9 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.ITEM_CHOCOLADE_BAR_HALF.get());
 					tabData.accept(EbrModItems.ITEM_CHOCOLADE_BAR_1.get());
 					tabData.accept(EbrModItems.ITEM_CHOCOLADE_BAR_1_HALF.get());
+					tabData.accept(EbrModItems.ITEM_CANDY.get());
+					tabData.accept(EbrModItems.ITEM_COOKIES.get());
+					tabData.accept(EbrModItems.ITEM_COOKIES_HALF.get());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_lays"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_CEILING.get())).displayItems((parameters, tabData) -> {
@@ -259,6 +273,9 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_BAR_HALF.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_BAR_1.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_BAR_1_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CANDY.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_COOKIES.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_COOKIES_HALF.get().asItem());
 				})
 
 		);

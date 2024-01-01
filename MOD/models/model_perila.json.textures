@@ -11,6 +11,18 @@
         "0": "model_rustladder1"
       },
       "name": "default"
+    },
+    "rust_noblack": {
+      "map": {
+        "0": "model_rustladder_noblack"
+      },
+      "name": "rust_noblack"
+    },
+    "default_noblack": {
+      "map": {
+        "0": "model_rustladder1_noblack"
+      },
+      "name": "default_noblack"
     }
   }
 }

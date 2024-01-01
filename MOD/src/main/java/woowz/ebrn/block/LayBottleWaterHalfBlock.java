@@ -39,7 +39,7 @@ public class LayBottleWaterHalfBlock extends Block implements SimpleWaterloggedB
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 
 	public LayBottleWaterHalfBlock() {
-		super(BlockBehaviour.Properties.of(Material.STONE).sound(SoundType.CORAL_BLOCK).instabreak().noOcclusion().isRedstoneConductor((bs, br, bp) -> false).dynamicShape().offsetType(Block.OffsetType.XZ));
+		super(BlockBehaviour.Properties.of(Material.STONE).sound(SoundType.CORAL_BLOCK).instabreak().noCollission().noOcclusion().isRedstoneConductor((bs, br, bp) -> false).dynamicShape().offsetType(Block.OffsetType.XZ));
 		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, false));
 	}
 

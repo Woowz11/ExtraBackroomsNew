@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/sofa_left",
+  "textures": {
+    "all": "ebr:block/sofa",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/sofa"
+  },
+  "render_type": "cutout"
+}

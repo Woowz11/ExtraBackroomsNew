@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_cookies_half",
+  "textures": {
+    "all": "ebr:block/cookies",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/cookies"
+  },
+  "render_type": "translucent"
+}

@@ -148,6 +148,7 @@ public class EbrModVariables {
 	public static class MapVariables extends SavedData {
 		public static final String DATA_NAME = "ebr_mapvars";
 		public boolean Installed = false;
+		public boolean public_ebr = false;
 
 		public static MapVariables load(CompoundTag tag) {
 			MapVariables data = new MapVariables();
@@ -157,11 +158,13 @@ public class EbrModVariables {
 
 		public void read(CompoundTag nbt) {
 			Installed = nbt.getBoolean("Installed");
+			public_ebr = nbt.getBoolean("public_ebr");
 		}
 
 		@Override
 		public CompoundTag save(CompoundTag nbt) {
 			nbt.putBoolean("Installed", Installed);
+			nbt.putBoolean("public_ebr", public_ebr);
 			return nbt;
 		}
 

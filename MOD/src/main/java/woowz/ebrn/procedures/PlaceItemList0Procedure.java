@@ -82,5 +82,14 @@ public class PlaceItemList0Procedure {
 		if (EbrModItems.ITEM_CHOCOLADE_BAR_1_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CHOCOLADE_BAR_1_HALF.get().defaultBlockState(), 3);
 		}
+		if (EbrModItems.ITEM_CANDY.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CANDY.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_COOKIES.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_COOKIES.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_COOKIES_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_COOKIES_HALF.get().defaultBlockState(), 3);
+		}
 	}
 }

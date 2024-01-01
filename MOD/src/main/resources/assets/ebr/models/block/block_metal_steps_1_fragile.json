@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_rustladder_broken",
+  "textures": {
+    "all": "ebr:block/model_rustladder1",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/model_rustladder1"
+  },
+  "render_type": "cutout"
+}

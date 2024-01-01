@@ -18,6 +18,13 @@ public class EatChocoladeBarProcedure {
 					capability.syncPlayerVariables(entity);
 				});
 			}
+			{
+				double _setval = (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).water - Mth.nextDouble(RandomSource.create(), 0, 15);
+				entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+					capability.water = _setval;
+					capability.syncPlayerVariables(entity);
+				});
+			}
 		}
 	}
 }

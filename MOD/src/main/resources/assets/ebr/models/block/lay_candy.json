@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_candy",
+  "textures": {
+    "all": "ebr:block/candy",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/candy"
+  },
+  "render_type": "translucent"
+}

@@ -49,7 +49,7 @@ public class ItemBottleMindalHalfItem extends Item {
 		double x = entity.getX();
 		double y = entity.getY();
 		double z = entity.getZ();
-		DrinkMindalProcedure.execute(entity);
+		DrinkMindalProcedure.execute(world, x, y, z, entity);
 		if (itemstack.isEmpty()) {
 			return retval;
 		} else {

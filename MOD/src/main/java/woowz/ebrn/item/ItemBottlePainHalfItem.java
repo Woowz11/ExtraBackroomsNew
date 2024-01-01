@@ -48,7 +48,7 @@ public class ItemBottlePainHalfItem extends Item {
 		double x = entity.getX();
 		double y = entity.getY();
 		double z = entity.getZ();
-		DrinkPainProcedure.execute(world, entity);
+		DrinkPainProcedure.execute(world, x, y, z, entity);
 		if (itemstack.isEmpty()) {
 			return retval;
 		} else {

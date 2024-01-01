@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_ladder",
+  "textures": {
+    "all": "ebr:block/ladder_rust",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/ladder_rust"
+  },
+  "render_type": "solid"
+}

@@ -4,6 +4,7 @@ import woowz.ebrn.network.EbrModVariables;
 
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 
 public class PlayerSurvivalUpdateProcedure {
@@ -13,8 +14,14 @@ public class PlayerSurvivalUpdateProcedure {
 		if (entity instanceof Player _player)
 			_player.getFoodData().setSaturation(10);
 		if (entity instanceof Player _player)
-			_player.getFoodData().setFoodLevel((int) ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).food < 30
-					|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).water < 30 ? 4 : 10));
+			_player.getFoodData()
+					.setFoodLevel((int) ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).food < 30
+							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).water < 30
+							|| (entity instanceof LivingEntity _livEnt ? _livEnt.getHealth() : -1) / (entity instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1) < 0.3
+							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).vitamine_c < 30
+							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).temperature > 60
+							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).temperature < -20
+							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).intoxication > 70 ? 4 : 10));
 		PlayerTemperatureProcedure.execute(world, y, entity);
 		PlayerNutritionalProcedure.execute(world, x, y, z, entity);
 		UpdateInventoryProcedure.execute(world, x, y, z, entity);

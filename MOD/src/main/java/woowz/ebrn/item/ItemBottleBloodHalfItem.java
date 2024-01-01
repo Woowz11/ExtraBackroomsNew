@@ -49,7 +49,7 @@ public class ItemBottleBloodHalfItem extends Item {
 		double x = entity.getX();
 		double y = entity.getY();
 		double z = entity.getZ();
-		DrinkBloodProcedure.execute(entity);
+		DrinkBloodProcedure.execute(world, x, y, z, entity);
 		if (itemstack.isEmpty()) {
 			return retval;
 		} else {

@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "rust": {
+      "map": {
+        "0": "ladder_rust"
+      },
+      "name": "rust"
+    },
+    "default": {
+      "map": {
+        "0": "ladder"
+      },
+      "name": "default"
+    }
+  }
+}

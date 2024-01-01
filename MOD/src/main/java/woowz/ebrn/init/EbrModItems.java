@@ -4,12 +4,15 @@
  */
 package woowz.ebrn.init;
 
+import woowz.ebrn.item.ItemCookiesItem;
+import woowz.ebrn.item.ItemCookiesHalfItem;
 import woowz.ebrn.item.ItemChocoladeBarItem;
 import woowz.ebrn.item.ItemChocoladeBarHalfItem;
 import woowz.ebrn.item.ItemChocoladeBar1Item;
 import woowz.ebrn.item.ItemChocoladeBar1HalfItem;
 import woowz.ebrn.item.ItemCeilingItem;
 import woowz.ebrn.item.ItemCeiling1Item;
+import woowz.ebrn.item.ItemCandyItem;
 import woowz.ebrn.item.ItemBottleWaterItem;
 import woowz.ebrn.item.ItemBottleWaterHalfItem;
 import woowz.ebrn.item.ItemBottlePainItem;
@@ -276,6 +279,23 @@ public class EbrModItems {
 	public static final RegistryObject<Item> ITEM_CHOCOLADE_BAR_1_HALF = REGISTRY.register("item_chocolade_bar_1_half", () -> new ItemChocoladeBar1HalfItem());
 	public static final RegistryObject<Item> LAY_CHOCOLADE_BAR_1 = block(EbrModBlocks.LAY_CHOCOLADE_BAR_1);
 	public static final RegistryObject<Item> LAY_CHOCOLADE_BAR_1_HALF = block(EbrModBlocks.LAY_CHOCOLADE_BAR_1_HALF);
+	public static final RegistryObject<Item> ITEM_CANDY = REGISTRY.register("item_candy", () -> new ItemCandyItem());
+	public static final RegistryObject<Item> LAY_CANDY = block(EbrModBlocks.LAY_CANDY);
+	public static final RegistryObject<Item> ITEM_COOKIES = REGISTRY.register("item_cookies", () -> new ItemCookiesItem());
+	public static final RegistryObject<Item> ITEM_COOKIES_HALF = REGISTRY.register("item_cookies_half", () -> new ItemCookiesHalfItem());
+	public static final RegistryObject<Item> LAY_COOKIES = block(EbrModBlocks.LAY_COOKIES);
+	public static final RegistryObject<Item> LAY_COOKIES_HALF = block(EbrModBlocks.LAY_COOKIES_HALF);
+	public static final RegistryObject<Item> BLOCK_METAL_RAILINGCLEAR = block(EbrModBlocks.BLOCK_METAL_RAILINGCLEAR);
+	public static final RegistryObject<Item> BLOCK_METAL_RAILING_1CLEAR = block(EbrModBlocks.BLOCK_METAL_RAILING_1CLEAR);
+	public static final RegistryObject<Item> BLOCK_SOFA_RIGHT = block(EbrModBlocks.BLOCK_SOFA_RIGHT);
+	public static final RegistryObject<Item> BLOCK_SOFA_LEFT = block(EbrModBlocks.BLOCK_SOFA_LEFT);
+	public static final RegistryObject<Item> BLOCK_WALLLAMP_CANDLE = block(EbrModBlocks.BLOCK_WALLLAMP_CANDLE);
+	public static final RegistryObject<Item> BLOCK_LADDER = block(EbrModBlocks.BLOCK_LADDER);
+	public static final RegistryObject<Item> BLOCK_LADDER_1 = block(EbrModBlocks.BLOCK_LADDER_1);
+	public static final RegistryObject<Item> BLOCK_METAL_STEPS_FRAGILE = block(EbrModBlocks.BLOCK_METAL_STEPS_FRAGILE);
+	public static final RegistryObject<Item> BLOCK_METAL_STEPS_1_FRAGILE = block(EbrModBlocks.BLOCK_METAL_STEPS_1_FRAGILE);
+	public static final RegistryObject<Item> BLOCK_METAL_STEPS_BROKEN = block(EbrModBlocks.BLOCK_METAL_STEPS_BROKEN);
+	public static final RegistryObject<Item> BLOCK_METAL_STEPS_1_BROKEN = block(EbrModBlocks.BLOCK_METAL_STEPS_1_BROKEN);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));

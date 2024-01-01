@@ -69,6 +69,15 @@
       },
       {
         "value": "CUSTOM:ItemChocoladeBar1Half"
+      },
+      {
+        "value": "CUSTOM:ItemCandy"
+      },
+      {
+        "value": "CUSTOM:ItemCookies"
+      },
+      {
+        "value": "CUSTOM:ItemCookiesHalf"
       }
     ],
     "blocks": [],
