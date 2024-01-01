@@ -3,7 +3,7 @@
     {
       "name": "EBRInstall",
       "type": "command",
-      "sortid": 221,
+      "sortid": 259,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_install",
@@ -17,7 +17,7 @@
     {
       "name": "Install",
       "type": "procedure",
-      "sortid": 222,
+      "sortid": 260,
       "compiles": true,
       "locked_code": false,
       "registry_name": "install",
@@ -57,7 +57,7 @@
     {
       "name": "InstallWarning",
       "type": "procedure",
-      "sortid": 223,
+      "sortid": 261,
       "compiles": true,
       "locked_code": false,
       "registry_name": "install_warning",
@@ -97,7 +97,7 @@
     {
       "name": "EBRSwitch",
       "type": "command",
-      "sortid": 224,
+      "sortid": 262,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_switch",
@@ -111,7 +111,7 @@
     {
       "name": "CommandSwitchDimension",
       "type": "procedure",
-      "sortid": 225,
+      "sortid": 263,
       "compiles": true,
       "locked_code": false,
       "registry_name": "command_switch_dimension",
@@ -139,7 +139,7 @@
     {
       "name": "SkyRender1",
       "type": "procedure",
-      "sortid": 226,
+      "sortid": 264,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sky_render_1",
@@ -159,7 +159,7 @@
     {
       "name": "Backrooms",
       "type": "biome",
-      "sortid": 227,
+      "sortid": 265,
       "compiles": true,
       "locked_code": false,
       "registry_name": "backrooms",
@@ -175,7 +175,7 @@
     {
       "name": "EBRTestCatergory",
       "type": "tab",
-      "sortid": 228,
+      "sortid": 266,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_category_blocks",
@@ -718,7 +718,7 @@
     {
       "name": "BlockCeilingLamp",
       "type": "block",
-      "sortid": 158,
+      "sortid": 160,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp",
@@ -735,7 +735,7 @@
     {
       "name": "BlockCeilingLampOff",
       "type": "block",
-      "sortid": 159,
+      "sortid": 161,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp_off",
@@ -828,7 +828,7 @@
     {
       "name": "BlockCeilingLampGlitching",
       "type": "block",
-      "sortid": 160,
+      "sortid": 162,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp_glitching",
@@ -845,7 +845,7 @@
     {
       "name": "BlockCeilingLampGlitchingOff",
       "type": "block",
-      "sortid": 229,
+      "sortid": 267,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp_glitching_off",
@@ -862,7 +862,7 @@
     {
       "name": "BlockCeilingLampGlitchingProcedure",
       "type": "procedure",
-      "sortid": 230,
+      "sortid": 268,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp_glitching_procedure",
@@ -1916,7 +1916,7 @@
     {
       "name": "ReturnDebugOverlayId",
       "type": "procedure",
-      "sortid": 231,
+      "sortid": 269,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_debug_overlay_id",
@@ -1937,7 +1937,7 @@
     {
       "name": "DebugOverlay",
       "type": "overlay",
-      "sortid": 232,
+      "sortid": 270,
       "compiles": true,
       "locked_code": false,
       "registry_name": "debug_overlay",
@@ -1951,7 +1951,7 @@
     {
       "name": "ShowDebugOverlay",
       "type": "procedure",
-      "sortid": 233,
+      "sortid": 271,
       "compiles": true,
       "locked_code": false,
       "registry_name": "show_debug_overlay",
@@ -1972,7 +1972,7 @@
     {
       "name": "EBRDebug",
       "type": "command",
-      "sortid": 234,
+      "sortid": 272,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_debug",
@@ -1986,7 +1986,7 @@
     {
       "name": "DebugOverlayCommand",
       "type": "procedure",
-      "sortid": 235,
+      "sortid": 273,
       "compiles": true,
       "locked_code": false,
       "registry_name": "debug_overlay_command",
@@ -2010,7 +2010,7 @@
     {
       "name": "DebugOverlay0",
       "type": "overlay",
-      "sortid": 236,
+      "sortid": 274,
       "compiles": true,
       "locked_code": false,
       "registry_name": "debug_overlay_0",
@@ -2024,7 +2024,7 @@
     {
       "name": "ShowDebugOverlay0",
       "type": "procedure",
-      "sortid": 237,
+      "sortid": 275,
       "compiles": true,
       "locked_code": false,
       "registry_name": "show_debug_overlay_0",
@@ -2045,7 +2045,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayFood",
       "type": "procedure",
-      "sortid": 238,
+      "sortid": 276,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_food",
@@ -2066,7 +2066,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayWater",
       "type": "procedure",
-      "sortid": 239,
+      "sortid": 277,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_water",
@@ -2087,7 +2087,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayMental",
       "type": "procedure",
-      "sortid": 240,
+      "sortid": 278,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_mental",
@@ -2108,7 +2108,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayIntoxication",
       "type": "procedure",
-      "sortid": 241,
+      "sortid": 279,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_intoxication",
@@ -2129,7 +2129,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayVitaminec",
       "type": "procedure",
-      "sortid": 242,
+      "sortid": 280,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_vitaminec",
@@ -2150,7 +2150,7 @@
     {
       "name": "PlayerSurvivalUpdate",
       "type": "procedure",
-      "sortid": 243,
+      "sortid": 281,
       "compiles": true,
       "locked_code": false,
       "registry_name": "player_survival_update",
@@ -2186,7 +2186,7 @@
     {
       "name": "PlayerUpdate",
       "type": "procedure",
-      "sortid": 244,
+      "sortid": 282,
       "compiles": true,
       "locked_code": false,
       "registry_name": "player_update",
@@ -2222,7 +2222,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlaySurvival",
       "type": "procedure",
-      "sortid": 245,
+      "sortid": 283,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_survival",
@@ -2243,7 +2243,7 @@
     {
       "name": "BlockMetalSteps",
       "type": "block",
-      "sortid": 165,
+      "sortid": 167,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps",
@@ -2260,7 +2260,7 @@
     {
       "name": "BlockMetalStepsRailing",
       "type": "block",
-      "sortid": 166,
+      "sortid": 170,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_railing",
@@ -2277,7 +2277,7 @@
     {
       "name": "BlockMetalPlatform",
       "type": "block",
-      "sortid": 168,
+      "sortid": 179,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_platform",
@@ -2294,7 +2294,7 @@
     {
       "name": "BlockMetalSteps1",
       "type": "block",
-      "sortid": 169,
+      "sortid": 180,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_1",
@@ -2311,7 +2311,7 @@
     {
       "name": "BlockMetalSteps1Railing",
       "type": "block",
-      "sortid": 170,
+      "sortid": 186,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_1_railing",
@@ -2328,7 +2328,7 @@
     {
       "name": "BlockMetalPtalform1",
       "type": "block",
-      "sortid": 172,
+      "sortid": 192,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_ptalform_1",
@@ -2345,7 +2345,7 @@
     {
       "name": "BlockWalllamp",
       "type": "block",
-      "sortid": 173,
+      "sortid": 193,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp",
@@ -2362,7 +2362,7 @@
     {
       "name": "BlockWalllamp1",
       "type": "block",
-      "sortid": 174,
+      "sortid": 194,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp_1",
@@ -2481,7 +2481,7 @@
     {
       "name": "BlockWalllampAvenue",
       "type": "block",
-      "sortid": 175,
+      "sortid": 195,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp_avenue",
@@ -2498,7 +2498,7 @@
     {
       "name": "BlockWalllampRivoli",
       "type": "block",
-      "sortid": 176,
+      "sortid": 196,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp_rivoli",
@@ -2515,7 +2515,7 @@
     {
       "name": "BlockWindow",
       "type": "block",
-      "sortid": 161,
+      "sortid": 163,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_window",
@@ -2532,7 +2532,7 @@
     {
       "name": "BlockWindowTop",
       "type": "block",
-      "sortid": 162,
+      "sortid": 164,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_window_top",
@@ -2549,7 +2549,7 @@
     {
       "name": "BlockWindowMiddle",
       "type": "block",
-      "sortid": 163,
+      "sortid": 165,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_window_middle",
@@ -2566,7 +2566,7 @@
     {
       "name": "BlockWindowBottom",
       "type": "block",
-      "sortid": 164,
+      "sortid": 166,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_window_bottom",
@@ -2600,7 +2600,7 @@
     {
       "name": "BlockMetalRailing",
       "type": "block",
-      "sortid": 167,
+      "sortid": 174,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_railing",
@@ -2617,7 +2617,7 @@
     {
       "name": "BlockMetalRailing1",
       "type": "block",
-      "sortid": 171,
+      "sortid": 187,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_railing_1",
@@ -2757,7 +2757,7 @@
     {
       "name": "BlockCeilingGenerator",
       "type": "block",
-      "sortid": 178,
+      "sortid": 202,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_generator",
@@ -2774,7 +2774,7 @@
     {
       "name": "BlockCeiling1Generator",
       "type": "block",
-      "sortid": 179,
+      "sortid": 203,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_1_generator",
@@ -2791,7 +2791,7 @@
     {
       "name": "BlockCeilingLampGenerator",
       "type": "block",
-      "sortid": 180,
+      "sortid": 204,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ceiling_lamp_generator",
@@ -2808,7 +2808,7 @@
     {
       "name": "GeneratorCeiling",
       "type": "procedure",
-      "sortid": 246,
+      "sortid": 284,
       "compiles": true,
       "locked_code": false,
       "registry_name": "generator_ceiling",
@@ -2844,7 +2844,7 @@
     {
       "name": "GeneratorCeilingLamp",
       "type": "procedure",
-      "sortid": 247,
+      "sortid": 285,
       "compiles": true,
       "locked_code": false,
       "registry_name": "generator_ceiling_lamp",
@@ -3020,7 +3020,7 @@
     {
       "name": "BlockPlanks",
       "type": "block",
-      "sortid": 154,
+      "sortid": 156,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_planks",
@@ -3037,7 +3037,7 @@
     {
       "name": "BlockPlanks1",
       "type": "block",
-      "sortid": 155,
+      "sortid": 157,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_planks_1",
@@ -3054,7 +3054,7 @@
     {
       "name": "BlockPlanks2",
       "type": "block",
-      "sortid": 156,
+      "sortid": 158,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_planks_2",
@@ -3071,7 +3071,7 @@
     {
       "name": "BlockPlanks3",
       "type": "block",
-      "sortid": 157,
+      "sortid": 159,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_planks_3",
@@ -3088,7 +3088,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayTemperature",
       "type": "procedure",
-      "sortid": 248,
+      "sortid": 286,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_temperature",
@@ -3109,7 +3109,7 @@
     {
       "name": "EBRFullUpPlayerValues",
       "type": "command",
-      "sortid": 249,
+      "sortid": 287,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_full_up_player_values",
@@ -3123,7 +3123,7 @@
     {
       "name": "FullUpPlayerValues",
       "type": "procedure",
-      "sortid": 250,
+      "sortid": 288,
       "compiles": true,
       "locked_code": false,
       "registry_name": "full_up_player_values",
@@ -3440,7 +3440,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayHealth",
       "type": "procedure",
-      "sortid": 251,
+      "sortid": 289,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_health",
@@ -3461,7 +3461,7 @@
     {
       "name": "ReturnPlayer",
       "type": "procedure",
-      "sortid": 252,
+      "sortid": 290,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player",
@@ -3482,7 +3482,7 @@
     {
       "name": "PlayerTemperature",
       "type": "procedure",
-      "sortid": 253,
+      "sortid": 291,
       "compiles": true,
       "locked_code": false,
       "registry_name": "player_temperature",
@@ -3510,7 +3510,7 @@
     {
       "name": "PlayerNutritional",
       "type": "procedure",
-      "sortid": 254,
+      "sortid": 292,
       "compiles": true,
       "locked_code": false,
       "registry_name": "player_nutritional",
@@ -3546,7 +3546,7 @@
     {
       "name": "EBRsetvalue",
       "type": "command",
-      "sortid": 255,
+      "sortid": 293,
       "compiles": true,
       "locked_code": false,
       "registry_name": "eb_rsetvalue",
@@ -3560,7 +3560,7 @@
     {
       "name": "SetPlayerValueFWMVI",
       "type": "procedure",
-      "sortid": 256,
+      "sortid": 294,
       "compiles": true,
       "locked_code": false,
       "registry_name": "set_player_value_fwmvi",
@@ -3584,7 +3584,7 @@
     {
       "name": "EBRSetHealth",
       "type": "command",
-      "sortid": 257,
+      "sortid": 295,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_set_health",
@@ -3598,7 +3598,7 @@
     {
       "name": "SetHealthCommand",
       "type": "procedure",
-      "sortid": 258,
+      "sortid": 296,
       "compiles": true,
       "locked_code": false,
       "registry_name": "set_health_command",
@@ -3622,7 +3622,7 @@
     {
       "name": "DamageOverlay0",
       "type": "overlay",
-      "sortid": 259,
+      "sortid": 297,
       "compiles": true,
       "locked_code": false,
       "registry_name": "damage_overlay_0",
@@ -3636,7 +3636,7 @@
     {
       "name": "DamageOverlay1",
       "type": "overlay",
-      "sortid": 260,
+      "sortid": 298,
       "compiles": true,
       "locked_code": false,
       "registry_name": "damage_overlay_1",
@@ -3650,7 +3650,7 @@
     {
       "name": "DamageOverlay2",
       "type": "overlay",
-      "sortid": 261,
+      "sortid": 299,
       "compiles": true,
       "locked_code": false,
       "registry_name": "damage_overlay_2",
@@ -3664,7 +3664,7 @@
     {
       "name": "ShowDamageOverlay0",
       "type": "procedure",
-      "sortid": 262,
+      "sortid": 300,
       "compiles": true,
       "locked_code": false,
       "registry_name": "show_damage_overlay_0",
@@ -3685,7 +3685,7 @@
     {
       "name": "ShowDamageOverlay1",
       "type": "procedure",
-      "sortid": 263,
+      "sortid": 301,
       "compiles": true,
       "locked_code": false,
       "registry_name": "show_damage_overlay_1",
@@ -3706,7 +3706,7 @@
     {
       "name": "ShowDamageOverlay2",
       "type": "procedure",
-      "sortid": 264,
+      "sortid": 302,
       "compiles": true,
       "locked_code": false,
       "registry_name": "show_damage_overlay_2",
@@ -3744,7 +3744,7 @@
     {
       "name": "BlockBricks",
       "type": "block",
-      "sortid": 149,
+      "sortid": 150,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_bricks",
@@ -3761,7 +3761,7 @@
     {
       "name": "ItemCeiling",
       "type": "item",
-      "sortid": 181,
+      "sortid": 205,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_ceiling",
@@ -3776,7 +3776,7 @@
     {
       "name": "ItemCeiling1",
       "type": "item",
-      "sortid": 182,
+      "sortid": 206,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_ceiling_1",
@@ -3791,7 +3791,7 @@
     {
       "name": "UpdateInventory",
       "type": "procedure",
-      "sortid": 265,
+      "sortid": 303,
       "compiles": true,
       "locked_code": false,
       "registry_name": "update_inventory",
@@ -3827,7 +3827,7 @@
     {
       "name": "UpdatePlayerInventoryItems",
       "type": "procedure",
-      "sortid": 266,
+      "sortid": 304,
       "compiles": true,
       "locked_code": false,
       "registry_name": "update_player_inventory_items",
@@ -3863,7 +3863,7 @@
     {
       "name": "Items",
       "type": "tag",
-      "sortid": 267,
+      "sortid": 305,
       "compiles": true,
       "locked_code": false,
       "registry_name": "items",
@@ -3877,7 +3877,7 @@
     {
       "name": "PlaceItem",
       "type": "procedure",
-      "sortid": 268,
+      "sortid": 306,
       "compiles": true,
       "locked_code": false,
       "registry_name": "place_item",
@@ -3913,7 +3913,7 @@
     {
       "name": "PlaceItemList0",
       "type": "procedure",
-      "sortid": 269,
+      "sortid": 307,
       "compiles": true,
       "locked_code": false,
       "registry_name": "place_item_list_0",
@@ -3949,7 +3949,7 @@
     {
       "name": "PlaceItemCeiling",
       "type": "procedure",
-      "sortid": 270,
+      "sortid": 308,
       "compiles": true,
       "locked_code": false,
       "registry_name": "place_item_ceiling",
@@ -3985,7 +3985,7 @@
     {
       "name": "LayCeiling",
       "type": "block",
-      "sortid": 198,
+      "sortid": 229,
       "compiles": true,
       "locked_code": true,
       "registry_name": "lay_ceiling",
@@ -4002,7 +4002,7 @@
     {
       "name": "LayCeilingDrop",
       "type": "procedure",
-      "sortid": 271,
+      "sortid": 309,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_ceiling_drop",
@@ -4042,7 +4042,7 @@
     {
       "name": "LayCeiling2",
       "type": "block",
-      "sortid": 199,
+      "sortid": 230,
       "compiles": true,
       "locked_code": true,
       "registry_name": "lay_ceiling_2",
@@ -4059,7 +4059,7 @@
     {
       "name": "LayCeiling3",
       "type": "block",
-      "sortid": 200,
+      "sortid": 231,
       "compiles": true,
       "locked_code": true,
       "registry_name": "lay_ceiling_3",
@@ -4076,7 +4076,7 @@
     {
       "name": "LayCeiling4",
       "type": "block",
-      "sortid": 201,
+      "sortid": 232,
       "compiles": true,
       "locked_code": true,
       "registry_name": "lay_ceiling_4",
@@ -4093,7 +4093,7 @@
     {
       "name": "LayCeiling5",
       "type": "block",
-      "sortid": 202,
+      "sortid": 233,
       "compiles": true,
       "locked_code": true,
       "registry_name": "lay_ceiling_5",
@@ -4110,7 +4110,7 @@
     {
       "name": "LayCeiling6",
       "type": "block",
-      "sortid": 203,
+      "sortid": 234,
       "compiles": true,
       "locked_code": true,
       "registry_name": "lay_ceiling_6",
@@ -4127,7 +4127,7 @@
     {
       "name": "LayCeiling7",
       "type": "block",
-      "sortid": 204,
+      "sortid": 235,
       "compiles": true,
       "locked_code": true,
       "registry_name": "lay_ceiling_7",
@@ -4144,7 +4144,7 @@
     {
       "name": "LayCeiling8",
       "type": "block",
-      "sortid": 205,
+      "sortid": 236,
       "compiles": true,
       "locked_code": true,
       "registry_name": "lay_ceiling_8",
@@ -4161,7 +4161,7 @@
     {
       "name": "CheckThisBlockOrLay",
       "type": "procedure",
-      "sortid": 272,
+      "sortid": 310,
       "compiles": true,
       "locked_code": false,
       "registry_name": "check_this_block_or_lay",
@@ -4198,7 +4198,7 @@
     {
       "name": "EBRCategoryItems",
       "type": "tab",
-      "sortid": 273,
+      "sortid": 311,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_category_items",
@@ -4210,7 +4210,7 @@
     {
       "name": "EBRCategoryLays",
       "type": "tab",
-      "sortid": 274,
+      "sortid": 312,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_category_lays",
@@ -4222,7 +4222,7 @@
     {
       "name": "EBRCategoryGenerators",
       "type": "tab",
-      "sortid": 275,
+      "sortid": 313,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ebr_category_generators",
@@ -4234,7 +4234,7 @@
     {
       "name": "LayCeilingDropDetail",
       "type": "procedure",
-      "sortid": 276,
+      "sortid": 314,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_ceiling_drop_detail",
@@ -4274,7 +4274,7 @@
     {
       "name": "CeilingsBlockCheckFloor",
       "type": "procedure",
-      "sortid": 277,
+      "sortid": 315,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ceilings_block_check_floor",
@@ -4310,7 +4310,7 @@
     {
       "name": "LayCeilingDropBase",
       "type": "procedure",
-      "sortid": 278,
+      "sortid": 316,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_ceiling_drop_base",
@@ -4346,7 +4346,7 @@
     {
       "name": "CeilingDrop",
       "type": "procedure",
-      "sortid": 279,
+      "sortid": 317,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ceiling_drop",
@@ -4386,7 +4386,7 @@
     {
       "name": "ItemBottle",
       "type": "item",
-      "sortid": 183,
+      "sortid": 207,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle",
@@ -4401,7 +4401,7 @@
     {
       "name": "LayBottle",
       "type": "block",
-      "sortid": 206,
+      "sortid": 237,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle",
@@ -4418,7 +4418,7 @@
     {
       "name": "ItemBottleWater",
       "type": "item",
-      "sortid": 184,
+      "sortid": 208,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_water",
@@ -4433,7 +4433,7 @@
     {
       "name": "ItemBottleWaterHalf",
       "type": "item",
-      "sortid": 185,
+      "sortid": 209,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_water_half",
@@ -4448,7 +4448,7 @@
     {
       "name": "ItemBottleMindal",
       "type": "item",
-      "sortid": 186,
+      "sortid": 210,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_mindal",
@@ -4463,7 +4463,7 @@
     {
       "name": "ItemBottleMindalHalf",
       "type": "item",
-      "sortid": 187,
+      "sortid": 211,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_mindal_half",
@@ -4478,7 +4478,7 @@
     {
       "name": "ItemBottleCola",
       "type": "item",
-      "sortid": 188,
+      "sortid": 212,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_cola",
@@ -4493,7 +4493,7 @@
     {
       "name": "ItemBottleColaHalf",
       "type": "item",
-      "sortid": 189,
+      "sortid": 213,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_cola_half",
@@ -4508,7 +4508,7 @@
     {
       "name": "ItemBottleJuice",
       "type": "item",
-      "sortid": 190,
+      "sortid": 214,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_juice",
@@ -4523,7 +4523,7 @@
     {
       "name": "ItemBottleJuiceHalf",
       "type": "item",
-      "sortid": 191,
+      "sortid": 215,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_juice_half",
@@ -4538,7 +4538,7 @@
     {
       "name": "ItemBottleJuiceRed",
       "type": "item",
-      "sortid": 192,
+      "sortid": 216,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_juice_red",
@@ -4553,7 +4553,7 @@
     {
       "name": "ItemBottleJuiceRedHalf",
       "type": "item",
-      "sortid": 193,
+      "sortid": 217,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_juice_red_half",
@@ -4568,7 +4568,7 @@
     {
       "name": "ItemBottlePain",
       "type": "item",
-      "sortid": 194,
+      "sortid": 218,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_pain",
@@ -4583,7 +4583,7 @@
     {
       "name": "ItemBottlePainHalf",
       "type": "item",
-      "sortid": 195,
+      "sortid": 219,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_pain_half",
@@ -4598,7 +4598,7 @@
     {
       "name": "ItemBottleBlood",
       "type": "item",
-      "sortid": 196,
+      "sortid": 220,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_blood",
@@ -4613,7 +4613,7 @@
     {
       "name": "ItemBottleBloodHalf",
       "type": "item",
-      "sortid": 197,
+      "sortid": 221,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_bottle_blood_half",
@@ -4628,7 +4628,7 @@
     {
       "name": "LayBottleBlood",
       "type": "block",
-      "sortid": 207,
+      "sortid": 238,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_blood",
@@ -4645,7 +4645,7 @@
     {
       "name": "LayBottleBloodHalf",
       "type": "block",
-      "sortid": 208,
+      "sortid": 239,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_blood_half",
@@ -4662,7 +4662,7 @@
     {
       "name": "LayBottleCola",
       "type": "block",
-      "sortid": 209,
+      "sortid": 240,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_cola",
@@ -4679,7 +4679,7 @@
     {
       "name": "LayBottleColaHalf",
       "type": "block",
-      "sortid": 210,
+      "sortid": 241,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_cola_half",
@@ -4696,7 +4696,7 @@
     {
       "name": "LayBottleWater",
       "type": "block",
-      "sortid": 211,
+      "sortid": 242,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_water",
@@ -4713,7 +4713,7 @@
     {
       "name": "LayBottleWaterHalf",
       "type": "block",
-      "sortid": 212,
+      "sortid": 243,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_water_half",
@@ -4730,7 +4730,7 @@
     {
       "name": "LayBottleMindal",
       "type": "block",
-      "sortid": 213,
+      "sortid": 244,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_mindal",
@@ -4747,7 +4747,7 @@
     {
       "name": "LayBottleMindalHalf",
       "type": "block",
-      "sortid": 214,
+      "sortid": 245,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_mindal_half",
@@ -4764,7 +4764,7 @@
     {
       "name": "LayBottleJuice",
       "type": "block",
-      "sortid": 215,
+      "sortid": 246,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_juice",
@@ -4781,7 +4781,7 @@
     {
       "name": "LayBottleJuiceHalf",
       "type": "block",
-      "sortid": 216,
+      "sortid": 247,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_juice_half",
@@ -4798,7 +4798,7 @@
     {
       "name": "LayBottleJuiceRed",
       "type": "block",
-      "sortid": 217,
+      "sortid": 248,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_juice_red",
@@ -4815,7 +4815,7 @@
     {
       "name": "LayBottleJuiceRedHalf",
       "type": "block",
-      "sortid": 218,
+      "sortid": 249,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_juice_red_half",
@@ -4832,7 +4832,7 @@
     {
       "name": "LayBottlePain",
       "type": "block",
-      "sortid": 219,
+      "sortid": 250,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_pain",
@@ -4849,7 +4849,7 @@
     {
       "name": "LayBottlePainHalf",
       "type": "block",
-      "sortid": 220,
+      "sortid": 251,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_bottle_pain_half",
@@ -4866,7 +4866,7 @@
     {
       "name": "DrinkWater",
       "type": "procedure",
-      "sortid": 280,
+      "sortid": 318,
       "compiles": true,
       "locked_code": false,
       "registry_name": "drink_water",
@@ -4886,7 +4886,7 @@
     {
       "name": "DrinkJuice",
       "type": "procedure",
-      "sortid": 281,
+      "sortid": 319,
       "compiles": true,
       "locked_code": false,
       "registry_name": "drink_juice",
@@ -4906,7 +4906,7 @@
     {
       "name": "DrinkRedJuice",
       "type": "procedure",
-      "sortid": 282,
+      "sortid": 320,
       "compiles": true,
       "locked_code": false,
       "registry_name": "drink_red_juice",
@@ -4926,7 +4926,7 @@
     {
       "name": "DrinkBlood",
       "type": "procedure",
-      "sortid": 283,
+      "sortid": 321,
       "compiles": true,
       "locked_code": false,
       "registry_name": "drink_blood",
@@ -4962,7 +4962,7 @@
     {
       "name": "DrinkCola",
       "type": "procedure",
-      "sortid": 284,
+      "sortid": 322,
       "compiles": true,
       "locked_code": false,
       "registry_name": "drink_cola",
@@ -4982,7 +4982,7 @@
     {
       "name": "DrinkMindal",
       "type": "procedure",
-      "sortid": 285,
+      "sortid": 323,
       "compiles": true,
       "locked_code": false,
       "registry_name": "drink_mindal",
@@ -5018,7 +5018,7 @@
     {
       "name": "DrinkPain",
       "type": "procedure",
-      "sortid": 286,
+      "sortid": 324,
       "compiles": true,
       "locked_code": false,
       "registry_name": "drink_pain",
@@ -5054,7 +5054,7 @@
     {
       "name": "Random",
       "type": "procedure",
-      "sortid": 287,
+      "sortid": 325,
       "compiles": true,
       "locked_code": false,
       "registry_name": "random",
@@ -5070,7 +5070,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayPain",
       "type": "procedure",
-      "sortid": 288,
+      "sortid": 326,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_pain",
@@ -5091,7 +5091,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayDrinkPain",
       "type": "procedure",
-      "sortid": 289,
+      "sortid": 327,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_drink_pain",
@@ -5112,7 +5112,7 @@
     {
       "name": "Craft0",
       "type": "recipe",
-      "sortid": 290,
+      "sortid": 328,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_0",
@@ -5126,7 +5126,7 @@
     {
       "name": "Craft1",
       "type": "recipe",
-      "sortid": 291,
+      "sortid": 329,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_1",
@@ -5140,7 +5140,7 @@
     {
       "name": "Craft2",
       "type": "recipe",
-      "sortid": 292,
+      "sortid": 330,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_2",
@@ -5154,7 +5154,7 @@
     {
       "name": "Craft3",
       "type": "recipe",
-      "sortid": 293,
+      "sortid": 331,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_3",
@@ -5168,7 +5168,7 @@
     {
       "name": "Craft4",
       "type": "recipe",
-      "sortid": 294,
+      "sortid": 332,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_4",
@@ -5182,7 +5182,7 @@
     {
       "name": "Craft5",
       "type": "recipe",
-      "sortid": 295,
+      "sortid": 333,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_5",
@@ -5196,7 +5196,7 @@
     {
       "name": "Craft6",
       "type": "recipe",
-      "sortid": 296,
+      "sortid": 334,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_6",
@@ -5210,7 +5210,7 @@
     {
       "name": "Craft7",
       "type": "recipe",
-      "sortid": 297,
+      "sortid": 335,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_7",
@@ -5224,7 +5224,7 @@
     {
       "name": "Craft8",
       "type": "recipe",
-      "sortid": 298,
+      "sortid": 336,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_8",
@@ -5238,7 +5238,7 @@
     {
       "name": "Craft9",
       "type": "recipe",
-      "sortid": 299,
+      "sortid": 337,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_9",
@@ -5252,7 +5252,7 @@
     {
       "name": "Craft10",
       "type": "recipe",
-      "sortid": 300,
+      "sortid": 338,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_10",
@@ -5266,7 +5266,7 @@
     {
       "name": "Craft11",
       "type": "recipe",
-      "sortid": 301,
+      "sortid": 339,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_11",
@@ -5280,7 +5280,7 @@
     {
       "name": "Craft12",
       "type": "recipe",
-      "sortid": 302,
+      "sortid": 340,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_12",
@@ -5294,7 +5294,7 @@
     {
       "name": "Craft13",
       "type": "recipe",
-      "sortid": 303,
+      "sortid": 341,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_13",
@@ -5308,7 +5308,7 @@
     {
       "name": "PlayerJoin",
       "type": "procedure",
-      "sortid": 304,
+      "sortid": 342,
       "compiles": true,
       "locked_code": false,
       "registry_name": "player_join",
@@ -5344,7 +5344,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlaySolidBlock",
       "type": "procedure",
-      "sortid": 305,
+      "sortid": 343,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_solid_block",
@@ -5369,7 +5369,7 @@
     {
       "name": "LookedPosition",
       "type": "procedure",
-      "sortid": 306,
+      "sortid": 344,
       "compiles": true,
       "locked_code": false,
       "registry_name": "looked_position",
@@ -5389,7 +5389,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayLookedBlockName",
       "type": "procedure",
-      "sortid": 307,
+      "sortid": 345,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_looked_block_name",
@@ -5414,7 +5414,7 @@
     {
       "name": "ReturnPlayerValueDebugOverlayLookedPosition",
       "type": "procedure",
-      "sortid": 308,
+      "sortid": 346,
       "compiles": true,
       "locked_code": false,
       "registry_name": "return_player_value_debug_overlay_looked_position",
@@ -5435,7 +5435,7 @@
     {
       "name": "BlockWalllampPressure",
       "type": "block",
-      "sortid": 177,
+      "sortid": 197,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp_pressure",
@@ -5486,7 +5486,7 @@
     {
       "name": "BlockBricksTopConcrete2",
       "type": "block",
-      "sortid": 153,
+      "sortid": 154,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_bricks_top_concrete_2",
@@ -5503,7 +5503,7 @@
     {
       "name": "BlockBricksSlab",
       "type": "block",
-      "sortid": 151,
+      "sortid": 152,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_bricks_slab",
@@ -5522,7 +5522,7 @@
     {
       "name": "BlockBricksStairs",
       "type": "block",
-      "sortid": 150,
+      "sortid": 151,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_bricks_stairs",
@@ -5541,7 +5541,7 @@
     {
       "name": "BlockBricksSlabVertical",
       "type": "block",
-      "sortid": 152,
+      "sortid": 153,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_bricks_slab_vertical",
@@ -5762,7 +5762,7 @@
     {
       "name": "DebugOverlay1",
       "type": "overlay",
-      "sortid": 309,
+      "sortid": 347,
       "compiles": true,
       "locked_code": false,
       "registry_name": "debug_overlay_1",
@@ -5776,7 +5776,7 @@
     {
       "name": "ShowDebugOverlay1",
       "type": "procedure",
-      "sortid": 310,
+      "sortid": 348,
       "compiles": true,
       "locked_code": false,
       "registry_name": "show_debug_overlay_1",
@@ -5797,7 +5797,7 @@
     {
       "name": "CanPlaceItem",
       "type": "tag",
-      "sortid": 311,
+      "sortid": 349,
       "compiles": true,
       "locked_code": false,
       "registry_name": "can_place_item",
@@ -5811,7 +5811,7 @@
     {
       "name": "BlockWalllampFluorescent",
       "type": "block",
-      "sortid": 312,
+      "sortid": 199,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp_fluorescent",
@@ -5828,7 +5828,7 @@
     {
       "name": "LayItemFalling",
       "type": "procedure",
-      "sortid": 313,
+      "sortid": 350,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_item_falling",
@@ -5860,7 +5860,7 @@
     {
       "name": "TagSlabs",
       "type": "tag",
-      "sortid": 315,
+      "sortid": 351,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tag_slabs",
@@ -5874,7 +5874,7 @@
     {
       "name": "BlockMetalStepsRailingLeft",
       "type": "block",
-      "sortid": 316,
+      "sortid": 168,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_railing_left",
@@ -5891,7 +5891,7 @@
     {
       "name": "BlockMetalStepsRailingRight",
       "type": "block",
-      "sortid": 317,
+      "sortid": 169,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_railing_right",
@@ -5908,7 +5908,7 @@
     {
       "name": "BlockMetalSteps1RailingLeft",
       "type": "block",
-      "sortid": 318,
+      "sortid": 181,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_1_railing_left",
@@ -5925,7 +5925,7 @@
     {
       "name": "BlockMetalSteps1RailingRight",
       "type": "block",
-      "sortid": 319,
+      "sortid": 182,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_1_railing_right",
@@ -5942,7 +5942,7 @@
     {
       "name": "BlockRailing",
       "type": "block",
-      "sortid": 320,
+      "sortid": 173,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_railing",
@@ -5959,7 +5959,7 @@
     {
       "name": "BlockRailing1",
       "type": "block",
-      "sortid": 321,
+      "sortid": 185,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_railing_1",
@@ -5976,7 +5976,7 @@
     {
       "name": "BlockRailingLeft",
       "type": "block",
-      "sortid": 322,
+      "sortid": 171,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_railing_left",
@@ -5993,7 +5993,7 @@
     {
       "name": "BlockRailingRight",
       "type": "block",
-      "sortid": 323,
+      "sortid": 172,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_railing_right",
@@ -6010,7 +6010,7 @@
     {
       "name": "BlockRailing1Left",
       "type": "block",
-      "sortid": 324,
+      "sortid": 183,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_railing_1_left",
@@ -6027,7 +6027,7 @@
     {
       "name": "BlockRailing1Right",
       "type": "block",
-      "sortid": 325,
+      "sortid": 184,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_railing_1_right",
@@ -6044,7 +6044,7 @@
     {
       "name": "ItemChocoladeBar",
       "type": "item",
-      "sortid": 326,
+      "sortid": 222,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_chocolade_bar",
@@ -6059,7 +6059,7 @@
     {
       "name": "ItemChocoladeBarHalf",
       "type": "item",
-      "sortid": 327,
+      "sortid": 223,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_chocolade_bar_half",
@@ -6074,7 +6074,7 @@
     {
       "name": "LayChocoladeBar",
       "type": "block",
-      "sortid": 328,
+      "sortid": 252,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_chocolade_bar",
@@ -6091,7 +6091,7 @@
     {
       "name": "LayChocoladeBarHalf",
       "type": "block",
-      "sortid": 329,
+      "sortid": 253,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_chocolade_bar_half",
@@ -6108,7 +6108,7 @@
     {
       "name": "EatChocoladeBar",
       "type": "procedure",
-      "sortid": 330,
+      "sortid": 352,
       "compiles": true,
       "locked_code": false,
       "registry_name": "eat_chocolade_bar",
@@ -6128,7 +6128,7 @@
     {
       "name": "ItemChocoladeBar1",
       "type": "item",
-      "sortid": 331,
+      "sortid": 224,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_chocolade_bar_1",
@@ -6143,7 +6143,7 @@
     {
       "name": "ItemChocoladeBar1Half",
       "type": "item",
-      "sortid": 332,
+      "sortid": 225,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_chocolade_bar_1_half",
@@ -6158,7 +6158,7 @@
     {
       "name": "LayChocoladeBar1",
       "type": "block",
-      "sortid": 333,
+      "sortid": 254,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_chocolade_bar_1",
@@ -6175,7 +6175,7 @@
     {
       "name": "LayChocoladeBar1Half",
       "type": "block",
-      "sortid": 334,
+      "sortid": 255,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_chocolade_bar_1_half",
@@ -6192,7 +6192,7 @@
     {
       "name": "ItemCandy",
       "type": "item",
-      "sortid": 335,
+      "sortid": 226,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_candy",
@@ -6207,7 +6207,7 @@
     {
       "name": "LayCandy",
       "type": "block",
-      "sortid": 336,
+      "sortid": 256,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_candy",
@@ -6224,7 +6224,7 @@
     {
       "name": "EatCandy",
       "type": "procedure",
-      "sortid": 337,
+      "sortid": 353,
       "compiles": true,
       "locked_code": false,
       "registry_name": "eat_candy",
@@ -6244,7 +6244,7 @@
     {
       "name": "NutritionalWindow",
       "type": "gui",
-      "sortid": 338,
+      "sortid": 354,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nutritional_window",
@@ -6259,7 +6259,7 @@
     {
       "name": "OpenNutritionalWindow",
       "type": "keybind",
-      "sortid": 339,
+      "sortid": 355,
       "compiles": true,
       "locked_code": false,
       "registry_name": "open_nutritional_window",
@@ -6273,7 +6273,7 @@
     {
       "name": "OpenNutritionalWindowProcedure",
       "type": "procedure",
-      "sortid": 340,
+      "sortid": 356,
       "compiles": true,
       "locked_code": false,
       "registry_name": "open_nutritional_window_procedure",
@@ -6309,7 +6309,7 @@
     {
       "name": "NutritionalWindowReturnFood",
       "type": "procedure",
-      "sortid": 341,
+      "sortid": 357,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nutritional_window_return_food",
@@ -6330,7 +6330,7 @@
     {
       "name": "NurtitionalWindowReturnWater",
       "type": "procedure",
-      "sortid": 342,
+      "sortid": 358,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nurtitional_window_return_water",
@@ -6351,7 +6351,7 @@
     {
       "name": "NutritionalWindowReturnMental",
       "type": "procedure",
-      "sortid": 343,
+      "sortid": 359,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nutritional_window_return_mental",
@@ -6372,7 +6372,7 @@
     {
       "name": "NutritionalWindowReturnVitamine",
       "type": "procedure",
-      "sortid": 344,
+      "sortid": 360,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nutritional_window_return_vitamine",
@@ -6393,7 +6393,7 @@
     {
       "name": "NutritionalWindowReturnTemperature",
       "type": "procedure",
-      "sortid": 345,
+      "sortid": 361,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nutritional_window_return_temperature",
@@ -6414,7 +6414,7 @@
     {
       "name": "NutritionalWindowReturnHealth",
       "type": "procedure",
-      "sortid": 346,
+      "sortid": 362,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nutritional_window_return_health",
@@ -6435,7 +6435,7 @@
     {
       "name": "NutritionalWindowReturnToxic",
       "type": "procedure",
-      "sortid": 347,
+      "sortid": 363,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nutritional_window_return_toxic",
@@ -6456,7 +6456,7 @@
     {
       "name": "BlackOverlay0",
       "type": "overlay",
-      "sortid": 348,
+      "sortid": 364,
       "compiles": true,
       "locked_code": false,
       "registry_name": "black_overlay_0",
@@ -6470,7 +6470,7 @@
     {
       "name": "BlackOverlay1",
       "type": "overlay",
-      "sortid": 349,
+      "sortid": 365,
       "compiles": true,
       "locked_code": false,
       "registry_name": "black_overlay_1",
@@ -6484,7 +6484,7 @@
     {
       "name": "ShowBlackOverlay0",
       "type": "procedure",
-      "sortid": 350,
+      "sortid": 366,
       "compiles": true,
       "locked_code": false,
       "registry_name": "show_black_overlay_0",
@@ -6505,7 +6505,7 @@
     {
       "name": "ShowBlackOverlay1",
       "type": "procedure",
-      "sortid": 351,
+      "sortid": 367,
       "compiles": true,
       "locked_code": false,
       "registry_name": "show_black_overlay_1",
@@ -6518,6 +6518,10 @@
           {
             "name": "entity",
             "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
           }
         ]
       },
@@ -6526,7 +6530,7 @@
     {
       "name": "ItemCookies",
       "type": "item",
-      "sortid": 352,
+      "sortid": 227,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_cookies",
@@ -6541,7 +6545,7 @@
     {
       "name": "ItemCookiesHalf",
       "type": "item",
-      "sortid": 353,
+      "sortid": 228,
       "compiles": true,
       "locked_code": false,
       "registry_name": "item_cookies_half",
@@ -6556,7 +6560,7 @@
     {
       "name": "LayCookies",
       "type": "block",
-      "sortid": 354,
+      "sortid": 257,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_cookies",
@@ -6573,7 +6577,7 @@
     {
       "name": "LayCookiesHalf",
       "type": "block",
-      "sortid": 355,
+      "sortid": 258,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lay_cookies_half",
@@ -6590,7 +6594,7 @@
     {
       "name": "EatCookies",
       "type": "procedure",
-      "sortid": 356,
+      "sortid": 368,
       "compiles": true,
       "locked_code": false,
       "registry_name": "eat_cookies",
@@ -6610,7 +6614,7 @@
     {
       "name": "PlayerRandomCharacteristics",
       "type": "procedure",
-      "sortid": 357,
+      "sortid": 369,
       "compiles": true,
       "locked_code": false,
       "registry_name": "player_random_characteristics",
@@ -6619,6 +6623,10 @@
           "src/main/java/woowz/ebrn/procedures/PlayerRandomCharacteristicsProcedure.java"
         ],
         "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
           {
             "name": "x",
             "type": "number"
@@ -6642,7 +6650,7 @@
     {
       "name": "PlayerRespawn",
       "type": "procedure",
-      "sortid": 358,
+      "sortid": 370,
       "compiles": true,
       "locked_code": false,
       "registry_name": "player_respawn",
@@ -6678,7 +6686,7 @@
     {
       "name": "TagStairs",
       "type": "tag",
-      "sortid": 359,
+      "sortid": 371,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tag_stairs",
@@ -6692,7 +6700,7 @@
     {
       "name": "BlockMetalRailingclear",
       "type": "block",
-      "sortid": 360,
+      "sortid": 175,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_railingclear",
@@ -6709,7 +6717,7 @@
     {
       "name": "BlockMetalRailing1clear",
       "type": "block",
-      "sortid": 361,
+      "sortid": 188,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_railing_1clear",
@@ -6726,7 +6734,7 @@
     {
       "name": "BlockSofaRight",
       "type": "block",
-      "sortid": 362,
+      "sortid": 200,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_sofa_right",
@@ -6743,7 +6751,7 @@
     {
       "name": "BlockSofaLeft",
       "type": "block",
-      "sortid": 363,
+      "sortid": 201,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_sofa_left",
@@ -6760,7 +6768,7 @@
     {
       "name": "BlockWalllampCandle",
       "type": "block",
-      "sortid": 364,
+      "sortid": 198,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_walllamp_candle",
@@ -6777,7 +6785,7 @@
     {
       "name": "BlockLadder",
       "type": "block",
-      "sortid": 365,
+      "sortid": 191,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ladder",
@@ -6794,7 +6802,7 @@
     {
       "name": "BlockLadder1",
       "type": "block",
-      "sortid": 366,
+      "sortid": 178,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_ladder_1",
@@ -6811,7 +6819,7 @@
     {
       "name": "BlockMetalStepsFragile",
       "type": "block",
-      "sortid": 367,
+      "sortid": 176,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_fragile",
@@ -6828,7 +6836,7 @@
     {
       "name": "BlockMetalSteps1Fragile",
       "type": "block",
-      "sortid": 368,
+      "sortid": 189,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_1_fragile",
@@ -6845,7 +6853,7 @@
     {
       "name": "BlockMetalStepsBroken",
       "type": "block",
-      "sortid": 369,
+      "sortid": 177,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_broken",
@@ -6862,7 +6870,7 @@
     {
       "name": "BlockMetalSteps1Broken",
       "type": "block",
-      "sortid": 370,
+      "sortid": 190,
       "compiles": true,
       "locked_code": false,
       "registry_name": "block_metal_steps_1_broken",
@@ -6879,7 +6887,7 @@
     {
       "name": "MetalStairsBroken",
       "type": "procedure",
-      "sortid": 371,
+      "sortid": 372,
       "compiles": true,
       "locked_code": false,
       "registry_name": "metal_stairs_broken",
@@ -6891,10 +6899,6 @@
           {
             "name": "blockstate",
             "type": "blockstate"
-          },
-          {
-            "name": "entity",
-            "type": "entity"
           },
           {
             "name": "x",
@@ -6915,6 +6919,431 @@
         ]
       },
       "path": "~/Blocks/Procedures"
+    },
+    {
+      "name": "BlockRust",
+      "type": "block",
+      "sortid": 155,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_rust",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_rust.json",
+          "src/main/resources/assets/ebr/blockstates/block_rust.json",
+          "src/main/resources/assets/ebr/models/block/block_rust.json",
+          "src/main/java/woowz/ebrn/block/BlockRustBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockTiles1",
+      "type": "block",
+      "sortid": 149,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_tiles_1",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockTiles1Block.java",
+          "src/main/resources/assets/ebr/models/item/block_tiles_1.json",
+          "src/main/resources/assets/ebr/blockstates/block_tiles_1.json",
+          "src/main/resources/assets/ebr/models/block/block_tiles_1.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockDoor",
+      "type": "block",
+      "sortid": 373,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_door",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_door.json",
+          "src/main/resources/assets/ebr/blockstates/block_door.json",
+          "src/main/resources/assets/ebr/models/item/block_door.json",
+          "src/main/java/woowz/ebrn/block/BlockDoorBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockDoorOpen",
+      "type": "block",
+      "sortid": 374,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_door_open",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockDoorOpenBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_door_open.json",
+          "src/main/resources/assets/ebr/models/block/block_door_open.json",
+          "src/main/resources/assets/ebr/models/item/block_door_open.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "DoorProcedure",
+      "type": "procedure",
+      "sortid": 375,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "door_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/DoorProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Blocks/Procedures"
+    },
+    {
+      "name": "BlockDoorMirrored",
+      "type": "block",
+      "sortid": 376,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_door_mirrored",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_door_mirrored.json",
+          "src/main/resources/assets/ebr/models/block/block_door_mirrored.json",
+          "src/main/java/woowz/ebrn/block/BlockDoorMirroredBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_door_mirrored.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockDoorMirroredOpen",
+      "type": "block",
+      "sortid": 377,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_door_mirrored_open",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_door_mirrored_open.json",
+          "src/main/resources/assets/ebr/models/block/block_door_mirrored_open.json",
+          "src/main/java/woowz/ebrn/block/BlockDoorMirroredOpenBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_door_mirrored_open.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockMetalStepsGenerator",
+      "type": "block",
+      "sortid": 378,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_metal_steps_generator",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockMetalStepsGeneratorBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_metal_steps_generator.json",
+          "src/main/resources/assets/ebr/blockstates/block_metal_steps_generator.json",
+          "src/main/resources/assets/ebr/models/item/block_metal_steps_generator.json"
+        ]
+      },
+      "path": "~/Blocks/Generators"
+    },
+    {
+      "name": "BlockMetalSteps1Generator",
+      "type": "block",
+      "sortid": 379,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_metal_steps_1_generator",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_metal_steps_1_generator.json",
+          "src/main/resources/assets/ebr/models/block/block_metal_steps_1_generator.json",
+          "src/main/java/woowz/ebrn/block/BlockMetalSteps1GeneratorBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_metal_steps_1_generator.json"
+        ]
+      },
+      "path": "~/Blocks/Generators"
+    },
+    {
+      "name": "GeneratorRustLadder",
+      "type": "procedure",
+      "sortid": 380,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "generator_rust_ladder",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/GeneratorRustLadderProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Blocks/Procedures/GENERATOR"
+    },
+    {
+      "name": "BlockAirConditioner",
+      "type": "block",
+      "sortid": 381,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_air_conditioner",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockAirConditionerBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_air_conditioner.json",
+          "src/main/resources/assets/ebr/models/item/block_air_conditioner.json",
+          "src/main/resources/assets/ebr/blockstates/block_air_conditioner.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockMetalLine",
+      "type": "block",
+      "sortid": 382,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_metal_line",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_metal_line.json",
+          "src/main/resources/assets/ebr/models/item/block_metal_line.json",
+          "src/main/resources/assets/ebr/blockstates/block_metal_line.json",
+          "src/main/java/woowz/ebrn/block/BlockMetalLineBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "NutritionalDebaffs",
+      "type": "procedure",
+      "sortid": 383,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nutritional_debaffs",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/NutritionalDebaffsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Player"
+    },
+    {
+      "name": "ItemChips",
+      "type": "item",
+      "sortid": 384,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_chips",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/item/ItemChipsItem.java",
+          "src/main/resources/assets/ebr/models/item/item_chips.json"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "EatChips",
+      "type": "procedure",
+      "sortid": 385,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eat_chips",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/EatChipsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Items/Food"
+    },
+    {
+      "name": "LayChips",
+      "type": "block",
+      "sortid": 386,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_chips",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/lay_chips.json",
+          "src/main/java/woowz/ebrn/block/LayChipsBlock.java",
+          "src/main/resources/assets/ebr/models/block/lay_chips.json",
+          "src/main/resources/assets/ebr/blockstates/lay_chips.json"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "NutritionalWindowReturnSick",
+      "type": "procedure",
+      "sortid": 387,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nutritional_window_return_sick",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/NutritionalWindowReturnSickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/GUI/GUIReturns"
+    },
+    {
+      "name": "PlayerShaders",
+      "type": "procedure",
+      "sortid": 388,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_shaders",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/PlayerShadersProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Player/Shaders"
+    },
+    {
+      "name": "PlayerShadersMyopic",
+      "type": "procedure",
+      "sortid": 389,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_shaders_myopic",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/PlayerShadersMyopicProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Player/Shaders"
+    },
+    {
+      "name": "EBRSick",
+      "type": "command",
+      "sortid": 390,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ebr_sick",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/command/EBRSickCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "CommandSick",
+      "type": "procedure",
+      "sortid": 391,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "command_sick",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/CommandSickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures"
     }
   ],
   "variable_elements": [
@@ -6989,6 +7418,30 @@
       "type": "logic",
       "scope": "map",
       "value": "false"
+    },
+    {
+      "name": "sick_nutallergy",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
+    },
+    {
+      "name": "sick_fat",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
+    },
+    {
+      "name": "sick_diabetes",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
+    },
+    {
+      "name": "sick_myopic",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
     }
   ],
   "sound_elements": [
@@ -7012,6 +7465,7 @@
       "block.ebr.lay_bottle": "Л. Предмет (бутылка)",
       "block.ebr.block_wallpaper_7_front_wallpaper_14": "Обои (тёмные) (спереди обои (старые))",
       "block.ebr.block_wallpaper_3_slab_vertical_slim": "Обои (пустые) (повёрнутая тонкая плита)",
+      "block.ebr.block_door": "Дверь (ржавая)",
       "block.ebr.block_wallpaper_1_bottom_slab_vertical": "Обои (в горошек) (навесной плинтус) (повёрнутая плита)",
       "block.ebr.block_wallpaper_5_slab": "Обои (бледные) (плита)",
       "block.ebr.block_railing_right": "Лестничные перила (ржавые) (правые)",
@@ -7034,22 +7488,24 @@
       "block.ebr.block_metal_ptalform_1": "Металлическая платформа",
       "key.ebr.open_nutritional_window": "Открыть окно потребностей",
       "item.ebr.item_bottle_juice_red": "Бутылка с жидкостью",
-      "block.ebr.block_ceiling_lamp_off": "Потолочная лампа (выключенная)",
-      "block.ebr.block_metal_platform": "Металлическая платформа (ржавая)",
       "block.ebr.block_concrete_top_concrete_3": "Бетон (сверху бетон (светлый))",
+      "block.ebr.block_metal_platform": "Металлическая платформа (ржавая)",
+      "block.ebr.block_ceiling_lamp_off": "Потолочная лампа (выключенная)",
       "block.ebr.block_ceiling_lamp_generator": "Потолочная лампа [ГЕНЕРАТОР]",
       "block.ebr.block_concrete_top_concrete_2": "Бетон (сверху бетон (жёлтый))",
       "block.ebr.block_wallpaper_top_1": "Обои (тёмная галтель)",
-      "block.ebr.block_metal_steps_1_railing": "Металлические ступеньки (с перилами)",
       "item.ebr.item_bottle_water_half": "Бутылка с жидкостью",
-      "block.ebr.block_wallpaper_7_stairs": "Обои (тёмные) (ступеньки)",
-      "block.ebr.block_concrete_2_stairs": "Бетон (жёлтый) (ступеньки)",
+      "block.ebr.block_metal_steps_1_railing": "Металлические ступеньки (с перилами)",
       "block.ebr.block_railing_left": "Лестничные перила (ржавые) (левые)",
+      "block.ebr.block_concrete_2_stairs": "Бетон (жёлтый) (ступеньки)",
+      "block.ebr.block_wallpaper_7_stairs": "Обои (тёмные) (ступеньки)",
       "block.ebr.block_ceiling_generator": "Потолок [ГЕНЕРАТОР]",
       "block.ebr.block_concrete_bottom_ceiling": "Бетон (снизу потолок)",
       "block.ebr.block_wallpaper_3_wall": "Обои (пустые) (стена)",
       "block.ebr.block_wallpaper_3_stairs": "Обои (пустые) (ступеньки)",
       "block.ebr.block_wallpaper_bottom_2_panel": "Обои (панель) (плинтус)",
+      "block.ebr.block_rust": "Ржавчина",
+      "block.ebr.block_metal_steps_1_generator": "Металлические ступеньки [ГЕНЕРАТОР]",
       "block.ebr.block_window_top": "Окно (верх)",
       "item_group.ebr.ebr_category_blocks": "Блоки",
       "block.ebr.block_walllamp": "Настенная лампа",
@@ -7076,6 +7532,7 @@
       "block.ebr.block_metal_steps_1": "Металлические ступеньки",
       "block.ebr.block_wallpaper_top_carpet_2": "Обои (сверху ковёр (тёмный))",
       "block.ebr.block_window": "Окно",
+      "block.ebr.block_metal_steps_generator": "Металлические ступеньки (ржавые) [ГЕНЕРАТОР]",
       "block.ebr.block_wallpaper_5": "Обои (бледные)",
       "block.ebr.block_wallpaper_6": "Обои (тёмные, пустые)",
       "block.ebr.block_wallpaper_7": "Обои (тёмные)",
@@ -7088,10 +7545,12 @@
       "block.ebr.block_wallpaper_3": "Обои (пустые)",
       "block.ebr.block_wallpaper_3_wall_slim": "Обои (пустые) (тонкая стена)",
       "block.ebr.block_wallpaper_4": "Обои (бледные, пустые)",
+      "block.ebr.block_door_mirrored": "Дверь (ржавая) (отзеркаленная)",
       "block.ebr.block_ceiling_lamp_glitching": "Потолочная лампа (мигающая)",
       "block.ebr.block_window_middle": "Окно (середина)",
       "gui.ebr.nutritional_window.tooltip_pokazatiel_gholoda": "Показатель голода",
       "block.ebr.lay_cookies": "Л. Предмет (упаковка печенья)",
+      "block.ebr.lay_chips": "Л. Предмет (чипсы)",
       "block.ebr.block_wallpaper_7_top_concrete_1": "Обои (тёмные) (сверху бетон (тёмный))",
       "block.ebr.lay_ceiling_7": "Л. Предмет (7 потолочной плиты)",
       "block.ebr.lay_ceiling_8": "Л. Предмет (8 потолочной плиты)",
@@ -7118,6 +7577,7 @@
       "block.ebr.block_wallpaper_9_bottom_concrete_1": "Обои (серые, пустые) (снизу бетон (тёмный))",
       "block.ebr.lay_bottle_pain_half": "Л. Предмет (бутылка с жидкой болью (половина))",
       "block.ebr.block_wallpaper_6_stairs": "Обои (тёмные, пустые) (ступеньки)",
+      "block.ebr.block_metal_line": "Металлическая балка",
       "item.ebr.item_bottle_cola_half": "Бутылка с жидкостью",
       "block.ebr.block_planks_1": "Доски (берёза)",
       "block.ebr.block_concrete_2_stairs_vertical": "Бетон (жёлтый) (повёрнутая лестница)",
@@ -7126,6 +7586,7 @@
       "block.ebr.block_wallpaper_slab": "Обои (плита)",
       "block.ebr.block_concrete_slab_vertical": "Бетон (повёрнутая плита)",
       "block.ebr.block_concrete_3_slab": "Бетон (светлый) (плита)",
+      "block.ebr.block_door_open": "Дверь (ржавая) (открытая)",
       "block.ebr.block_concrete_bottom_ceiling_1": "Бетон (снизу потолок (инвертированный))",
       "block.ebr.block_wallpaper_bottom_3_slab_vertical_slim": "Обои (плинтус) (повёрнутая тонкая плита)",
       "block.ebr.block_concrete_2_slab": "Бетон (жёлтый) (плита)",
@@ -7227,6 +7688,7 @@
       "block.ebr.lay_bottle_juice": "Л. Предмет (бутылка с соком)",
       "block.ebr.block_concrete_1_wall_top_half": "Бетон (тёмный) (половина плиты сверху)",
       "block.ebr.block_concrete_3_stairs_vertical": "Бетон (светлый) (повёрнутая лестница)",
+      "block.ebr.block_door_mirrored_open": "Дверь (ржавая) (отзеркаленная) (открытая)",
       "item.ebr.item_bottle_blood": "Бутылка с жидкостью",
       "block.ebr.block_wallpaper_3_bottom_2": "Обои (пустые) (плинтус)",
       "block.ebr.block_wallpaper_1_slab_vertical_slim": "Обои (в горошек) (повёрнутая тонкая плита)",
@@ -7248,6 +7710,7 @@
       "block.ebr.block_tiles": "Плитка",
       "block.ebr.block_wallpaper_top": "Обои (галтель)",
       "block.ebr.block_metal_steps_railing_right": "Металлические ступеньки (ржавые) (с перилами (справа))",
+      "block.ebr.block_air_conditioner": "Кондиционер",
       "block.ebr.block_metal_railing_1": "Перила",
       "item.ebr.item_bottle": "Бутылка",
       "gui.ebr.nutritional_window.tooltip_pokazatiel_tiempieratury": "Показатель температуры",
@@ -7268,6 +7731,7 @@
       "block.ebr.block_metal_steps_1_railing_left": "Металлические ступеньки (с перилами (слева))",
       "block.ebr.block_planks": "Доски",
       "block.ebr.block_wallpaper_14_bottom_ceiling_1": "Обои (старые) (снизу потолок (инвертированный))",
+      "item.ebr.item_chips": "Чипсы",
       "block.ebr.block_sofa_right": "Диван (право)",
       "block.ebr.block_wallpaper_3_cube_tube": "Обои (пустые) (столб)",
       "block.ebr.block_metal_steps_railing_left": "Металлические ступеньки (ржавые) (с перилами (слева))",
@@ -7276,6 +7740,7 @@
       "block.ebr.block_carpet_top_concrete_2": "Ковёр (сверху бетон (жёлтый))",
       "gui.ebr.nutritional_window.label_potriebnost4": "ПОТРЕБНОСТЬ",
       "gui.ebr.nutritional_window.label_potriebnost5": "ПОТРЕБНОСТЬ",
+      "block.ebr.block_tiles_1": "Плитка (белая)",
       "gui.ebr.nutritional_window.label_potriebnost2": "ПОТРЕБНОСТЬ",
       "block.ebr.block_wallpaper_10_top_carpet_2": "Обои (с голубым) (сверху ковёр (тёмный))",
       "gui.ebr.nutritional_window.label_potriebnost3": "ПОТРЕБНОСТЬ",
@@ -7382,6 +7847,10 @@
                 "children": []
               }
             ]
+          },
+          {
+            "name": "Shaders",
+            "children": []
           }
         ]
       },

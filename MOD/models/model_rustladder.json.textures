@@ -11,6 +11,18 @@
         "0": "model_rustladder1"
       },
       "name": "clear"
+    },
+    "generator_default": {
+      "map": {
+        "0": "model_rustladder_generator"
+      },
+      "name": "generator_default"
+    },
+    "generator_clear": {
+      "map": {
+        "0": "model_rustladder1_generator"
+      },
+      "name": "generator_clear"
     }
   }
 }

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_chips",
+  "textures": {
+    "all": "ebr:block/chips",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/chips"
+  },
+  "render_type": "translucent"
+}

@@ -3,6 +3,7 @@ package woowz.ebrn.procedures;
 import woowz.ebrn.network.EbrModVariables;
 
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.network.chat.Component;
 import net.minecraft.commands.arguments.EntityArgument;
@@ -57,6 +58,8 @@ public class FullUpPlayerValuesProcedure {
 						capability.syncPlayerVariables(entityiterator);
 					});
 				}
+				if (entity instanceof LivingEntity _entity)
+					_entity.setHealth(entity instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1);
 			}
 		} catch (CommandSyntaxException e) {
 			e.printStackTrace();

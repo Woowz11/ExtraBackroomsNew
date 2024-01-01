@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_metalline",
+  "textures": {
+    "all": "ebr:block/metalline",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/metalline"
+  },
+  "render_type": "solid"
+}

@@ -6,17 +6,14 @@ import woowz.ebrn.init.EbrModBlocks;
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.core.BlockPos;
 
 import java.util.Map;
 
 public class MetalStairsBrokenProcedure {
-	public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate, Entity entity) {
-		if (entity == null)
-			return;
+	public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
 		if (EbrModVariables.MapVariables.get(world).public_ebr) {
-			if (Math.random() > 0.95 && entity.getDeltaMovement().x() + entity.getDeltaMovement().y() + entity.getDeltaMovement().z() > 0.1) {
+			if (Math.random() > 0.995) {
 				if (EbrModBlocks.BLOCK_METAL_STEPS_FRAGILE.get() == blockstate.getBlock()) {
 					{
 						BlockPos _bp = BlockPos.containing(x, y, z);

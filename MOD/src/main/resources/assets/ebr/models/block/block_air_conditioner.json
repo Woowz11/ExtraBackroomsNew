@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_air_conditioner",
+  "textures": {
+    "all": "ebr:block/airmechanizme",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/airmechanizme"
+  },
+  "render_type": "solid"
+}

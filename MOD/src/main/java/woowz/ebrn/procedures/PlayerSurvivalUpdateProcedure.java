@@ -22,8 +22,10 @@ public class PlayerSurvivalUpdateProcedure {
 							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).temperature > 60
 							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).temperature < -20
 							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).intoxication > 70 ? 4 : 10));
+		PlayerShadersProcedure.execute(world, entity);
 		PlayerTemperatureProcedure.execute(world, y, entity);
 		PlayerNutritionalProcedure.execute(world, x, y, z, entity);
+		NutritionalDebaffsProcedure.execute(world, entity);
 		UpdateInventoryProcedure.execute(world, x, y, z, entity);
 	}
 }

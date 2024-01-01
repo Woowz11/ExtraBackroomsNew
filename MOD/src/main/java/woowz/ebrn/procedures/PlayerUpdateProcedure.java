@@ -60,6 +60,7 @@ public class PlayerUpdateProcedure {
 			});
 		}
 		LookedPositionProcedure.execute(entity);
+		PlayerShadersProcedure.execute(world, entity);
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
 			PlayerSurvivalUpdateProcedure.execute(world, x, y, z, entity);
 		}

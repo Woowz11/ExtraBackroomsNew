@@ -27,7 +27,7 @@ public class PlayerRespawnProcedure {
 		if (entity == null)
 			return;
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
-			PlayerRandomCharacteristicsProcedure.execute(world, x, y, z);
+			PlayerRandomCharacteristicsProcedure.execute(world, x, y, z, entity);
 		}
 	}
 }

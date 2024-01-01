@@ -13,8 +13,8 @@ public class PlayerNutritionalProcedure {
 		double food_trata = 0;
 		double water_trata = 0;
 		double vitaminec_trata = 0;
-		food_trata = entity.isSprinting() ? 0.001 : 0.0001;
-		water_trata = entity.isSprinting() ? 0.01 : 0.001;
+		food_trata = entity.isSprinting() ? 0.003 : 0.0005;
+		water_trata = entity.isSprinting() ? 0.01 : 0.003;
 		vitaminec_trata = world.canSeeSkyFromBelowWater(BlockPos.containing(x, y + 1, z)) ? -0.001 : 0.001;
 		{
 			double _setval = (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).food - food_trata <= 0

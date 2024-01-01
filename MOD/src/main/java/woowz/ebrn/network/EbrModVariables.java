@@ -86,6 +86,10 @@ public class EbrModVariables {
 				clone.temperature = original.temperature;
 				clone.Drinked_Liquid_Pain = original.Drinked_Liquid_Pain;
 				clone.LookedPosition = original.LookedPosition;
+				clone.sick_nutallergy = original.sick_nutallergy;
+				clone.sick_fat = original.sick_fat;
+				clone.sick_diabetes = original.sick_diabetes;
+				clone.sick_myopic = original.sick_myopic;
 			}
 		}
 
@@ -267,6 +271,10 @@ public class EbrModVariables {
 		public double temperature = 20.0;
 		public boolean Drinked_Liquid_Pain = false;
 		public Vec3 LookedPosition = Vec3.ZERO;
+		public boolean sick_nutallergy = false;
+		public boolean sick_fat = false;
+		public boolean sick_diabetes = false;
+		public boolean sick_myopic = false;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -291,6 +299,10 @@ public class EbrModVariables {
 				LookedPositionListTag.add(DoubleTag.valueOf(LookedPosition.z()));
 				nbt.put("LookedPosition", LookedPositionListTag);
 			}
+			nbt.putBoolean("sick_nutallergy", sick_nutallergy);
+			nbt.putBoolean("sick_fat", sick_fat);
+			nbt.putBoolean("sick_diabetes", sick_diabetes);
+			nbt.putBoolean("sick_myopic", sick_myopic);
 			return nbt;
 		}
 
@@ -309,6 +321,10 @@ public class EbrModVariables {
 				ListTag LookedPositionListTag = nbt.getList("LookedPosition", 6);
 				LookedPosition = new Vec3(LookedPositionListTag.getDouble(0), LookedPositionListTag.getDouble(1), LookedPositionListTag.getDouble(2));
 			}
+			sick_nutallergy = nbt.getBoolean("sick_nutallergy");
+			sick_fat = nbt.getBoolean("sick_fat");
+			sick_diabetes = nbt.getBoolean("sick_diabetes");
+			sick_myopic = nbt.getBoolean("sick_myopic");
 		}
 	}
 
@@ -343,6 +359,10 @@ public class EbrModVariables {
 					variables.temperature = message.data.temperature;
 					variables.Drinked_Liquid_Pain = message.data.Drinked_Liquid_Pain;
 					variables.LookedPosition = message.data.LookedPosition;
+					variables.sick_nutallergy = message.data.sick_nutallergy;
+					variables.sick_fat = message.data.sick_fat;
+					variables.sick_diabetes = message.data.sick_diabetes;
+					variables.sick_myopic = message.data.sick_myopic;
 				}
 			});
 			context.setPacketHandled(true);
