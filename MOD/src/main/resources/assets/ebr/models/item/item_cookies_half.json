@@ -2,6 +2,6 @@
   "parent": "ebr:custom/item_cookies_half",
   "textures": {
     "0": "ebr:block/cookies",
-    "particle": "ebr:item/cookies"
+    "particle": "ebr:item/cookies_particles"
   }
 }

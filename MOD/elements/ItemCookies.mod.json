@@ -3,7 +3,7 @@
   "_type": "item",
   "definition": {
     "renderType": 1,
-    "texture": "cookies",
+    "texture": "cookies_particles",
     "customModelName": "item_cookies:default",
     "customProperties": {},
     "states": [],

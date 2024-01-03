@@ -25,6 +25,42 @@ public class DoorProcedureProcedure {
 		if (EbrModBlocks.BLOCK_DOOR_MIRRORED_OPEN.get() == blockstate.getBlock()) {
 			result = EbrModBlocks.BLOCK_DOOR_MIRRORED.get().defaultBlockState();
 		}
+		if (EbrModBlocks.BLOCK_DOOR_1.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_1_OPEN.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_1_OPEN.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_1.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_1_MIRRORED.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_1_MIRRORED_OPEN.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_1_MIRRORED_OPEN.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_1_MIRRORED.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_2.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_2_OPEN.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_2_OPEN.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_2.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_2_MIRRORED.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_2_MIRRORED_OPEN.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_2_MIRRORED_OPEN.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_2_MIRRORED.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_3.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_3_OPEN.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_3_OPEN.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_3.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_3_MIRRORED.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_3_MIRRORED_OPEN.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_DOOR_3_MIRRORED_OPEN.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_DOOR_3_MIRRORED.get().defaultBlockState();
+		}
 		{
 			BlockPos _bp = BlockPos.containing(x, y, z);
 			BlockState _bs = result;

@@ -1,0 +1,36 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "wallpaper",
+        "1": "socket",
+        "2": "wallpaper"
+      },
+      "name": "default"
+    },
+    "bottom": {
+      "map": {
+        "0": "wallpaper_bottom2",
+        "1": "socket",
+        "2": "wallpaper"
+      },
+      "name": "bottom"
+    },
+    "clear": {
+      "map": {
+        "0": "wallpaper3",
+        "1": "socket",
+        "2": "wallpaper3"
+      },
+      "name": "clear"
+    },
+    "dark": {
+      "map": {
+        "0": "wallpaper7",
+        "1": "socket",
+        "2": "wallpaper7"
+      },
+      "name": "dark"
+    }
+  }
+}

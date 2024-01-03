@@ -3,7 +3,7 @@
   "_type": "item",
   "definition": {
     "renderType": 1,
-    "texture": "chocolade_bar2",
+    "texture": "chocolade_bar_particle",
     "customModelName": "model_chocolade_bar_half:yellow",
     "customProperties": {},
     "states": [],
@@ -41,7 +41,7 @@
       "name": "PlaceItem"
     },
     "onFinishUsingItem": {
-      "name": "EatChocoladeBar"
+      "name": "EatChocoladeBarNuts"
     },
     "enableRanged": false,
     "shootConstantly": false,

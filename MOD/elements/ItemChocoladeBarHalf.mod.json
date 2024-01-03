@@ -3,7 +3,7 @@
   "_type": "item",
   "definition": {
     "renderType": 1,
-    "texture": "chocolade_bar",
+    "texture": "chocolade_bar_particle",
     "customModelName": "model_chocolade_bar_half:default",
     "customProperties": {},
     "states": [],

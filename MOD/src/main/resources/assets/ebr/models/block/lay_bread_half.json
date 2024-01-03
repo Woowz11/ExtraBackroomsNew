@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_bread_half",
+  "textures": {
+    "all": "ebr:block/bread",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/bread"
+  },
+  "render_type": "translucent"
+}

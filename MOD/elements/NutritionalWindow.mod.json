@@ -4,7 +4,7 @@
   "definition": {
     "type": 0,
     "width": 217,
-    "height": 166,
+    "height": 200,
     "inventoryOffsetX": 0,
     "inventoryOffsetY": 0,
     "renderBgLayer": true,
@@ -22,7 +22,7 @@
             "falpha": 0.0
           },
           "x": 168,
-          "y": 44
+          "y": 22
         }
       },
       {
@@ -30,8 +30,8 @@
         "data": {
           "image": "nutritional_window_icon_water.png",
           "use1Xscale": false,
-          "x": 132,
-          "y": 71
+          "x": 116,
+          "y": 48
         }
       },
       {
@@ -39,8 +39,8 @@
         "data": {
           "image": "nutritional_window_icon_food.png",
           "use1Xscale": false,
-          "x": 132,
-          "y": 89
+          "x": 116,
+          "y": 73
         }
       },
       {
@@ -48,8 +48,8 @@
         "data": {
           "image": "nutritional_window_icon_mental.png",
           "use1Xscale": false,
-          "x": 132,
-          "y": 107
+          "x": 116,
+          "y": 98
         }
       },
       {
@@ -57,8 +57,8 @@
         "data": {
           "image": "nutritional_window_icon_toxic.png",
           "use1Xscale": false,
-          "x": 132,
-          "y": 125
+          "x": 116,
+          "y": 121
         }
       },
       {
@@ -66,8 +66,8 @@
         "data": {
           "image": "nutritional_window_icon_vitamine.png",
           "use1Xscale": false,
-          "x": 132,
-          "y": 161
+          "x": 116,
+          "y": 171
         }
       },
       {
@@ -75,8 +75,8 @@
         "data": {
           "image": "nutritional_window_icon_temperature.png",
           "use1Xscale": false,
-          "x": 132,
-          "y": 143
+          "x": 117,
+          "y": 146
         }
       },
       {
@@ -91,8 +91,8 @@
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 154,
-          "y": 74
+          "x": 142,
+          "y": 52
         }
       },
       {
@@ -107,8 +107,8 @@
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 154,
-          "y": 93
+          "x": 143,
+          "y": 76
         }
       },
       {
@@ -123,8 +123,8 @@
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 154,
-          "y": 110
+          "x": 142,
+          "y": 101
         }
       },
       {
@@ -139,8 +139,8 @@
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 154,
-          "y": 128
+          "x": 142,
+          "y": 126
         }
       },
       {
@@ -155,8 +155,8 @@
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 154,
-          "y": 146
+          "x": 142,
+          "y": 148
         }
       },
       {
@@ -171,8 +171,8 @@
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 154,
-          "y": 163
+          "x": 142,
+          "y": 173
         }
       },
       {
@@ -184,8 +184,8 @@
           },
           "width": 24,
           "height": 24,
-          "x": 128,
-          "y": 66
+          "x": 112,
+          "y": 42
         }
       },
       {
@@ -197,8 +197,8 @@
           },
           "width": 24,
           "height": 24,
-          "x": 128,
-          "y": 84
+          "x": 112,
+          "y": 66
         }
       },
       {
@@ -210,8 +210,8 @@
           },
           "width": 24,
           "height": 24,
-          "x": 128,
-          "y": 102
+          "x": 112,
+          "y": 90
         }
       },
       {
@@ -223,8 +223,8 @@
           },
           "width": 24,
           "height": 24,
-          "x": 128,
-          "y": 120
+          "x": 112,
+          "y": 114
         }
       },
       {
@@ -236,8 +236,8 @@
           },
           "width": 24,
           "height": 24,
-          "x": 128,
-          "y": 137
+          "x": 112,
+          "y": 138
         }
       },
       {
@@ -249,8 +249,8 @@
           },
           "width": 24,
           "height": 24,
-          "x": 128,
-          "y": 155
+          "x": 112,
+          "y": 162
         }
       },
       {
@@ -258,8 +258,8 @@
         "data": {
           "image": "nutritional_window_icon_health.png",
           "use1Xscale": false,
-          "x": 132,
-          "y": 178
+          "x": 116,
+          "y": 193
         }
       },
       {
@@ -274,8 +274,8 @@
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 154,
-          "y": 181
+          "x": 141,
+          "y": 195
         }
       },
       {
@@ -287,8 +287,8 @@
           },
           "width": 24,
           "height": 24,
-          "x": 128,
-          "y": 174
+          "x": 112,
+          "y": 186
         }
       },
       {
@@ -303,8 +303,8 @@
             "value": -12829636,
             "falpha": 0.0
           },
-          "x": 146,
-          "y": 56
+          "x": 112,
+          "y": 32
         }
       }
     ],

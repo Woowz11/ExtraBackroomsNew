@@ -14,24 +14,14 @@
                 },
                 {
                     "name": "Radius",
-                    "values": [ 20.0 ]
+                    "values": [ 50.0 ]
                 }
             ]
         },
         {
-            "name": "blur",
+            "name": "blit",
             "intarget": "swap",
-            "outtarget": "minecraft:main",
-            "uniforms": [
-                {
-                    "name": "BlurDir",
-                    "values": [ 0.0, 1.0 ]
-                },
-                {
-                    "name": "Radius",
-                    "values": [ 20.0 ]
-                }
-            ]
+            "outtarget": "minecraft:main"
         }
     ]
 }

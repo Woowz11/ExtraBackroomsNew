@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_door_open_m",
+  "textures": {
+    "all": "ebr:block/door_window",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/door_window"
+  },
+  "render_type": "translucent"
+}

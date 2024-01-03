@@ -10,7 +10,6 @@ import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayMentalProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayIntoxicationProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayHealthProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayFoodProcedure;
-import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayDrinkPainProcedure;
 import woowz.ebrn.procedures.ReturnPlayerProcedure;
 
 import org.checkerframework.checker.units.qual.h;
@@ -69,9 +68,6 @@ public class DebugOverlay0Overlay {
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
 					ReturnPlayerValueDebugOverlayHealthProcedure.execute(entity), 15, 17, -3355444);
-			Minecraft.getInstance().font.draw(event.getPoseStack(),
-
-					ReturnPlayerValueDebugOverlayDrinkPainProcedure.execute(entity), 330, h / 2 + 5, -3355444);
 			if (ReturnPlayerProcedure.execute(entity) instanceof LivingEntity livingEntity) {
 				InventoryScreen.renderEntityInInventoryFollowsAngle(event.getPoseStack(), w - 33, 82, 30, 0.75f, 0, livingEntity);
 			}

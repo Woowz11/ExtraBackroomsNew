@@ -81,6 +81,18 @@
       },
       {
         "value": "CUSTOM:ItemChips"
+      },
+      {
+        "value": "CUSTOM:ItemBread"
+      },
+      {
+        "value": "CUSTOM:ItemBreadHalf"
+      },
+      {
+        "value": "CUSTOM:ItemBreadMold"
+      },
+      {
+        "value": "CUSTOM:ItemBreadMoldHalf"
       }
     ],
     "blocks": [],

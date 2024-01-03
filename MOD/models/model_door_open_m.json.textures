@@ -5,6 +5,24 @@
         "0": "door_rust"
       },
       "name": "default"
+    },
+    "clear": {
+      "map": {
+        "0": "door_metal"
+      },
+      "name": "clear"
+    },
+    "window": {
+      "map": {
+        "0": "door_window"
+      },
+      "name": "window"
+    },
+    "dark": {
+      "map": {
+        "0": "door_dark"
+      },
+      "name": "dark"
     }
   }
 }

@@ -3,7 +3,7 @@
   "_type": "item",
   "definition": {
     "renderType": 1,
-    "texture": "bottle_cola",
+    "texture": "make_it_invisible",
     "customModelName": "item_bottle:cola",
     "customProperties": {},
     "states": [],

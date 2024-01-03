@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "bread"
+      },
+      "name": "default"
+    },
+    "mold": {
+      "map": {
+        "0": "bread_plesen"
+      },
+      "name": "mold"
+    }
+  }
+}

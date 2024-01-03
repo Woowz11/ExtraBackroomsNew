@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_door",
+  "textures": {
+    "all": "ebr:block/door_metal",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/door_metal"
+  },
+  "render_type": "translucent"
+}

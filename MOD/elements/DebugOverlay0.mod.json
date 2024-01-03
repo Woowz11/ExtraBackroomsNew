@@ -153,23 +153,6 @@
           "x": 384,
           "y": 62
         }
-      },
-      {
-        "type": "label",
-        "data": {
-          "name": "label_zhidkaia_bol_false",
-          "text": {
-            "fixedValue": "Жидкая боль: false",
-            "name": "ReturnPlayerValueDebugOverlayDrinkPain"
-          },
-          "color": {
-            "value": -3355444,
-            "falpha": 0.0
-          },
-          "anchorPoint": "CENTER_LEFT",
-          "x": 330,
-          "y": 125
-        }
       }
     ],
     "baseTexture": "",

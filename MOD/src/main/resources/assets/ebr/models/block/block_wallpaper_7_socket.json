@@ -1,0 +1,11 @@
+{
+  "parent": "ebr:custom/blockshape_socket",
+  "textures": {
+    "all": "ebr:block/wallpaper7",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/wallpaper7",
+    "1": "ebr:block/socket",
+    "2": "ebr:block/wallpaper7"
+  },
+  "render_type": "solid"
+}

@@ -90,6 +90,8 @@ public class EbrModVariables {
 				clone.sick_fat = original.sick_fat;
 				clone.sick_diabetes = original.sick_diabetes;
 				clone.sick_myopic = original.sick_myopic;
+				clone.Liquid_Pain_Timer = original.Liquid_Pain_Timer;
+				clone.Eat_Nuts = original.Eat_Nuts;
 			}
 		}
 
@@ -275,6 +277,8 @@ public class EbrModVariables {
 		public boolean sick_fat = false;
 		public boolean sick_diabetes = false;
 		public boolean sick_myopic = false;
+		public double Liquid_Pain_Timer = 0;
+		public boolean Eat_Nuts = false;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -303,6 +307,8 @@ public class EbrModVariables {
 			nbt.putBoolean("sick_fat", sick_fat);
 			nbt.putBoolean("sick_diabetes", sick_diabetes);
 			nbt.putBoolean("sick_myopic", sick_myopic);
+			nbt.putDouble("Liquid_Pain_Timer", Liquid_Pain_Timer);
+			nbt.putBoolean("Eat_Nuts", Eat_Nuts);
 			return nbt;
 		}
 
@@ -325,6 +331,8 @@ public class EbrModVariables {
 			sick_fat = nbt.getBoolean("sick_fat");
 			sick_diabetes = nbt.getBoolean("sick_diabetes");
 			sick_myopic = nbt.getBoolean("sick_myopic");
+			Liquid_Pain_Timer = nbt.getDouble("Liquid_Pain_Timer");
+			Eat_Nuts = nbt.getBoolean("Eat_Nuts");
 		}
 	}
 
@@ -363,6 +371,8 @@ public class EbrModVariables {
 					variables.sick_fat = message.data.sick_fat;
 					variables.sick_diabetes = message.data.sick_diabetes;
 					variables.sick_myopic = message.data.sick_myopic;
+					variables.Liquid_Pain_Timer = message.data.Liquid_Pain_Timer;
+					variables.Eat_Nuts = message.data.Eat_Nuts;
 				}
 			});
 			context.setPacketHandled(true);

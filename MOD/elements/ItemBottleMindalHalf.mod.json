@@ -3,7 +3,7 @@
   "_type": "item",
   "definition": {
     "renderType": 1,
-    "texture": "bottle_mindal_half",
+    "texture": "make_it_invisible",
     "customModelName": "item_bottle:mindal_half",
     "customProperties": {},
     "states": [],

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_wallpaper_bottom_2_socket"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_wallpaper_bottom_2_socket",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_wallpaper_bottom_2_socket",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_wallpaper_bottom_2_socket",
+      "y": 270
+    }
+  }
+}

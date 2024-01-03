@@ -1,0 +1,18 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "ceiling_lamp",
+        "1": "ceiling_lamp_base"
+      },
+      "name": "default"
+    },
+    "off": {
+      "map": {
+        "0": "ceiling_lamp_off",
+        "1": "ceiling_lamp_base"
+      },
+      "name": "off"
+    }
+  }
+}

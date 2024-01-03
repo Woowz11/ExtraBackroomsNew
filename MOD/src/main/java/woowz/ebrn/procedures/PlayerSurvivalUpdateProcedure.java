@@ -24,6 +24,7 @@ public class PlayerSurvivalUpdateProcedure {
 							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).intoxication > 70 ? 4 : 10));
 		PlayerShadersProcedure.execute(world, entity);
 		PlayerTemperatureProcedure.execute(world, y, entity);
+		PlayerProblemsProcedure.execute(world, x, y, z, entity);
 		PlayerNutritionalProcedure.execute(world, x, y, z, entity);
 		NutritionalDebaffsProcedure.execute(world, entity);
 		UpdateInventoryProcedure.execute(world, x, y, z, entity);

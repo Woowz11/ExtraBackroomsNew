@@ -2,6 +2,6 @@
   "parent": "ebr:custom/item_chips",
   "textures": {
     "0": "ebr:block/chips",
-    "particle": "ebr:item/chips"
+    "particle": "ebr:item/chips_particle"
   }
 }

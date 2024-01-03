@@ -70,6 +70,13 @@ public class CommandSickProcedure {
 								capability.syncPlayerVariables(entityiterator);
 							});
 						}
+						{
+							boolean _setval = false;
+							entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+								capability.Eat_Nuts = _setval;
+								capability.syncPlayerVariables(entityiterator);
+							});
+						}
 						if (BoolArgumentType.getBool(arguments, "bool")) {
 							if (entity instanceof Player _player && !_player.level.isClientSide())
 								_player.displayClientMessage(Component.literal(("\u00A7a\u0422\u0435\u043F\u0435\u0440\u044C \u0443 \u0438\u0433\u0440\u043E\u043A\u0430 [\u00A72" + entityiterator.getDisplayName().getString()

@@ -219,11 +219,19 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_SOFA_RIGHT.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_SOFA_LEFT.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_DOOR.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_DOOR_OPEN.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_DOOR_MIRRORED.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_DOOR_MIRRORED_OPEN.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_AIR_CONDITIONER.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_METAL_LINE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_SOCKET.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_2_SOCKET.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_3_SOCKET.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DOOR_1.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DOOR_1_MIRRORED.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DOOR_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DOOR_2_MIRRORED.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DOOR_3.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DOOR_3_MIRRORED.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_7_SOCKET.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_CEILING.get())).displayItems((parameters, tabData) -> {
@@ -252,6 +260,10 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.ITEM_COOKIES.get());
 					tabData.accept(EbrModItems.ITEM_COOKIES_HALF.get());
 					tabData.accept(EbrModItems.ITEM_CHIPS.get());
+					tabData.accept(EbrModItems.ITEM_BREAD.get());
+					tabData.accept(EbrModItems.ITEM_BREAD_HALF.get());
+					tabData.accept(EbrModItems.ITEM_BREAD_MOLD.get());
+					tabData.accept(EbrModItems.ITEM_BREAD_MOLD_HALF.get());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_lays"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_CEILING.get())).displayItems((parameters, tabData) -> {
@@ -286,6 +298,10 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.LAY_COOKIES.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_COOKIES_HALF.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_CHIPS.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BREAD.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BREAD_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BREAD_MOLD.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BREAD_MOLD_HALF.get().asItem());
 				})
 
 		);

@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_bread",
+  "textures": {
+    "0": "ebr:block/bread_plesen",
+    "particle": "ebr:item/bread_plesen_particle"
+  }
+}

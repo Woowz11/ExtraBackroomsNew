@@ -2,6 +2,6 @@
   "parent": "ebr:custom/item_bottle",
   "textures": {
     "0": "ebr:block/bottle_mindal",
-    "particle": "ebr:item/bottle_mindal"
+    "particle": "ebr:item/make_it_invisible"
   }
 }

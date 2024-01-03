@@ -2,7 +2,7 @@
 package woowz.ebrn.item;
 
 import woowz.ebrn.procedures.PlaceItemProcedure;
-import woowz.ebrn.procedures.EatChocoladeBarProcedure;
+import woowz.ebrn.procedures.EatChocoladeBarNutsProcedure;
 import woowz.ebrn.init.EbrModItems;
 
 import net.minecraft.world.level.Level;
@@ -38,12 +38,12 @@ public class ItemChocoladeBar1Item extends Item {
 
 	@Override
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
-		ItemStack retval = new ItemStack(EbrModItems.ITEM_CHOCOLADE_BAR_HALF.get());
+		ItemStack retval = new ItemStack(EbrModItems.ITEM_CHOCOLADE_BAR_1_HALF.get());
 		super.finishUsingItem(itemstack, world, entity);
 		double x = entity.getX();
 		double y = entity.getY();
 		double z = entity.getZ();
-		EatChocoladeBarProcedure.execute(entity);
+		EatChocoladeBarNutsProcedure.execute(world, x, y, z, entity);
 		if (itemstack.isEmpty()) {
 			return retval;
 		} else {

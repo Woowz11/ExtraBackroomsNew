@@ -3,7 +3,7 @@
   "_type": "item",
   "definition": {
     "renderType": 1,
-    "texture": "chocolade_bar2",
+    "texture": "chocolade_bar_particle",
     "customModelName": "model_chocolade_bar:yellow",
     "customProperties": {},
     "states": [],
@@ -41,7 +41,7 @@
       "name": "PlaceItem"
     },
     "onFinishUsingItem": {
-      "name": "EatChocoladeBar"
+      "name": "EatChocoladeBarNuts"
     },
     "enableRanged": false,
     "shootConstantly": false,
@@ -52,7 +52,7 @@
     "nutritionalValue": 0,
     "saturation": 0.0,
     "eatResultItem": {
-      "value": "CUSTOM:ItemChocoladeBarHalf"
+      "value": "CUSTOM:ItemChocoladeBar1Half"
     },
     "isMeat": false,
     "isAlwaysEdible": true,

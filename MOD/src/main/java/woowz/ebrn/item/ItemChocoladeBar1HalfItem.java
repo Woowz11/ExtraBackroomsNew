@@ -2,7 +2,7 @@
 package woowz.ebrn.item;
 
 import woowz.ebrn.procedures.PlaceItemProcedure;
-import woowz.ebrn.procedures.EatChocoladeBarProcedure;
+import woowz.ebrn.procedures.EatChocoladeBarNutsProcedure;
 
 import net.minecraft.world.level.Level;
 import net.minecraft.world.item.context.UseOnContext;
@@ -40,7 +40,7 @@ public class ItemChocoladeBar1HalfItem extends Item {
 		double x = entity.getX();
 		double y = entity.getY();
 		double z = entity.getZ();
-		EatChocoladeBarProcedure.execute(entity);
+		EatChocoladeBarNutsProcedure.execute(world, x, y, z, entity);
 		return retval;
 	}
 

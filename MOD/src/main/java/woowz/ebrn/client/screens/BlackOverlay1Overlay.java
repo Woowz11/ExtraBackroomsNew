@@ -43,7 +43,7 @@ public class BlackOverlay1Overlay {
 		RenderSystem.setShader(GameRenderer::getPositionTexShader);
 		RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
 		RenderSystem.setShaderColor(1, 1, 1, 1);
-		if (ShowBlackOverlay1Procedure.execute(world, entity)) {
+		if (ShowBlackOverlay1Procedure.execute(entity)) {
 			RenderSystem.setShaderTexture(0, new ResourceLocation("ebr:textures/screens/nooxygen_overlay1.png"));
 			Minecraft.getInstance().gui.blit(event.getPoseStack(), 0, 0, 0, 0, w, h, w, h);
 		}
