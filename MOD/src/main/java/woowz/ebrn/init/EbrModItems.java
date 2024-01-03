@@ -4,6 +4,9 @@
  */
 package woowz.ebrn.init;
 
+import woowz.ebrn.item.ItemPillWhiteItem;
+import woowz.ebrn.item.ItemPillOrangeItem;
+import woowz.ebrn.item.ItemPillItem;
 import woowz.ebrn.item.ItemCookiesItem;
 import woowz.ebrn.item.ItemCookiesHalfItem;
 import woowz.ebrn.item.ItemChocoladeBarItem;
@@ -14,6 +17,10 @@ import woowz.ebrn.item.ItemChipsItem;
 import woowz.ebrn.item.ItemCeilingItem;
 import woowz.ebrn.item.ItemCeiling1Item;
 import woowz.ebrn.item.ItemCandyItem;
+import woowz.ebrn.item.ItemCanOpenerItem;
+import woowz.ebrn.item.ItemCanOpenItem;
+import woowz.ebrn.item.ItemCanItem;
+import woowz.ebrn.item.ItemCanEmptyItem;
 import woowz.ebrn.item.ItemBreadMoldItem;
 import woowz.ebrn.item.ItemBreadMoldHalfItem;
 import woowz.ebrn.item.ItemBreadItem;
@@ -337,6 +344,21 @@ public class EbrModItems {
 	public static final RegistryObject<Item> ITEM_BREAD_MOLD_HALF = REGISTRY.register("item_bread_mold_half", () -> new ItemBreadMoldHalfItem());
 	public static final RegistryObject<Item> LAY_BREAD_MOLD = block(EbrModBlocks.LAY_BREAD_MOLD);
 	public static final RegistryObject<Item> LAY_BREAD_MOLD_HALF = block(EbrModBlocks.LAY_BREAD_MOLD_HALF);
+	public static final RegistryObject<Item> BLOCK_BARBED_WIRE = block(EbrModBlocks.BLOCK_BARBED_WIRE);
+	public static final RegistryObject<Item> ITEM_PILL = REGISTRY.register("item_pill", () -> new ItemPillItem());
+	public static final RegistryObject<Item> LAY_PILL = block(EbrModBlocks.LAY_PILL);
+	public static final RegistryObject<Item> ITEM_PILL_WHITE = REGISTRY.register("item_pill_white", () -> new ItemPillWhiteItem());
+	public static final RegistryObject<Item> LAY_PILL_WHITE = block(EbrModBlocks.LAY_PILL_WHITE);
+	public static final RegistryObject<Item> ITEM_PILL_ORANGE = REGISTRY.register("item_pill_orange", () -> new ItemPillOrangeItem());
+	public static final RegistryObject<Item> LAY_PILL_ORANGE = block(EbrModBlocks.LAY_PILL_ORANGE);
+	public static final RegistryObject<Item> ITEM_CAN = REGISTRY.register("item_can", () -> new ItemCanItem());
+	public static final RegistryObject<Item> ITEM_CAN_OPEN = REGISTRY.register("item_can_open", () -> new ItemCanOpenItem());
+	public static final RegistryObject<Item> LAY_CAN = block(EbrModBlocks.LAY_CAN);
+	public static final RegistryObject<Item> LAY_CAN_OPEN = block(EbrModBlocks.LAY_CAN_OPEN);
+	public static final RegistryObject<Item> ITEM_CAN_EMPTY = REGISTRY.register("item_can_empty", () -> new ItemCanEmptyItem());
+	public static final RegistryObject<Item> LAY_CAN_EMPTY = block(EbrModBlocks.LAY_CAN_EMPTY);
+	public static final RegistryObject<Item> ITEM_CAN_OPENER = REGISTRY.register("item_can_opener", () -> new ItemCanOpenerItem());
+	public static final RegistryObject<Item> LAY_CAN_OPENER = block(EbrModBlocks.LAY_CAN_OPENER);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));

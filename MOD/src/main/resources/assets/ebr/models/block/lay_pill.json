@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_pill",
+  "textures": {
+    "all": "ebr:block/pill",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/pill"
+  },
+  "render_type": "translucent"
+}

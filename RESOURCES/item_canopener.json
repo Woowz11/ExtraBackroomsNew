@@ -1,0 +1,59 @@
+{
+	"credit": "Specially for Blood Raw Texture Pack! By Woowz11",
+	"textures": {
+		"0": "otkrivashka",
+		"particle": "otkrivashka"
+	},
+	"elements": [
+		{
+			"from": [7, 0, 2],
+			"to": [9, 2, 9],
+			"faces": {
+				"north": {"uv": [9, 15, 7, 16], "rotation": 90, "texture": "#0"},
+				"east": {"uv": [9, 16, 7, 9], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [9, 9, 7, 10], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [9, 9, 7, 16], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [9, 16, 7, 9], "texture": "#0"},
+				"down": {"uv": [9, 9, 7, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 1, 9],
+			"to": [11, 1, 14],
+			"faces": {
+				"up": {"uv": [11, 9, 5, 4], "texture": "#0"},
+				"down": {"uv": [11, 4, 5, 9], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-98.91, 9.46, 100.59],
+			"translation": [-5.5, 1.75, 1.5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-98.91, 9.46, 100.59],
+			"translation": [-5.5, 1.75, 1.5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_righthand": {
+			"rotation": [-98.91, 9.46, 100.59],
+			"translation": [-4.5, 1.75, 1.5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-98.91, 9.46, 100.59],
+			"translation": [-4.5, 1.75, 1.5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"ground": {
+			"translation": [0, 5, 0]
+		},
+		"gui": {
+			"rotation": [-103.14, 14.12, 159.18],
+			"translation": [-3.25, 3.25, 0],
+			"scale": [1.28, 1.28, 1.28]
+		}
+	}
+}

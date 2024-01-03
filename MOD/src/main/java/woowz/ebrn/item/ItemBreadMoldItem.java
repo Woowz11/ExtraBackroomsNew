@@ -2,7 +2,7 @@
 package woowz.ebrn.item;
 
 import woowz.ebrn.procedures.PlaceItemProcedure;
-import woowz.ebrn.procedures.EatBreadProcedure;
+import woowz.ebrn.procedures.EatBreadMoldProcedure;
 import woowz.ebrn.init.EbrModItems;
 
 import net.minecraft.world.level.Level;
@@ -42,7 +42,7 @@ public class ItemBreadMoldItem extends Item {
 		double x = entity.getX();
 		double y = entity.getY();
 		double z = entity.getZ();
-		EatBreadProcedure.execute(entity);
+		EatBreadMoldProcedure.execute(entity);
 		if (itemstack.isEmpty()) {
 			return retval;
 		} else {

@@ -7958,6 +7958,548 @@
         ]
       },
       "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "BlockBarbedWire",
+      "type": "block",
+      "sortid": 426,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_barbed_wire",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_barbed_wire.json",
+          "src/main/java/woowz/ebrn/block/BlockBarbedWireBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_barbed_wire.json",
+          "src/main/resources/assets/ebr/blockstates/block_barbed_wire.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BarbedWire",
+      "type": "procedure",
+      "sortid": 427,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "barbed_wire",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/BarbedWireProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Blocks/Procedures"
+    },
+    {
+      "name": "ItemPill",
+      "type": "item",
+      "sortid": 428,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_pill",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/item/ItemPillItem.java",
+          "src/main/resources/assets/ebr/models/item/item_pill.json"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "PillBrown",
+      "type": "procedure",
+      "sortid": 429,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pill_brown",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/PillBrownProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Items/Food"
+    },
+    {
+      "name": "LayPill",
+      "type": "block",
+      "sortid": 430,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_pill",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/LayPillBlock.java",
+          "src/main/resources/assets/ebr/blockstates/lay_pill.json",
+          "src/main/resources/assets/ebr/models/item/lay_pill.json",
+          "src/main/resources/assets/ebr/models/block/lay_pill.json"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "ItemPillWhite",
+      "type": "item",
+      "sortid": 431,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_pill_white",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/item_pill_white.json",
+          "src/main/java/woowz/ebrn/item/ItemPillWhiteItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "Pill",
+      "type": "procedure",
+      "sortid": 432,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pill",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/PillProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Items/Food"
+    },
+    {
+      "name": "LayPillWhite",
+      "type": "block",
+      "sortid": 433,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_pill_white",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/LayPillWhiteBlock.java",
+          "src/main/resources/assets/ebr/models/item/lay_pill_white.json",
+          "src/main/resources/assets/ebr/models/block/lay_pill_white.json",
+          "src/main/resources/assets/ebr/blockstates/lay_pill_white.json"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "ItemPillOrange",
+      "type": "item",
+      "sortid": 434,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_pill_orange",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/item_pill_orange.json",
+          "src/main/java/woowz/ebrn/item/ItemPillOrangeItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "PillOrange",
+      "type": "procedure",
+      "sortid": 435,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pill_orange",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/PillOrangeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Items/Food"
+    },
+    {
+      "name": "LayPillOrange",
+      "type": "block",
+      "sortid": 436,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_pill_orange",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/lay_pill_orange.json",
+          "src/main/resources/assets/ebr/models/block/lay_pill_orange.json",
+          "src/main/resources/assets/ebr/models/item/lay_pill_orange.json",
+          "src/main/java/woowz/ebrn/block/LayPillOrangeBlock.java"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "ItemCan",
+      "type": "item",
+      "sortid": 437,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_can",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/item/ItemCanItem.java",
+          "src/main/resources/assets/ebr/models/item/item_can.json"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "ItemCanOpen",
+      "type": "item",
+      "sortid": 438,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_can_open",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/item_can_open.json",
+          "src/main/java/woowz/ebrn/item/ItemCanOpenItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "EatCan",
+      "type": "procedure",
+      "sortid": 439,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eat_can",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/EatCanProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Items/Food"
+    },
+    {
+      "name": "LayCan",
+      "type": "block",
+      "sortid": 440,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_can",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/lay_can.json",
+          "src/main/java/woowz/ebrn/block/LayCanBlock.java",
+          "src/main/resources/assets/ebr/models/item/lay_can.json",
+          "src/main/resources/assets/ebr/blockstates/lay_can.json"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "LayCanOpen",
+      "type": "block",
+      "sortid": 441,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_can_open",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/lay_can_open.json",
+          "src/main/resources/assets/ebr/models/block/lay_can_open.json",
+          "src/main/java/woowz/ebrn/block/LayCanOpenBlock.java",
+          "src/main/resources/assets/ebr/models/item/lay_can_open.json"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "ItemCanEmpty",
+      "type": "item",
+      "sortid": 442,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_can_empty",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/item/ItemCanEmptyItem.java",
+          "src/main/resources/assets/ebr/models/item/item_can_empty.json"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "LayCanEmpty",
+      "type": "block",
+      "sortid": 443,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_can_empty",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/lay_can_empty.json",
+          "src/main/java/woowz/ebrn/block/LayCanEmptyBlock.java",
+          "src/main/resources/assets/ebr/models/item/lay_can_empty.json",
+          "src/main/resources/assets/ebr/blockstates/lay_can_empty.json"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "ItemCanOpener",
+      "type": "item",
+      "sortid": 444,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_can_opener",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/item_can_opener.json",
+          "src/main/java/woowz/ebrn/item/ItemCanOpenerItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "LayCanOpener",
+      "type": "block",
+      "sortid": 445,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_can_opener",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/lay_can_opener.json",
+          "src/main/resources/assets/ebr/models/item/lay_can_opener.json",
+          "src/main/resources/assets/ebr/blockstates/lay_can_opener.json",
+          "src/main/java/woowz/ebrn/block/LayCanOpenerBlock.java"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "Craft14",
+      "type": "recipe",
+      "sortid": 446,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_14",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ebr/recipes/craft_14.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Ebrsiucide",
+      "type": "command",
+      "sortid": 447,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ebrsiucide",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/command/EbrsiucideCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "Siucide",
+      "type": "procedure",
+      "sortid": 448,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "siucide",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/SiucideProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures"
+    },
+    {
+      "name": "SharpAttack",
+      "type": "procedure",
+      "sortid": 449,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sharp_attack",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/SharpAttackProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Base/Attack"
+    },
+    {
+      "name": "Bleeding",
+      "type": "potioneffect",
+      "sortid": 450,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bleeding",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/potion/BleedingMobEffect.java"
+        ]
+      },
+      "path": "~/Effects"
+    },
+    {
+      "name": "CanOpenerAttack",
+      "type": "procedure",
+      "sortid": 451,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "can_opener_attack",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/CanOpenerAttackProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/Weapon"
+    },
+    {
+      "name": "Blood",
+      "type": "particle",
+      "sortid": 452,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blood",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/client/particle/BloodParticle.java",
+          "src/main/resources/assets/ebr/particles/blood.json"
+        ]
+      },
+      "path": "~/Particles"
+    },
+    {
+      "name": "PlayerHurt",
+      "type": "procedure",
+      "sortid": 453,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_hurt",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/PlayerHurtProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "damagesource",
+            "type": "damagesource"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Player"
+    },
+    {
+      "name": "PlayerPhysicalHurt",
+      "type": "procedure",
+      "sortid": 454,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_physical_hurt",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/PlayerPhysicalHurtProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Player"
     }
   ],
   "variable_elements": [
@@ -8086,8 +8628,8 @@
       "block.ebr.block_wallpaper_4_slab_vertical": "Обои (бледные, пустые) (повёрнутая плита)",
       "block.ebr.lay_bottle_mindal_half": "Л. Предмет (бутылка с миндальной водой (половина))",
       "item.ebr.item_cookies_half": "Упаковка печенья",
-      "block.ebr.block_wallpaper_wall_side": "Обои (крайний столб)",
       "item.ebr.item_cookies": "Упаковка печенья",
+      "block.ebr.block_wallpaper_wall_side": "Обои (крайний столб)",
       "block.ebr.lay_bottle": "Л. Предмет (бутылка)",
       "block.ebr.block_wallpaper_7_front_wallpaper_14": "Обои (тёмные) (спереди обои (старые))",
       "block.ebr.block_wallpaper_3_slab_vertical_slim": "Обои (пустые) (повёрнутая тонкая плита)",
@@ -8148,6 +8690,7 @@
       "block.ebr.lay_ceiling_5": "Л. Предмет (5 потолочной плиты)",
       "block.ebr.lay_ceiling_6": "Л. Предмет (6 потолочной плиты)",
       "block.ebr.block_metal_steps_1_fragile": "Металлические ступеньки (хрупкие)",
+      "item.ebr.item_can_opener": "Открывашка",
       "block.ebr.block_wallpaper_7_slab": "Обои (тёмные) (плита)",
       "block.ebr.lay_ceiling_3": "Л. Предмет (3 потолочной плиты)",
       "block.ebr.lay_ceiling_4": "Л. Предмет (4 потолочной плиты)",
@@ -8162,10 +8705,12 @@
       "block.ebr.block_concrete": "Бетон",
       "block.ebr.block_metal_steps_1": "Металлические ступеньки",
       "block.ebr.block_wallpaper_top_carpet_2": "Обои (сверху ковёр (тёмный))",
+      "effect.ebr.bleeding": "Кровотечение",
       "block.ebr.block_window": "Окно",
       "block.ebr.lay_bread_mold_half": "Л. Предмет (половина упаковки хлеба с плесенью)",
       "block.ebr.block_metal_steps_generator": "Металлические ступеньки (ржавые) [ГЕНЕРАТОР]",
       "block.ebr.block_wallpaper_5": "Обои (бледные)",
+      "block.ebr.block_barbed_wire": "Колючая проволка",
       "block.ebr.block_wallpaper_6": "Обои (тёмные, пустые)",
       "block.ebr.block_wallpaper_7": "Обои (тёмные)",
       "block.ebr.block_wallpaper_8": "Обои (серые)",
@@ -8196,11 +8741,13 @@
       "block.ebr.block_door_3": "Дверь (тёмная)",
       "block.ebr.block_concrete_stairs_vertical": "Бетон (повёрнутая лестница)",
       "block.ebr.block_wallpaper_1_bottom_slab_vertical_slim": "Обои (в горошек) (навесной плинтус) (повёрнутая тонкая плита)",
+      "block.ebr.lay_pill_white": "Л. Предмет (таблетка)",
       "block.ebr.block_ceiling_empty": "Потолок (без плитки)",
       "block.ebr.block_wallpaper_5_slab_vertical": "Обои (бледные) (повёрнутая плита)",
       "block.ebr.block_door_3_mirrored": "Дверь (тёмная) (отзеркаленная)",
       "block.ebr.block_wallpaper_3_top": "Обои (пустые) (галтель)",
       "block.ebr.lay_bottle_water": "Л. Предмет (бутылка с водой)",
+      "item.ebr.item_pill": "Таблетка",
       "item.ebr.item_candy": "Конфета",
       "block.ebr.block_wallpaper_3_panel": "Обои (пустые) (панель)",
       "block.ebr.block_wallpaper_cube_tube": "Обои (столб)",
@@ -8243,6 +8790,7 @@
       "block.ebr.block_wallpaper_9_slab": "Обои (серые, пустые) (плита)",
       "block.ebr.block_concrete_3": "Бетон (светлый)",
       "block.ebr.block_concrete_2": "Бетон (жёлтый)",
+      "block.ebr.lay_can_open": "Л. Предмет (открытая консерва (карась в томатном соусе))",
       "block.ebr.block_wallpaper_stairs": "Обои (ступеньки)",
       "gui.ebr.nutritional_window.tooltip_pokazatiel_otravlieniia": "Показатель отравления",
       "block.ebr.block_wallpaper_3_wall_corner": "Обои (пустые) (угол)",
@@ -8255,11 +8803,13 @@
       "block.ebr.block_white": "Белый",
       "block.ebr.block_wallpaper_3_wall_top_half": "Обои (пустые) (половина плиты сверху)",
       "block.ebr.lay_bottle_mindal": "Л. Предмет (бутылка с миндальной водой)",
+      "item.ebr.item_can_open": "Консерва",
       "block.ebr.block_concrete_stairs": "Бетон (ступеньки)",
       "subtitles.empty": "",
       "block.ebr.block_bricks_stairs": "Кирпичи (ступеньки)",
       "block.ebr.block_concrete_1_stairs": "Бетон (тёмный) (ступеньки)",
       "block.ebr.lay_bottle_juice_half": "Л. Предмет (бутылка с соком (половина))",
+      "item.ebr.item_pill_orange": "Таблетка",
       "block.ebr.block_concrete_3_stairs": "Бетон (светлый) (ступеньки)",
       "block.ebr.block_metal_steps_railing": "Металлические ступеньки (ржавые) (с перилами)",
       "block.ebr.block_railing_1_left": "Лестничные перила (левые)",
@@ -8284,6 +8834,7 @@
       "block.ebr.block_concrete_slab": "Бетон (плита)",
       "block.ebr.block_wallpaper_bottom_ceiling": "Обои (снизу потолок)",
       "block.ebr.block_wallpaper_3_top_1": "Обои (пустые) (тёмная галтель)",
+      "item.ebr.item_can_empty": "Пустая консерва",
       "block.ebr.block_wallpaper_1_slab_vertical": "Обои (в горошек) (повёрнутая плита)",
       "item.ebr.item_bottle_pain": "Бутылка с жидкостью",
       "block.ebr.block_wallpaper_stairs_vertical": "Обои (повёрнутая лестница)",
@@ -8310,6 +8861,7 @@
       "block.ebr.block_metal_steps_1_broken": "Металлические ступеньки (сломанные)",
       "block.ebr.block_metal_steps_fragile": "Металлические ступеньки (ржавые) (хрупкие)",
       "block.ebr.block_metal_railing_1clear": "Перила (чистые)",
+      "block.ebr.lay_pill_orange": "Л. Предмет (оранжевая таблетка)",
       "block.ebr.block_carpet_3_stairs": "Ковёр (бледный) (ступеньки)",
       "block.ebr.block_wallpaper_10_stairs_vertical": "Обои (с голубым) (повёрнутая лестница)",
       "block.ebr.block_wallpaper": "Обои",
@@ -8348,16 +8900,20 @@
       "block.ebr.block_metal_railingclear": "Перила (ржавые) (чистые)",
       "item_group.ebr.ebr_category_items": "Предметы",
       "block.ebr.lay_chocolade_bar_1": "Л. Предмет (шоколадный батончик с орехами)",
+      "item.ebr.item_pill_white": "Таблетка",
       "block.ebr.block_concrete_wall_top_half": "Бетон (половина плиты сверху)",
       "block.ebr.block_concrete_1_slab_vertical": "Бетон (тёмный) (повёрнутая плита)",
       "item.ebr.item_ceiling": "Потолочная плитка",
       "block.ebr.block_door_2_mirrored": "Дверь (с окном) (отзеркаленная)",
+      "block.ebr.lay_pill": "Л. Предмет (коричневая таблетка)",
+      "block.ebr.lay_can": "Л. Предмет (консерва (карась в томатном соусе))",
       "block.ebr.block_tiles": "Плитка",
       "block.ebr.block_wallpaper_top": "Обои (галтель)",
       "block.ebr.block_door_2_open": "Дверь (с окном) (открытая)",
       "block.ebr.block_metal_steps_railing_right": "Металлические ступеньки (ржавые) (с перилами (справа))",
       "block.ebr.block_air_conditioner": "Кондиционер",
       "block.ebr.block_door_3_mirrored_open": "Дверь (тёмная) (отзеркаленная) (открытая)",
+      "block.ebr.lay_can_empty": "Л. Предмет (пустая консерва)",
       "block.ebr.block_metal_railing_1": "Перила",
       "item.ebr.item_bottle": "Бутылка",
       "gui.ebr.nutritional_window.tooltip_pokazatiel_tiempieratury": "Показатель температуры",
@@ -8376,12 +8932,14 @@
       "gui.ebr.nutritional_window.tooltip_pokazatiel_rassudka": "Показатель рассудка",
       "block.ebr.block_wallpaper_9_bottom": "Обои (серые, пустые) (плинтус)",
       "block.ebr.block_carpet_slab_vertical": "Ковёр (повёрнутая плита)",
+      "item.ebr.item_can": "Консерва",
       "block.ebr.block_metal_steps_1_railing_left": "Металлические ступеньки (с перилами (слева))",
       "block.ebr.block_door_2_mirrored_open": "Дверь (с окном) (отзеркаленная) (открытая)",
       "block.ebr.block_planks": "Доски",
       "block.ebr.block_wallpaper_14_bottom_ceiling_1": "Обои (старые) (снизу потолок (инвертированный))",
       "item.ebr.item_chips": "Чипсы",
       "block.ebr.block_sofa_right": "Диван (право)",
+      "block.ebr.lay_can_opener": "Л. Предмет (открывашка)",
       "block.ebr.block_wallpaper_3_cube_tube": "Обои (пустые) (столб)",
       "block.ebr.block_metal_steps_railing_left": "Металлические ступеньки (ржавые) (с перилами (слева))",
       "block.ebr.block_concrete_2_slab_vertical": "Бетон (жёлтый) (повёрнутая плита)",
@@ -8422,6 +8980,10 @@
                 "children": []
               }
             ]
+          },
+          {
+            "name": "Attack",
+            "children": []
           }
         ]
       },
@@ -8470,6 +9032,10 @@
           },
           {
             "name": "Food",
+            "children": []
+          },
+          {
+            "name": "Weapon",
             "children": []
           }
         ]
@@ -8528,6 +9094,10 @@
       },
       {
         "name": "Effects",
+        "children": []
+      },
+      {
+        "name": "Particles",
         "children": []
       }
     ]

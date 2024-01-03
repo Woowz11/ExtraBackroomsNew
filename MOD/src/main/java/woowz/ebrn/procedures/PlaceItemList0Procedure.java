@@ -106,5 +106,26 @@ public class PlaceItemList0Procedure {
 		if (EbrModItems.ITEM_BREAD_MOLD_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BREAD_MOLD_HALF.get().defaultBlockState(), 3);
 		}
+		if (EbrModItems.ITEM_PILL.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_PILL.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_PILL_WHITE.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_PILL_WHITE.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_PILL_ORANGE.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_PILL_ORANGE.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CAN.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CAN.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CAN_OPEN.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CAN_OPEN.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CAN_EMPTY.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CAN_EMPTY.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CAN_OPENER.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CAN_OPENER.get().defaultBlockState(), 3);
+		}
 	}
 }

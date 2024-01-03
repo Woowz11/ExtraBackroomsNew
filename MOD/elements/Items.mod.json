@@ -93,6 +93,27 @@
       },
       {
         "value": "CUSTOM:ItemBreadMoldHalf"
+      },
+      {
+        "value": "CUSTOM:ItemPill"
+      },
+      {
+        "value": "CUSTOM:ItemPillWhite"
+      },
+      {
+        "value": "CUSTOM:ItemPillOrange"
+      },
+      {
+        "value": "CUSTOM:ItemCan"
+      },
+      {
+        "value": "CUSTOM:ItemCanOpen"
+      },
+      {
+        "value": "CUSTOM:ItemCanEmpty"
+      },
+      {
+        "value": "CUSTOM:ItemCanOpener"
       }
     ],
     "blocks": [],

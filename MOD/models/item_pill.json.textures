@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "pill"
+      },
+      "name": "default"
+    },
+    "orange": {
+      "map": {
+        "0": "pill_orange"
+      },
+      "name": "orange"
+    }
+  }
+}

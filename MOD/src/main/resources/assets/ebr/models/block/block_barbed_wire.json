@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_provalka",
+  "textures": {
+    "all": "ebr:block/provalka",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/provalka"
+  },
+  "render_type": "cutout"
+}

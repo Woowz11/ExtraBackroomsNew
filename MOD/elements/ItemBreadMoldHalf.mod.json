@@ -41,7 +41,7 @@
       "name": "PlaceItem"
     },
     "onFinishUsingItem": {
-      "name": "EatBread"
+      "name": "EatBreadMold"
     },
     "enableRanged": false,
     "shootConstantly": false,

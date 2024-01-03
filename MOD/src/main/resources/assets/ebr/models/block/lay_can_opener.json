@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_canopener",
+  "textures": {
+    "all": "ebr:block/otkrivashka",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/otkrivashka"
+  },
+  "render_type": "translucent"
+}

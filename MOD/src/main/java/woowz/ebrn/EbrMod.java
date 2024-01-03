@@ -14,6 +14,7 @@
 package woowz.ebrn;
 
 import woowz.ebrn.init.EbrModSounds;
+import woowz.ebrn.init.EbrModParticleTypes;
 import woowz.ebrn.init.EbrModMobEffects;
 import woowz.ebrn.init.EbrModMenus;
 import woowz.ebrn.init.EbrModItems;
@@ -56,6 +57,7 @@ public class EbrMod {
 		EbrModBlocks.REGISTRY.register(bus);
 		EbrModItems.REGISTRY.register(bus);
 
+		EbrModParticleTypes.REGISTRY.register(bus);
 		EbrModMobEffects.REGISTRY.register(bus);
 
 		EbrModMenus.REGISTRY.register(bus);

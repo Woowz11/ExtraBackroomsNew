@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "can"
+      },
+      "name": "default"
+    },
+    "empty": {
+      "map": {
+        "0": "can_empty"
+      },
+      "name": "empty"
+    }
+  }
+}

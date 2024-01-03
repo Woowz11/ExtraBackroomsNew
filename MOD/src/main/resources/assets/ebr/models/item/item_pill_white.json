@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_pill_white",
+  "textures": {
+    "0": "ebr:block/pill_white",
+    "particle": "ebr:item/make_it_invisible"
+  }
+}

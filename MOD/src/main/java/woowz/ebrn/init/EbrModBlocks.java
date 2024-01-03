@@ -4,6 +4,9 @@
  */
 package woowz.ebrn.init;
 
+import woowz.ebrn.block.LayPillWhiteBlock;
+import woowz.ebrn.block.LayPillOrangeBlock;
+import woowz.ebrn.block.LayPillBlock;
 import woowz.ebrn.block.LayCookiesHalfBlock;
 import woowz.ebrn.block.LayCookiesBlock;
 import woowz.ebrn.block.LayChocoladeBarHalfBlock;
@@ -20,6 +23,10 @@ import woowz.ebrn.block.LayCeiling4Block;
 import woowz.ebrn.block.LayCeiling3Block;
 import woowz.ebrn.block.LayCeiling2Block;
 import woowz.ebrn.block.LayCandyBlock;
+import woowz.ebrn.block.LayCanOpenerBlock;
+import woowz.ebrn.block.LayCanOpenBlock;
+import woowz.ebrn.block.LayCanEmptyBlock;
+import woowz.ebrn.block.LayCanBlock;
 import woowz.ebrn.block.LayBreadMoldHalfBlock;
 import woowz.ebrn.block.LayBreadMoldBlock;
 import woowz.ebrn.block.LayBreadHalfBlock;
@@ -266,6 +273,7 @@ import woowz.ebrn.block.BlockBricksSlabVerticalBlock;
 import woowz.ebrn.block.BlockBricksSlabBlock;
 import woowz.ebrn.block.BlockBricksBlock;
 import woowz.ebrn.block.BlockBlackBlock;
+import woowz.ebrn.block.BlockBarbedWireBlock;
 import woowz.ebrn.block.BlockAirConditionerBlock;
 import woowz.ebrn.EbrMod;
 
@@ -540,4 +548,12 @@ public class EbrModBlocks {
 	public static final RegistryObject<Block> BLOCK_WALLPAPER_7_SOCKET = REGISTRY.register("block_wallpaper_7_socket", () -> new BlockWallpaper7SocketBlock());
 	public static final RegistryObject<Block> LAY_BREAD_MOLD = REGISTRY.register("lay_bread_mold", () -> new LayBreadMoldBlock());
 	public static final RegistryObject<Block> LAY_BREAD_MOLD_HALF = REGISTRY.register("lay_bread_mold_half", () -> new LayBreadMoldHalfBlock());
+	public static final RegistryObject<Block> BLOCK_BARBED_WIRE = REGISTRY.register("block_barbed_wire", () -> new BlockBarbedWireBlock());
+	public static final RegistryObject<Block> LAY_PILL = REGISTRY.register("lay_pill", () -> new LayPillBlock());
+	public static final RegistryObject<Block> LAY_PILL_WHITE = REGISTRY.register("lay_pill_white", () -> new LayPillWhiteBlock());
+	public static final RegistryObject<Block> LAY_PILL_ORANGE = REGISTRY.register("lay_pill_orange", () -> new LayPillOrangeBlock());
+	public static final RegistryObject<Block> LAY_CAN = REGISTRY.register("lay_can", () -> new LayCanBlock());
+	public static final RegistryObject<Block> LAY_CAN_OPEN = REGISTRY.register("lay_can_open", () -> new LayCanOpenBlock());
+	public static final RegistryObject<Block> LAY_CAN_EMPTY = REGISTRY.register("lay_can_empty", () -> new LayCanEmptyBlock());
+	public static final RegistryObject<Block> LAY_CAN_OPENER = REGISTRY.register("lay_can_opener", () -> new LayCanOpenerBlock());
 }

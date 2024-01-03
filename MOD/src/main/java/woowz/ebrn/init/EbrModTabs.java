@@ -232,6 +232,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_DOOR_3.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_DOOR_3_MIRRORED.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_7_SOCKET.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_BARBED_WIRE.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_CEILING.get())).displayItems((parameters, tabData) -> {
@@ -264,6 +265,13 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.ITEM_BREAD_HALF.get());
 					tabData.accept(EbrModItems.ITEM_BREAD_MOLD.get());
 					tabData.accept(EbrModItems.ITEM_BREAD_MOLD_HALF.get());
+					tabData.accept(EbrModItems.ITEM_PILL.get());
+					tabData.accept(EbrModItems.ITEM_PILL_WHITE.get());
+					tabData.accept(EbrModItems.ITEM_PILL_ORANGE.get());
+					tabData.accept(EbrModItems.ITEM_CAN.get());
+					tabData.accept(EbrModItems.ITEM_CAN_OPEN.get());
+					tabData.accept(EbrModItems.ITEM_CAN_EMPTY.get());
+					tabData.accept(EbrModItems.ITEM_CAN_OPENER.get());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_lays"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_CEILING.get())).displayItems((parameters, tabData) -> {
@@ -302,6 +310,13 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.LAY_BREAD_HALF.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_BREAD_MOLD.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_BREAD_MOLD_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_PILL.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_PILL_WHITE.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_PILL_ORANGE.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CAN.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CAN_OPEN.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CAN_EMPTY.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CAN_OPENER.get().asItem());
 				})
 
 		);
