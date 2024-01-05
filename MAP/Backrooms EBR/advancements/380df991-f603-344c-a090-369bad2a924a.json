@@ -1043,5 +1043,11 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/composter": {
+    "criteria": {
+      "has_wood_slab": "2024-01-05 12:37:09 +0300"
+    },
+    "done": true
+  },
   "DataVersion": 3337
 }

@@ -1,6 +1,7 @@
 package woowz.ebrn.procedures;
 
 import woowz.ebrn.network.EbrModVariables;
+import woowz.ebrn.init.EbrModMobEffects;
 
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.LivingEntity;
@@ -27,31 +28,43 @@ public class NutritionalDebaffsProcedure {
 						_entity.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 200, 1, false, false));
 				}
 			}
+			if (!(entity instanceof LivingEntity _livEnt2 && _livEnt2.hasEffect(EbrModMobEffects.SHAKING.get()))) {
+				if (RandomProcedure.execute() > 0.999) {
+					if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
+						_entity.addEffect(new MobEffectInstance(EbrModMobEffects.SHAKING.get(), 200, 0, false, false));
+				}
+			}
 		}
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).vitamine_c < 20
 				|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).water < 20
 				|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).intoxication > 80
 				|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).food < 10) {
-			if (!(entity instanceof LivingEntity _livEnt2 && _livEnt2.hasEffect(MobEffects.BLINDNESS))) {
+			if (!(entity instanceof LivingEntity _livEnt4 && _livEnt4.hasEffect(MobEffects.BLINDNESS))) {
 				if (RandomProcedure.execute() > 0.995) {
 					if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 						_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 200, 0, false, false));
 				}
 			}
-			if (!(entity instanceof LivingEntity _livEnt4 && _livEnt4.hasEffect(MobEffects.MOVEMENT_SLOWDOWN))) {
+			if (!(entity instanceof LivingEntity _livEnt6 && _livEnt6.hasEffect(MobEffects.MOVEMENT_SLOWDOWN))) {
 				if (RandomProcedure.execute() > 0.995) {
 					if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 						_entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 200, 0, false, false));
 				}
 			}
-			if (!(entity instanceof LivingEntity _livEnt6 && _livEnt6.hasEffect(MobEffects.CONFUSION))) {
+			if (!(entity instanceof LivingEntity _livEnt8 && _livEnt8.hasEffect(MobEffects.CONFUSION))) {
 				if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 					_entity.addEffect(new MobEffectInstance(MobEffects.CONFUSION, Mth.nextInt(RandomSource.create(), 200, 1000), 0, false, false));
 			}
+			if (!(entity instanceof LivingEntity _livEnt11 && _livEnt11.hasEffect(EbrModMobEffects.SHAKING.get()))) {
+				if (RandomProcedure.execute() > 0.995) {
+					if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
+						_entity.addEffect(new MobEffectInstance(EbrModMobEffects.SHAKING.get(), 200, Mth.nextInt(RandomSource.create(), 0, 2), false, false));
+				}
+			}
 		}
-		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).water == 0
-				|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).intoxication == 100
-				|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).food == 0) {
+		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).water <= 5
+				|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).intoxication >= 95
+				|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).food <= 5) {
 			if (RandomProcedure.execute() > 0.99) {
 				entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(DamageTypes.GENERIC)), Mth.nextInt(RandomSource.create(), 1, 2));
 			}

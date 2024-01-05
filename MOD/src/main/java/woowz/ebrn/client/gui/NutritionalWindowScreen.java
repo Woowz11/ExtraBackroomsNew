@@ -110,7 +110,6 @@ public class NutritionalWindowScreen extends AbstractContainerScreen<Nutritional
 
 	@Override
 	protected void renderLabels(PoseStack poseStack, int mouseX, int mouseY) {
-		this.font.draw(poseStack, Component.translatable("gui.ebr.nutritional_window.label_okno_potriebnostiei"), 63, 2, -12829636);
 		this.font.draw(poseStack,
 
 				NurtitionalWindowReturnWaterProcedure.execute(entity), 37, 32, -12829636);
@@ -134,7 +133,7 @@ public class NutritionalWindowScreen extends AbstractContainerScreen<Nutritional
 				NutritionalWindowReturnHealthProcedure.execute(entity), 36, 175, -12829636);
 		this.font.draw(poseStack,
 
-				NutritionalWindowReturnSickProcedure.execute(entity), 7, 12, -12829636);
+				NutritionalWindowReturnSickProcedure.execute(entity), 7, 7, -12829636);
 	}
 
 	@Override

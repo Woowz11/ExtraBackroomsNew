@@ -92,6 +92,9 @@ public class EbrModVariables {
 				clone.sick_myopic = original.sick_myopic;
 				clone.Liquid_Pain_Timer = original.Liquid_Pain_Timer;
 				clone.Eat_Nuts = original.Eat_Nuts;
+				clone.sick_heightfear = original.sick_heightfear;
+				clone.sick_nicotine = original.sick_nicotine;
+				clone.ShiftPressed = original.ShiftPressed;
 			}
 		}
 
@@ -279,6 +282,9 @@ public class EbrModVariables {
 		public boolean sick_myopic = false;
 		public double Liquid_Pain_Timer = 0;
 		public boolean Eat_Nuts = false;
+		public boolean sick_heightfear = false;
+		public boolean sick_nicotine = false;
+		public boolean ShiftPressed = false;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -309,6 +315,9 @@ public class EbrModVariables {
 			nbt.putBoolean("sick_myopic", sick_myopic);
 			nbt.putDouble("Liquid_Pain_Timer", Liquid_Pain_Timer);
 			nbt.putBoolean("Eat_Nuts", Eat_Nuts);
+			nbt.putBoolean("sick_heightfear", sick_heightfear);
+			nbt.putBoolean("sick_nicotine", sick_nicotine);
+			nbt.putBoolean("ShiftPressed", ShiftPressed);
 			return nbt;
 		}
 
@@ -333,6 +342,9 @@ public class EbrModVariables {
 			sick_myopic = nbt.getBoolean("sick_myopic");
 			Liquid_Pain_Timer = nbt.getDouble("Liquid_Pain_Timer");
 			Eat_Nuts = nbt.getBoolean("Eat_Nuts");
+			sick_heightfear = nbt.getBoolean("sick_heightfear");
+			sick_nicotine = nbt.getBoolean("sick_nicotine");
+			ShiftPressed = nbt.getBoolean("ShiftPressed");
 		}
 	}
 
@@ -373,6 +385,9 @@ public class EbrModVariables {
 					variables.sick_myopic = message.data.sick_myopic;
 					variables.Liquid_Pain_Timer = message.data.Liquid_Pain_Timer;
 					variables.Eat_Nuts = message.data.Eat_Nuts;
+					variables.sick_heightfear = message.data.sick_heightfear;
+					variables.sick_nicotine = message.data.sick_nicotine;
+					variables.ShiftPressed = message.data.ShiftPressed;
 				}
 			});
 			context.setPacketHandled(true);

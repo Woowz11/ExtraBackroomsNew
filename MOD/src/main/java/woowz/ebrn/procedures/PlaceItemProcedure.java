@@ -9,10 +9,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.InteractionHand;
-import net.minecraft.tags.BlockTags;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.core.BlockPos;
-import net.minecraft.client.gui.screens.Screen;
 
 public class PlaceItemProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -20,36 +17,36 @@ public class PlaceItemProcedure {
 			return;
 		boolean place = false;
 		double y_offset = 0;
-		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival && Screen.hasShiftDown()) {
-			if (world.getBlockState(BlockPos.containing(x, y, z)).canOcclude()
-					&& !((world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(new ResourceLocation("minecraft:slabs")))
-							|| (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(new ResourceLocation("minecraft:stairs"))))
-					|| (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(new ResourceLocation("ebr:can_place_item")))) {
-				if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.AIR) {
-					y_offset = 1;
+		if (!world.isClientSide()) {
+			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival
+					&& (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).ShiftPressed) {
+				if (CanPlaceItemReturnProcedure.execute(world, x, y, z)) {
+					if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.AIR) {
+						y_offset = 1;
+						place = true;
+					}
+				}
+				if (CheckThisBlockOrLayProcedure.execute(world, x, y, z, entity)) {
 					place = true;
 				}
-			}
-			if (CheckThisBlockOrLayProcedure.execute(world, x, y, z, entity)) {
-				place = true;
-			}
-			if (place) {
-				PlaceItemList0Procedure.execute(world, x, (y + y_offset), z, entity);
-				if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getCount() == 1) {
-					if (entity instanceof LivingEntity _entity) {
-						ItemStack _setstack = new ItemStack(Blocks.AIR);
-						_setstack.setCount(1);
-						_entity.setItemInHand(InteractionHand.MAIN_HAND, _setstack);
-						if (_entity instanceof Player _player)
-							_player.getInventory().setChanged();
-					}
-				} else {
-					if (entity instanceof LivingEntity _entity) {
-						ItemStack _setstack = (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY);
-						_setstack.setCount((int) ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getCount() - 1));
-						_entity.setItemInHand(InteractionHand.MAIN_HAND, _setstack);
-						if (_entity instanceof Player _player)
-							_player.getInventory().setChanged();
+				if (place) {
+					PlaceItemList0Procedure.execute(world, x, (y + y_offset), z, entity);
+					if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getCount() == 1) {
+						if (entity instanceof LivingEntity _entity) {
+							ItemStack _setstack = new ItemStack(Blocks.AIR);
+							_setstack.setCount(1);
+							_entity.setItemInHand(InteractionHand.MAIN_HAND, _setstack);
+							if (_entity instanceof Player _player)
+								_player.getInventory().setChanged();
+						}
+					} else {
+						if (entity instanceof LivingEntity _entity) {
+							ItemStack _setstack = (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY);
+							_setstack.setCount((int) ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getCount() - 1));
+							_entity.setItemInHand(InteractionHand.MAIN_HAND, _setstack);
+							if (_entity instanceof Player _player)
+								_player.getInventory().setChanged();
+						}
 					}
 				}
 			}

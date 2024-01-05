@@ -6,6 +6,8 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.util.RandomSource;
+import net.minecraft.util.Mth;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.network.chat.Component;
 import net.minecraft.commands.CommandSourceStack;
@@ -16,10 +18,12 @@ public class PlayerRandomCharacteristicsProcedure {
 		if (entity == null)
 			return;
 		String result = "";
-		result = "normal";
-		if (Math.random() > 0.7) {
-			if (RandomProcedure.execute() > 0.5) {
-				if (RandomProcedure.execute() > 0.5) {
+		double rand = 0;
+		if (!world.isClientSide()) {
+			result = "normal";
+			if (Math.random() > 0.7) {
+				rand = Mth.nextInt(RandomSource.create(), 1, 6);
+				if (rand == 1) {
 					result = "nut_allergy";
 					if (world instanceof ServerLevel _level)
 						_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
@@ -31,7 +35,7 @@ public class PlayerRandomCharacteristicsProcedure {
 							capability.syncPlayerVariables(entity);
 						});
 					}
-				} else {
+				} else if (rand == 2) {
 					result = "fat";
 					if (world instanceof ServerLevel _level)
 						_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
@@ -43,9 +47,7 @@ public class PlayerRandomCharacteristicsProcedure {
 							capability.syncPlayerVariables(entity);
 						});
 					}
-				}
-			} else {
-				if (RandomProcedure.execute() > 0.5) {
+				} else if (rand == 3) {
 					result = "diabetes";
 					if (world instanceof ServerLevel _level)
 						_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
@@ -57,7 +59,7 @@ public class PlayerRandomCharacteristicsProcedure {
 							capability.syncPlayerVariables(entity);
 						});
 					}
-				} else {
+				} else if (rand == 4) {
 					result = "myopic";
 					if (world instanceof ServerLevel _level)
 						_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
@@ -69,13 +71,37 @@ public class PlayerRandomCharacteristicsProcedure {
 							capability.syncPlayerVariables(entity);
 						});
 					}
+				} else if (rand == 5) {
+					result = "hightfear";
+					if (world instanceof ServerLevel _level)
+						_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+								"title @p actionbar [\"\u0412\u0430\u0448 \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u0436 \u0431\u043E\u0438\u0442\u0441\u044F \u0432\u044B\u0441\u043E\u0442\u044B!\"]");
+					{
+						boolean _setval = true;
+						entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.sick_heightfear = _setval;
+							capability.syncPlayerVariables(entity);
+						});
+					}
+				} else {
+					result = "nicotine";
+					if (world instanceof ServerLevel _level)
+						_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+								"title @p actionbar [\"\u0423 \u0432\u0430\u0448\u0435\u0433\u043E \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u0436\u0430 \u0437\u0430\u0432\u0438\u0441\u0438\u043C\u043E\u0441\u0442\u044C \u043A \u043D\u0438\u043A\u043E\u0442\u0438\u043D\u0443!\"]");
+					{
+						boolean _setval = true;
+						entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.sick_nicotine = _setval;
+							capability.syncPlayerVariables(entity);
+						});
+					}
 				}
 			}
-		}
-		if ((result).equals("normal")) {
-			if (world instanceof ServerLevel _level)
-				_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
-						"title @p actionbar [\"\u0412\u0430\u0448 \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u0436 \u0437\u0434\u043E\u0440\u043E\u0432\u044B\u0439!\"]");
+			if ((result).equals("normal")) {
+				if (world instanceof ServerLevel _level)
+					_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+							"title @p actionbar [\"\u0412\u0430\u0448 \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u0436 \u0437\u0434\u043E\u0440\u043E\u0432\u044B\u0439!\"]");
+			}
 		}
 	}
 }

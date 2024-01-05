@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "ebr:block/wallpaper15",
+    "up": "ebr:block/wallpaper15",
+    "north": "ebr:block/wallpaper15_top",
+    "east": "ebr:block/wallpaper15_top",
+    "south": "ebr:block/wallpaper15_top",
+    "west": "ebr:block/wallpaper15_top",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

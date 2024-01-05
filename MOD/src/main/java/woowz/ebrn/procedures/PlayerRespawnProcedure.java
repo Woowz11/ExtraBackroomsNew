@@ -26,8 +26,11 @@ public class PlayerRespawnProcedure {
 	private static void execute(@Nullable Event event, LevelAccessor world, double x, double y, double z, Entity entity) {
 		if (entity == null)
 			return;
-		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
-			PlayerRandomCharacteristicsProcedure.execute(world, x, y, z, entity);
+		if (EbrModVariables.MapVariables.get(world).Installed && EbrModVariables.MapVariables.get(world).public_ebr) {
+			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
+				PlayerRandomCharacteristicsProcedure.execute(world, x, y, z, entity);
+				PlayerRandomInventoryProcedure.execute(entity);
+			}
 		}
 	}
 }

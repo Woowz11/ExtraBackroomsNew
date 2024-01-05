@@ -95,6 +95,6 @@ public class BlockBarbedWireBlock extends Block implements SimpleWaterloggedBloc
 	@Override
 	public void entityInside(BlockState blockstate, Level world, BlockPos pos, Entity entity) {
 		super.entityInside(blockstate, world, pos, entity);
-		BarbedWireProcedure.execute(entity);
+		BarbedWireProcedure.execute(world, entity);
 	}
 }

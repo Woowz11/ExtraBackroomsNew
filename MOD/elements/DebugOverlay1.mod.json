@@ -16,7 +16,7 @@
             "value": -3355444,
             "falpha": 0.0
           },
-          "anchorPoint": "BOTTOM_LEFT",
+          "anchorPoint": "TOP_LEFT",
           "x": 15,
           "y": 44
         }
@@ -33,7 +33,7 @@
             "value": -3355444,
             "falpha": 0.0
           },
-          "anchorPoint": "BOTTOM_LEFT",
+          "anchorPoint": "TOP_LEFT",
           "x": 15,
           "y": 26
         }
@@ -50,9 +50,26 @@
             "value": -3355444,
             "falpha": 0.0
           },
-          "anchorPoint": "BOTTOM_LEFT",
+          "anchorPoint": "TOP_LEFT",
           "x": 15,
           "y": 8
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_return_player_value_debug_o",
+          "text": {
+            "fixedValue": "",
+            "name": "ReturnPlayerValueDebugOverlayCanPlaceItem"
+          },
+          "color": {
+            "value": -3355444,
+            "falpha": 0.0
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 15,
+          "y": 62
         }
       }
     ],

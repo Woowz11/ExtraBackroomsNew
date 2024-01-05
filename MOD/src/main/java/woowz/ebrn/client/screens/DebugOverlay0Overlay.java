@@ -6,6 +6,7 @@ import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayWaterProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayVitaminecProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayTemperatureProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlaySurvivalProcedure;
+import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayPressShiftProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayMentalProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayIntoxicationProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayHealthProcedure;
@@ -68,6 +69,9 @@ public class DebugOverlay0Overlay {
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
 					ReturnPlayerValueDebugOverlayHealthProcedure.execute(entity), 15, 17, -3355444);
+			Minecraft.getInstance().font.draw(event.getPoseStack(),
+
+					ReturnPlayerValueDebugOverlayPressShiftProcedure.execute(), 15, 161, -3355444);
 			if (ReturnPlayerProcedure.execute(entity) instanceof LivingEntity livingEntity) {
 				InventoryScreen.renderEntityInInventoryFollowsAngle(event.getPoseStack(), w - 33, 82, 30, 0.75f, 0, livingEntity);
 			}

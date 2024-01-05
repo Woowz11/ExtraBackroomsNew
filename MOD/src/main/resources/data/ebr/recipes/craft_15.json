@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "ebr:item_bottle_water_dirty"
+    }
+  },
+  "result": {
+    "item": "ebr:item_bottle_water_dirty_half",
+    "count": 1
+  }
+}

@@ -7,7 +7,7 @@ import net.minecraft.core.BlockPos;
 
 public class CeilingsBlockCheckFloorProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
-		if (!world.getBlockState(BlockPos.containing(x, y - 1, z)).canOcclude()) {
+		if (!CanPlaceItemReturnProcedure.execute(world, x, y - 1, z)) {
 			LayCeilingDropBaseProcedure.execute(world, x, y, z, blockstate);
 			world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);
 		}

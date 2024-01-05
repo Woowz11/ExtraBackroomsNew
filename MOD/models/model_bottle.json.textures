@@ -89,6 +89,18 @@
         "0": "bottle_blood_half"
       },
       "name": "blood_half"
+    },
+    "dirt": {
+      "map": {
+        "0": "bottle_water_dirt"
+      },
+      "name": "dirt"
+    },
+    "dirt_half": {
+      "map": {
+        "0": "bottle_water_dirt_half"
+      },
+      "name": "dirt_half"
     }
   }
 }

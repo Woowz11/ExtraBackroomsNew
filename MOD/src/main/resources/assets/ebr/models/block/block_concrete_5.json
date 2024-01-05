@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "ebr:block/concrete_5",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

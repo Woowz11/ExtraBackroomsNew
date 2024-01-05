@@ -22,6 +22,12 @@ public class NutritionalWindowReturnSickProcedure {
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).sick_myopic) {
 			result = "\u0412\u0430\u0448 \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u0436 \u0431\u043B\u0438\u0437\u043E\u0440\u0443\u043A\u0438\u0439!";
 		}
+		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).sick_heightfear) {
+			result = "\u0412\u0430\u0448 \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u0436 \u0431\u043E\u0438\u0442\u044C\u0441\u044F \u0432\u044B\u0441\u043E\u0442\u044B!";
+		}
+		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).sick_nicotine) {
+			result = "\u0412\u0430\u0448 \u043F\u0435\u0440\u0441\u043E\u043D\u0430\u0436 \u0437\u0430\u0432\u0438\u0441\u0438\u043C \u043A \u043D\u0438\u043A\u043E\u0442\u0438\u043D\u0443!";
+		}
 		return result;
 	}
 }

@@ -114,6 +114,12 @@
       },
       {
         "value": "CUSTOM:ItemCanOpener"
+      },
+      {
+        "value": "CUSTOM:ItemBottleWaterDirty"
+      },
+      {
+        "value": "CUSTOM:ItemBottleWaterDirtyHalf"
       }
     ],
     "blocks": [],

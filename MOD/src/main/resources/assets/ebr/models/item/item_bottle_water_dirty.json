@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_bottle",
+  "textures": {
+    "0": "ebr:block/bottle_water_dirt",
+    "particle": "ebr:item/make_it_invisible"
+  }
+}

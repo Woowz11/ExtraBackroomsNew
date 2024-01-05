@@ -5,6 +5,7 @@ import woowz.ebrn.procedures.ShowDebugOverlay1Procedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlaySolidBlockProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayLookedPositionProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayLookedBlockNameProcedure;
+import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayCanPlaceItemProcedure;
 
 import org.checkerframework.checker.units.qual.h;
 
@@ -38,13 +39,16 @@ public class DebugOverlay1Overlay {
 		if (ShowDebugOverlay1Procedure.execute(entity)) {
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlaySolidBlockProcedure.execute(world, entity), 15, h - 196, -3355444);
+					ReturnPlayerValueDebugOverlaySolidBlockProcedure.execute(world, entity), 15, 44, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayLookedBlockNameProcedure.execute(world, entity), 15, h - 214, -3355444);
+					ReturnPlayerValueDebugOverlayLookedBlockNameProcedure.execute(world, entity), 15, 26, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayLookedPositionProcedure.execute(entity), 15, h - 232, -3355444);
+					ReturnPlayerValueDebugOverlayLookedPositionProcedure.execute(entity), 15, 8, -3355444);
+			Minecraft.getInstance().font.draw(event.getPoseStack(),
+
+					ReturnPlayerValueDebugOverlayCanPlaceItemProcedure.execute(world, entity), 15, 62, -3355444);
 		}
 	}
 }

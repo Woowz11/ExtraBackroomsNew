@@ -11,21 +11,6 @@
     "doesPauseGame": false,
     "components": [
       {
-        "type": "label",
-        "data": {
-          "name": "label_okno_potriebnostiei",
-          "text": {
-            "fixedValue": "Окно потребностей:"
-          },
-          "color": {
-            "value": -12829636,
-            "falpha": 0.0
-          },
-          "x": 168,
-          "y": 22
-        }
-      },
-      {
         "type": "image",
         "data": {
           "image": "nutritional_window_icon_water.png",
@@ -304,7 +289,7 @@
             "falpha": 0.0
           },
           "x": 112,
-          "y": 32
+          "y": 27
         }
       }
     ],

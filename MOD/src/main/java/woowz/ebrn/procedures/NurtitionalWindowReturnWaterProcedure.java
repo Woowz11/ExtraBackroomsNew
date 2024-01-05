@@ -10,6 +10,9 @@ public class NurtitionalWindowReturnWaterProcedure {
 			return "";
 		String result = "";
 		result = ": \u042F \u043D\u0435 \u0445\u043E\u0447\u0443 \u043F\u0438\u0442\u044C";
+		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).water > 120) {
+			result = ": \u042F \u043F\u0435\u0440\u0435\u043F\u0438\u043B!";
+		}
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).water < 80) {
 			result = ": \u0412 \u0433\u043E\u0440\u043B\u0435 \u043F\u0435\u0440\u0448\u0438\u0442";
 		}

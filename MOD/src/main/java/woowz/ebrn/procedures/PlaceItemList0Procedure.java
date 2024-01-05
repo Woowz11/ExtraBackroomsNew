@@ -127,5 +127,11 @@ public class PlaceItemList0Procedure {
 		if (EbrModItems.ITEM_CAN_OPENER.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CAN_OPENER.get().defaultBlockState(), 3);
 		}
+		if (EbrModItems.ITEM_BOTTLE_WATER_DIRTY.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_WATER_DIRTY.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_BOTTLE_WATER_DIRTY_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BOTTLE_WATER_DIRTY_HALF.get().defaultBlockState(), 3);
+		}
 	}
 }
