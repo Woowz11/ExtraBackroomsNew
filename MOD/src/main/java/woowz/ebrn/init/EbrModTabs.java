@@ -17,7 +17,7 @@ public class EbrModTabs {
 	@SubscribeEvent
 	public static void buildTabContentsModded(CreativeModeTabEvent.Register event) {
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_blocks"),
-				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_blocks")).icon(() -> new ItemStack(EbrModBlocks.BLOCK_WALLPAPER.get())).displayItems((parameters, tabData) -> {
+				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_blocks")).icon(() -> new ItemStack(EbrModBlocks.BLOCK_BRICKS.get())).displayItems((parameters, tabData) -> {
 					tabData.accept(EbrModBlocks.BLOCK_WHITE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_BLACK.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WIP.get().asItem());
@@ -252,9 +252,26 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_AIR_CONDITIONER.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_METAL_LINE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_BRICKS_1.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_15_SLAB.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_MOLD.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_MOLD_BOTTOM.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CARPET_2_MOLD.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_3.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_MOLD.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CARPET_2_MOLD_SLAB.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_SLAB.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_TRASH_ROCKS.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_TRASH_ROCKS_BIG.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_TRASH_RUST.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_TRASH_CANS.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_STONE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_FLOOR.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_AVENUE_RUST.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_LAMP_HANGING.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
-				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_CEILING.get())).displayItems((parameters, tabData) -> {
+				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_KNIFE.get())).displayItems((parameters, tabData) -> {
 					tabData.accept(EbrModItems.ITEM_CEILING.get());
 					tabData.accept(EbrModItems.ITEM_CEILING_1.get());
 					tabData.accept(EbrModItems.ITEM_BOTTLE.get());
@@ -293,9 +310,15 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.ITEM_CAN_OPENER.get());
 					tabData.accept(EbrModItems.ITEM_BOTTLE_WATER_DIRTY.get());
 					tabData.accept(EbrModItems.ITEM_BOTTLE_WATER_DIRTY_HALF.get());
+					tabData.accept(EbrModItems.ITEM_CAN_1.get());
+					tabData.accept(EbrModItems.ITEM_CAN_1_OPEN.get());
+					tabData.accept(EbrModItems.ITEM_CEILING_2.get());
+					tabData.accept(EbrModItems.ITEM_CEILING_3.get());
+					tabData.accept(EbrModItems.ITEM_FORK.get());
+					tabData.accept(EbrModItems.ITEM_KNIFE.get());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_lays"),
-				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_CEILING.get())).displayItems((parameters, tabData) -> {
+				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_KNIFE.get())).displayItems((parameters, tabData) -> {
 					tabData.accept(EbrModBlocks.LAY_CEILING.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_CEILING_2.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_CEILING_3.get().asItem());
@@ -340,16 +363,23 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.LAY_CAN_OPENER.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_BOTTLE_WATER_DIRTY.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_BOTTLE_WATER_DIRTY_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CAN_1.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CAN_1_OPEN.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_FORK.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_KNIFE.get().asItem());
 				})
 
 		);
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_generators"),
-				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_generators")).icon(() -> new ItemStack(EbrModBlocks.BLOCK_CEILING_GENERATOR.get())).displayItems((parameters, tabData) -> {
+				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_generators")).icon(() -> new ItemStack(EbrModBlocks.BLOCK_CEILING_LAMP_GENERATOR.get())).displayItems((parameters, tabData) -> {
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_1_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_LAMP_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_METAL_STEPS_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_METAL_STEPS_1_GENERATOR.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_2_GENERATOR.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_3_GENERATOR.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_TRASH_GENERATOR_UNDERWATER.get().asItem());
 				})
 
 		);

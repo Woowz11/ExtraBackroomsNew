@@ -16,4 +16,5 @@ import net.minecraft.core.particles.ParticleType;
 public class EbrModParticleTypes {
 	public static final DeferredRegister<ParticleType<?>> REGISTRY = DeferredRegister.create(ForgeRegistries.PARTICLE_TYPES, EbrMod.MODID);
 	public static final RegistryObject<SimpleParticleType> BLOOD = REGISTRY.register("blood", () -> new SimpleParticleType(true));
+	public static final RegistryObject<SimpleParticleType> MOLD = REGISTRY.register("mold", () -> new SimpleParticleType(true));
 }

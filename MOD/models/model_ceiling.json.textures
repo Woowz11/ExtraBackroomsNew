@@ -11,6 +11,18 @@
         "0": "ceiling1"
       },
       "name": "default_inverse"
+    },
+    "yellow": {
+      "map": {
+        "0": "ceiling2"
+      },
+      "name": "yellow"
+    },
+    "mold": {
+      "map": {
+        "0": "ceiling3"
+      },
+      "name": "mold"
     }
   }
 }

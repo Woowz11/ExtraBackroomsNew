@@ -39,11 +39,7 @@ import java.util.Collections;
 
 public class LayCeiling5Block extends Block implements SimpleWaterloggedBlock {
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
-	public static final IntegerProperty CEILING_1 = IntegerProperty.create("ceiling_1", 0, 1);
-	public static final IntegerProperty CEILING_2 = IntegerProperty.create("ceiling_2", 0, 1);
-	public static final IntegerProperty CEILING_3 = IntegerProperty.create("ceiling_3", 0, 1);
-	public static final IntegerProperty CEILING_4 = IntegerProperty.create("ceiling_4", 0, 1);
-	public static final IntegerProperty CEILING_5 = IntegerProperty.create("ceiling_5", 0, 1);
+	public static final IntegerProperty CEILINGTYPE = IntegerProperty.create("type", 0, 3);
 
 	public LayCeiling5Block() {
 		super(BlockBehaviour.Properties.of(Material.STONE).sound(SoundType.CORAL_BLOCK).strength(0.3f, 0f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
@@ -78,11 +74,7 @@ public class LayCeiling5Block extends Block implements SimpleWaterloggedBlock {
 	@Override
 	protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
 		builder.add(WATERLOGGED);
-		builder.add(CEILING_1);
-		builder.add(CEILING_2);
-		builder.add(CEILING_3);
-		builder.add(CEILING_4);
-		builder.add(CEILING_5);
+		builder.add(CEILINGTYPE);
 	}
 
 	@Override

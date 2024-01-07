@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_trash_rust",
+  "textures": {
+    "all": "ebr:block/rust",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/rust"
+  },
+  "render_type": "solid"
+}

@@ -120,6 +120,24 @@
       },
       {
         "value": "CUSTOM:ItemBottleWaterDirtyHalf"
+      },
+      {
+        "value": "CUSTOM:ItemCan1"
+      },
+      {
+        "value": "CUSTOM:ItemCan1Open"
+      },
+      {
+        "value": "CUSTOM:ItemCeiling2"
+      },
+      {
+        "value": "CUSTOM:ItemCeiling3"
+      },
+      {
+        "value": "CUSTOM:ItemFork"
+      },
+      {
+        "value": "CUSTOM:ItemKnife"
       }
     ],
     "blocks": [],

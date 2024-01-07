@@ -4,6 +4,7 @@
  */
 package woowz.ebrn.init;
 
+import woowz.ebrn.client.particle.MoldParticle;
 import woowz.ebrn.client.particle.BloodParticle;
 
 import net.minecraftforge.fml.common.Mod;
@@ -16,5 +17,6 @@ public class EbrModParticles {
 	@SubscribeEvent
 	public static void registerParticles(RegisterParticleProvidersEvent event) {
 		event.registerSpriteSet(EbrModParticleTypes.BLOOD.get(), BloodParticle::provider);
+		event.registerSpriteSet(EbrModParticleTypes.MOLD.get(), MoldParticle::provider);
 	}
 }

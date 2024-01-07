@@ -43,6 +43,15 @@
       },
       {
         "value": "CUSTOM:BlockBricksSlab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper15Slab"
+      },
+      {
+        "value": "CUSTOM:BlockCarpet2MoldSlab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper10Slab"
       }
     ],
     "functions": [],

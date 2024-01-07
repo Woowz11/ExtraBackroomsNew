@@ -1,0 +1,15 @@
+{
+  "_fv": 57,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "LSHIFT",
+    "keyBindingName": "Положить предмет",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "PlaceItemKeycodeStart"
+    },
+    "onKeyReleased": {
+      "name": "PlaceItemKeycodeEnd"
+    }
+  }
+}

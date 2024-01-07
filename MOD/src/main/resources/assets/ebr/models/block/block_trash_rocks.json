@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_trash_rocks",
+  "textures": {
+    "all": "ebr:block/rocks",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/rocks"
+  },
+  "render_type": "solid"
+}

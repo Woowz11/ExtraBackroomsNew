@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_knife",
+  "textures": {
+    "0": "ebr:block/knife",
+    "particle": "ebr:item/knife"
+  }
+}

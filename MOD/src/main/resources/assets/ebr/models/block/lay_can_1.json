@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_can",
+  "textures": {
+    "all": "ebr:block/can1",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/can1"
+  },
+  "render_type": "translucent"
+}

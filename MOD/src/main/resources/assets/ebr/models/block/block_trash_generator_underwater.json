@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_trash_generator",
+  "textures": {
+    "all": "ebr:block/trash_generator_underwater",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/trash_generator_underwater"
+  },
+  "render_type": "solid"
+}

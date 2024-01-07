@@ -41,10 +41,14 @@ public class LayCeilingDropBaseProcedure {
 		}
 		for (int index0 = 0; index0 < (int) plates; index0++) {
 			plate = plate + 1;
-			if (0 == (blockstate.getBlock().getStateDefinition().getProperty(("ceiling_" + Math.round(plate))) instanceof IntegerProperty _getip17 ? blockstate.getValue(_getip17) : -1)) {
+			if (0 == (blockstate.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip17 ? blockstate.getValue(_getip17) : -1)) {
 				plate_type = new ItemStack(EbrModItems.ITEM_CEILING.get());
-			} else {
+			} else if (1 == (blockstate.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip19 ? blockstate.getValue(_getip19) : -1)) {
 				plate_type = new ItemStack(EbrModItems.ITEM_CEILING_1.get());
+			} else if (2 == (blockstate.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip21 ? blockstate.getValue(_getip21) : -1)) {
+				plate_type = new ItemStack(EbrModBlocks.BLOCK_CEILING_2.get());
+			} else {
+				plate_type = new ItemStack(EbrModBlocks.BLOCK_CEILING_3.get());
 			}
 			if (world instanceof ServerLevel _level) {
 				ItemEntity entityToSpawn = new ItemEntity(_level, (x + 0.5), (y + 0.5), (z + 0.5), plate_type);

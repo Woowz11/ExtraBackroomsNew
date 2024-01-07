@@ -5,6 +5,12 @@
         "0": "model_walllamp_1"
       },
       "name": "default"
+    },
+    "rust": {
+      "map": {
+        "0": "model_walllamp_1_rust"
+      },
+      "name": "rust"
     }
   }
 }

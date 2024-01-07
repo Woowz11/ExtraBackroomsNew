@@ -4,7 +4,7 @@
   "definition": {
     "name": "Предметы",
     "icon": {
-      "value": "CUSTOM:ItemCeiling"
+      "value": "CUSTOM:ItemKnife"
     },
     "showSearch": true
   }

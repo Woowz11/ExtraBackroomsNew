@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_ceiling",
+  "textures": {
+    "0": "ebr:block/ceiling2",
+    "particle": "ebr:item/ceiling2"
+  }
+}

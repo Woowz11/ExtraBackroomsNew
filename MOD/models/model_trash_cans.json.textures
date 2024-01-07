@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "rust",
+        "1": "can_empty"
+      },
+      "name": "default"
+    }
+  }
+}

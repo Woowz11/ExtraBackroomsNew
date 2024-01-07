@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_knife",
+  "textures": {
+    "all": "ebr:block/knife",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/knife"
+  },
+  "render_type": "translucent"
+}

@@ -5,6 +5,12 @@
         "0": "can"
       },
       "name": "default"
+    },
+    "beef": {
+      "map": {
+        "0": "can1"
+      },
+      "name": "beef"
     }
   }
 }

@@ -30,13 +30,7 @@ public class LayCeilingDropDetailProcedure {
 		double plate_7 = 0;
 		double plate_1 = 0;
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
-			plate_1 = blockstate.getBlock().getStateDefinition().getProperty("ceiling_1") instanceof IntegerProperty _getip1 ? blockstate.getValue(_getip1) : -1;
-			plate_2 = blockstate.getBlock().getStateDefinition().getProperty("ceiling_2") instanceof IntegerProperty _getip3 ? blockstate.getValue(_getip3) : -1;
-			plate_3 = blockstate.getBlock().getStateDefinition().getProperty("ceiling_3") instanceof IntegerProperty _getip5 ? blockstate.getValue(_getip5) : -1;
-			plate_4 = blockstate.getBlock().getStateDefinition().getProperty("ceiling_4") instanceof IntegerProperty _getip7 ? blockstate.getValue(_getip7) : -1;
-			plate_5 = blockstate.getBlock().getStateDefinition().getProperty("ceiling_5") instanceof IntegerProperty _getip9 ? blockstate.getValue(_getip9) : -1;
-			plate_6 = blockstate.getBlock().getStateDefinition().getProperty("ceiling_6") instanceof IntegerProperty _getip11 ? blockstate.getValue(_getip11) : -1;
-			plate_7 = blockstate.getBlock().getStateDefinition().getProperty("ceiling_7") instanceof IntegerProperty _getip13 ? blockstate.getValue(_getip13) : -1;
+			plate_1 = blockstate.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip1 ? blockstate.getValue(_getip1) : -1;
 			if (EbrModBlocks.LAY_CEILING_2.get() == blockstate.getBlock()) {
 				plates = 2;
 				setthisblock = EbrModBlocks.LAY_CEILING.get().defaultBlockState();
@@ -65,10 +59,14 @@ public class LayCeilingDropDetailProcedure {
 				plates = 8;
 				setthisblock = EbrModBlocks.LAY_CEILING_7.get().defaultBlockState();
 			}
-			if (0 == (blockstate.getBlock().getStateDefinition().getProperty(("ceiling_" + Math.round(plates))) instanceof IntegerProperty _getip29 ? blockstate.getValue(_getip29) : -1)) {
+			if (0 == (blockstate.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip17 ? blockstate.getValue(_getip17) : -1)) {
 				plate_type = new ItemStack(EbrModItems.ITEM_CEILING.get());
-			} else {
+			} else if (1 == (blockstate.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip19 ? blockstate.getValue(_getip19) : -1)) {
 				plate_type = new ItemStack(EbrModItems.ITEM_CEILING_1.get());
+			} else if (2 == (blockstate.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip21 ? blockstate.getValue(_getip21) : -1)) {
+				plate_type = new ItemStack(EbrModItems.ITEM_CEILING_2.get());
+			} else {
+				plate_type = new ItemStack(EbrModItems.ITEM_CEILING_3.get());
 			}
 			if (world instanceof ServerLevel _level) {
 				ItemEntity entityToSpawn = new ItemEntity(_level, (x + 0.5), (y + 0.5), (z + 0.5), plate_type);
@@ -80,49 +78,7 @@ public class LayCeilingDropDetailProcedure {
 				int _value = (int) plate_1;
 				BlockPos _pos = BlockPos.containing(x, y, z);
 				BlockState _bs = world.getBlockState(_pos);
-				if (_bs.getBlock().getStateDefinition().getProperty("ceiling_1") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
-					world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
-			}
-			{
-				int _value = (int) plate_2;
-				BlockPos _pos = BlockPos.containing(x, y, z);
-				BlockState _bs = world.getBlockState(_pos);
-				if (_bs.getBlock().getStateDefinition().getProperty("ceiling_2") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
-					world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
-			}
-			{
-				int _value = (int) plate_3;
-				BlockPos _pos = BlockPos.containing(x, y, z);
-				BlockState _bs = world.getBlockState(_pos);
-				if (_bs.getBlock().getStateDefinition().getProperty("ceiling_3") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
-					world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
-			}
-			{
-				int _value = (int) plate_4;
-				BlockPos _pos = BlockPos.containing(x, y, z);
-				BlockState _bs = world.getBlockState(_pos);
-				if (_bs.getBlock().getStateDefinition().getProperty("ceiling_4") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
-					world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
-			}
-			{
-				int _value = (int) plate_5;
-				BlockPos _pos = BlockPos.containing(x, y, z);
-				BlockState _bs = world.getBlockState(_pos);
-				if (_bs.getBlock().getStateDefinition().getProperty("ceiling_5") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
-					world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
-			}
-			{
-				int _value = (int) plate_6;
-				BlockPos _pos = BlockPos.containing(x, y, z);
-				BlockState _bs = world.getBlockState(_pos);
-				if (_bs.getBlock().getStateDefinition().getProperty("ceiling_6") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
-					world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
-			}
-			{
-				int _value = (int) plate_7;
-				BlockPos _pos = BlockPos.containing(x, y, z);
-				BlockState _bs = world.getBlockState(_pos);
-				if (_bs.getBlock().getStateDefinition().getProperty("ceiling_7") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
+				if (_bs.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
 					world.setBlock(_pos, _bs.setValue(_integerProp, _value), 3);
 			}
 		}

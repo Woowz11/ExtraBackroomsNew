@@ -17,36 +17,34 @@ public class PlaceItemProcedure {
 			return;
 		boolean place = false;
 		double y_offset = 0;
-		if (!world.isClientSide()) {
-			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival
-					&& (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).ShiftPressed) {
-				if (CanPlaceItemReturnProcedure.execute(world, x, y, z)) {
-					if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.AIR) {
-						y_offset = 1;
-						place = true;
-					}
-				}
-				if (CheckThisBlockOrLayProcedure.execute(world, x, y, z, entity)) {
+		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival
+				&& (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).ShiftPressed) {
+			if (CanPlaceItemReturnProcedure.execute(world, x, y, z)) {
+				if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.AIR) {
+					y_offset = 1;
 					place = true;
 				}
-				if (place) {
-					PlaceItemList0Procedure.execute(world, x, (y + y_offset), z, entity);
-					if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getCount() == 1) {
-						if (entity instanceof LivingEntity _entity) {
-							ItemStack _setstack = new ItemStack(Blocks.AIR);
-							_setstack.setCount(1);
-							_entity.setItemInHand(InteractionHand.MAIN_HAND, _setstack);
-							if (_entity instanceof Player _player)
-								_player.getInventory().setChanged();
-						}
-					} else {
-						if (entity instanceof LivingEntity _entity) {
-							ItemStack _setstack = (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY);
-							_setstack.setCount((int) ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getCount() - 1));
-							_entity.setItemInHand(InteractionHand.MAIN_HAND, _setstack);
-							if (_entity instanceof Player _player)
-								_player.getInventory().setChanged();
-						}
+			}
+			if (CheckThisBlockOrLayProcedure.execute(world, x, y, z, entity)) {
+				place = true;
+			}
+			if (place) {
+				PlaceItemList0Procedure.execute(world, x, (y + y_offset), z, entity);
+				if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getCount() == 1) {
+					if (entity instanceof LivingEntity _entity) {
+						ItemStack _setstack = new ItemStack(Blocks.AIR);
+						_setstack.setCount(1);
+						_entity.setItemInHand(InteractionHand.MAIN_HAND, _setstack);
+						if (_entity instanceof Player _player)
+							_player.getInventory().setChanged();
+					}
+				} else {
+					if (entity instanceof LivingEntity _entity) {
+						ItemStack _setstack = (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY);
+						_setstack.setCount((int) ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getCount() - 1));
+						_entity.setItemInHand(InteractionHand.MAIN_HAND, _setstack);
+						if (_entity instanceof Player _player)
+							_player.getInventory().setChanged();
 					}
 				}
 			}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ebr:item_can_opener"
+    },
+    {
+      "item": "ebr:item_can_1"
+    }
+  ],
+  "result": {
+    "item": "ebr:item_can_1_open",
+    "count": 1
+  }
+}

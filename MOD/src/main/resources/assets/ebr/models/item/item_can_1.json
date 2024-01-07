@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_can",
+  "textures": {
+    "0": "ebr:block/can1",
+    "particle": "ebr:item/can1"
+  }
+}

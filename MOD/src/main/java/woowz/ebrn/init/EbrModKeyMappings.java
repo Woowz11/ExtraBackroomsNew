@@ -4,6 +4,7 @@
  */
 package woowz.ebrn.init;
 
+import woowz.ebrn.network.ShiftMessage;
 import woowz.ebrn.network.OpenNutritionalWindowMessage;
 import woowz.ebrn.EbrMod;
 
@@ -33,10 +34,30 @@ public class EbrModKeyMappings {
 			isDownOld = isDown;
 		}
 	};
+	public static final KeyMapping SHIFT = new KeyMapping("key.ebr.shift", GLFW.GLFW_KEY_LEFT_SHIFT, "key.categories.misc") {
+		private boolean isDownOld = false;
+
+		@Override
+		public void setDown(boolean isDown) {
+			super.setDown(isDown);
+			if (isDownOld != isDown && isDown) {
+				EbrMod.PACKET_HANDLER.sendToServer(new ShiftMessage(0, 0));
+				ShiftMessage.pressAction(Minecraft.getInstance().player, 0, 0);
+				SHIFT_LASTPRESS = System.currentTimeMillis();
+			} else if (isDownOld != isDown && !isDown) {
+				int dt = (int) (System.currentTimeMillis() - SHIFT_LASTPRESS);
+				EbrMod.PACKET_HANDLER.sendToServer(new ShiftMessage(1, dt));
+				ShiftMessage.pressAction(Minecraft.getInstance().player, 1, dt);
+			}
+			isDownOld = isDown;
+		}
+	};
+	private static long SHIFT_LASTPRESS = 0;
 
 	@SubscribeEvent
 	public static void registerKeyMappings(RegisterKeyMappingsEvent event) {
 		event.register(OPEN_NUTRITIONAL_WINDOW);
+		event.register(SHIFT);
 	}
 
 	@Mod.EventBusSubscriber({Dist.CLIENT})
@@ -45,6 +66,7 @@ public class EbrModKeyMappings {
 		public static void onClientTick(TickEvent.ClientTickEvent event) {
 			if (Minecraft.getInstance().screen == null) {
 				OPEN_NUTRITIONAL_WINDOW.consumeClick();
+				SHIFT.consumeClick();
 			}
 		}
 	}

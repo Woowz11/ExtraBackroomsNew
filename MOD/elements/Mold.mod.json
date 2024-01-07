@@ -1,0 +1,21 @@
+{
+  "_fv": 57,
+  "_type": "particle",
+  "definition": {
+    "texture": "mold_particle.png",
+    "animate": false,
+    "frameDuration": 1,
+    "width": 0.3,
+    "height": 0.3,
+    "scale": 0.7,
+    "speedFactor": 1.0,
+    "gravity": 0.0,
+    "maxAge": 500,
+    "maxAgeDiff": 50,
+    "angularVelocity": 0.0,
+    "angularAcceleration": 0.0,
+    "canCollide": false,
+    "alwaysShow": true,
+    "renderType": "TRANSLUCENT"
+  }
+}

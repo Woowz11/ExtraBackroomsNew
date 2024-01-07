@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_fork",
+  "textures": {
+    "all": "ebr:block/fork",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/fork"
+  },
+  "render_type": "translucent"
+}

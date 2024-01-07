@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_walllamp_avenue",
+  "textures": {
+    "all": "ebr:block/model_walllamp_1_rust",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/model_walllamp_1_rust"
+  },
+  "render_type": "cutout"
+}

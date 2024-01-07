@@ -4,7 +4,7 @@
   "definition": {
     "name": "Генераторы",
     "icon": {
-      "value": "CUSTOM:BlockCeilingGenerator"
+      "value": "CUSTOM:BlockCeilingLampGenerator"
     },
     "showSearch": false
   }

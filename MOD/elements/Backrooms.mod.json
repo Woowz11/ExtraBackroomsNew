@@ -2,7 +2,7 @@
   "_fv": 57,
   "_type": "biome",
   "definition": {
-    "name": "Backrooms",
+    "name": "Level 0",
     "groundBlock": {
       "value": "Blocks.AIR"
     },
@@ -37,11 +37,11 @@
       "value": ""
     },
     "moodSoundDelay": 6000,
-    "spawnParticles": false,
+    "spawnParticles": true,
     "particleToSpawn": {
-      "value": "EXPLOSION_NORMAL"
+      "value": "CUSTOM:Mold"
     },
-    "particlesProbability": 0.5,
+    "particlesProbability": 0.01,
     "rainingPossibility": 0.5,
     "temperature": 0.5,
     "spawnBiome": false,

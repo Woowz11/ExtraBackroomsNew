@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/blockshape_paint",
+  "textures": {
+    "all": "ebr:block/mold",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/mold"
+  },
+  "render_type": "translucent"
+}

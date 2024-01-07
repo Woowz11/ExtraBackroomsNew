@@ -23,9 +23,21 @@ public class CeilingDropProcedure {
 					entityToSpawn.setPickUpDelay(20);
 					_level.addFreshEntity(entityToSpawn);
 				}
-			} else {
+			} else if (EbrModBlocks.BLOCK_CEILING_1.get() == blockstate.getBlock()) {
 				if (world instanceof ServerLevel _level) {
 					ItemEntity entityToSpawn = new ItemEntity(_level, (x + 0.5), (y - 0.5), (z + 0.5), new ItemStack(EbrModItems.ITEM_CEILING_1.get()));
+					entityToSpawn.setPickUpDelay(20);
+					_level.addFreshEntity(entityToSpawn);
+				}
+			} else if (EbrModBlocks.BLOCK_CEILING_2.get() == blockstate.getBlock()) {
+				if (world instanceof ServerLevel _level) {
+					ItemEntity entityToSpawn = new ItemEntity(_level, (x + 0.5), (y - 0.5), (z + 0.5), new ItemStack(EbrModItems.ITEM_CEILING_2.get()));
+					entityToSpawn.setPickUpDelay(20);
+					_level.addFreshEntity(entityToSpawn);
+				}
+			} else {
+				if (world instanceof ServerLevel _level) {
+					ItemEntity entityToSpawn = new ItemEntity(_level, (x + 0.5), (y - 0.5), (z + 0.5), new ItemStack(EbrModItems.ITEM_CEILING_3.get()));
 					entityToSpawn.setPickUpDelay(20);
 					_level.addFreshEntity(entityToSpawn);
 				}

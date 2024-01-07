@@ -71,7 +71,7 @@ public class DebugOverlay0Overlay {
 					ReturnPlayerValueDebugOverlayHealthProcedure.execute(entity), 15, 17, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayPressShiftProcedure.execute(), 15, 161, -3355444);
+					ReturnPlayerValueDebugOverlayPressShiftProcedure.execute(entity), 15, 161, -3355444);
 			if (ReturnPlayerProcedure.execute(entity) instanceof LivingEntity livingEntity) {
 				InventoryScreen.renderEntityInInventoryFollowsAngle(event.getPoseStack(), w - 33, 82, 30, 0.75f, 0, livingEntity);
 			}

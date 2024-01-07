@@ -13,7 +13,7 @@ public class CanOpenerAttackProcedure {
 			return;
 		if (entity instanceof Player) {
 			if (Math.random() > 0.3) {
-				entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(DamageTypes.GENERIC)), 1);
+				entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(DamageTypes.PLAYER_ATTACK)), 1);
 			}
 			SharpAttackProcedure.execute(entity);
 		}

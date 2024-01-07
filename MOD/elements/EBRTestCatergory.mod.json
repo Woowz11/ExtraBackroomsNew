@@ -4,7 +4,7 @@
   "definition": {
     "name": "Блоки",
     "icon": {
-      "value": "CUSTOM:BlockWallpaper"
+      "value": "CUSTOM:BlockBricks"
     },
     "showSearch": true
   }

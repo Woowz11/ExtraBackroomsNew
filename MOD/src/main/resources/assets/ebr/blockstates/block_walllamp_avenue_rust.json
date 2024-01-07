@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_walllamp_avenue_rust"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_walllamp_avenue_rust",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_walllamp_avenue_rust",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_walllamp_avenue_rust",
+      "y": 270
+    }
+  }
+}

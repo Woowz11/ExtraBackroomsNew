@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/model_trash_cans",
+  "textures": {
+    "all": "ebr:block/can_empty",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/rust",
+    "1": "ebr:block/can_empty"
+  },
+  "render_type": "solid"
+}

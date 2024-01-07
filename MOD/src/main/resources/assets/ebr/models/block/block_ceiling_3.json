@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_ceiling",
+  "textures": {
+    "all": "ebr:block/ceiling3",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/ceiling3"
+  },
+  "render_type": "solid"
+}

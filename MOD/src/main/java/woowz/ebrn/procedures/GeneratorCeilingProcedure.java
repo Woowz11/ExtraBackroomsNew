@@ -18,6 +18,10 @@ public class GeneratorCeilingProcedure {
 					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING.get().defaultBlockState(), 3);
 				} else if (EbrModBlocks.BLOCK_CEILING_1_GENERATOR.get() == blockstate.getBlock()) {
 					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_1.get().defaultBlockState(), 3);
+				} else if (EbrModBlocks.BLOCK_CEILING_2_GENERATOR.get() == blockstate.getBlock()) {
+					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_2.get().defaultBlockState(), 3);
+				} else if (EbrModBlocks.BLOCK_CEILING_3_GENERATOR.get() == blockstate.getBlock()) {
+					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_3.get().defaultBlockState(), 3);
 				}
 			}
 		}

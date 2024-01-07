@@ -19,6 +19,10 @@ public class CommandSickProcedure {
 			return;
 		String result = "";
 		boolean find = false;
+		if (("all").equals((StringArgumentType.getString(arguments, "sick")).toLowerCase()) || ("*").equals((StringArgumentType.getString(arguments, "sick")).toLowerCase())) {
+			result = "*";
+			find = true;
+		}
 		if (("myopic").equals((StringArgumentType.getString(arguments, "sick")).toLowerCase()) || ("m").equals((StringArgumentType.getString(arguments, "sick")).toLowerCase())) {
 			result = "m";
 			find = true;
@@ -46,7 +50,7 @@ public class CommandSickProcedure {
 			find = true;
 		}
 		if (find) {
-			if ((result).equals("m")) {
+			if ((result).equals("m") || (result).equals("*")) {
 				try {
 					for (Entity entityiterator : EntityArgument.getEntities(arguments, "plr")) {
 						{
@@ -69,7 +73,8 @@ public class CommandSickProcedure {
 				} catch (CommandSyntaxException e) {
 					e.printStackTrace();
 				}
-			} else if ((result).equals("a")) {
+			}
+			if ((result).equals("a") || (result).equals("*")) {
 				try {
 					for (Entity entityiterator : EntityArgument.getEntities(arguments, "plr")) {
 						{
@@ -99,7 +104,8 @@ public class CommandSickProcedure {
 				} catch (CommandSyntaxException e) {
 					e.printStackTrace();
 				}
-			} else if ((result).equals("f")) {
+			}
+			if ((result).equals("f") || (result).equals("*")) {
 				try {
 					for (Entity entityiterator : EntityArgument.getEntities(arguments, "plr")) {
 						{
@@ -122,7 +128,8 @@ public class CommandSickProcedure {
 				} catch (CommandSyntaxException e) {
 					e.printStackTrace();
 				}
-			} else if ((result).equals("n")) {
+			}
+			if ((result).equals("n") || (result).equals("*")) {
 				try {
 					for (Entity entityiterator : EntityArgument.getEntities(arguments, "plr")) {
 						{
@@ -145,7 +152,8 @@ public class CommandSickProcedure {
 				} catch (CommandSyntaxException e) {
 					e.printStackTrace();
 				}
-			} else if ((result).equals("h")) {
+			}
+			if ((result).equals("h") || (result).equals("*")) {
 				try {
 					for (Entity entityiterator : EntityArgument.getEntities(arguments, "plr")) {
 						{
@@ -168,7 +176,8 @@ public class CommandSickProcedure {
 				} catch (CommandSyntaxException e) {
 					e.printStackTrace();
 				}
-			} else {
+			}
+			if ((result).equals("d") || (result).equals("*")) {
 				try {
 					for (Entity entityiterator : EntityArgument.getEntities(arguments, "plr")) {
 						{

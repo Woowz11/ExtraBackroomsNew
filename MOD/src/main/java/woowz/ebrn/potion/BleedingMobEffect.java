@@ -19,7 +19,7 @@ public class BleedingMobEffect extends MobEffect {
 
 	@Override
 	public void applyEffectTick(LivingEntity entity, int amplifier) {
-		BleedingProcedureProcedure.execute(entity.level, entity.getX(), entity.getY(), entity.getZ(), entity);
+		BleedingProcedureProcedure.execute(entity.level, entity);
 	}
 
 	@Override
