@@ -1,7 +1,7 @@
 {
-  "parent": "ebr:custom/item_canopener",
+  "parent": "ebr:custom/item_fork",
   "textures": {
-    "0": "ebr:block/otkrivashka",
+    "0": "ebr:block/fork",
     "particle": "ebr:item/fork"
   }
 }

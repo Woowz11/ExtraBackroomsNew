@@ -1,0 +1,170 @@
+{
+  "credit": "Specially for Blood Raw Texture Pack! By Woowz11",
+  "elements": [
+    {
+      "from": [
+        7.5,
+        0.2,
+        7
+      ],
+      "to": [
+        8.5,
+        0.2,
+        9
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          24,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            -2,
+            2,
+            0,
+            2
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            3,
+            2,
+            4,
+            2
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            2,
+            0,
+            1,
+            2
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        64.51,
+        22.25,
+        1.14
+      ],
+      "translation": [
+        -0.25,
+        4,
+        7.25
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        64.51,
+        22.25,
+        1.14
+      ],
+      "translation": [
+        -0.25,
+        4,
+        7.25
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        64.51,
+        22.25,
+        1.14
+      ],
+      "translation": [
+        -0.25,
+        4,
+        7.25
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        64.51,
+        22.25,
+        1.14
+      ],
+      "translation": [
+        -0.25,
+        4,
+        7.25
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        5,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        67.1,
+        -16.96,
+        12.14
+      ],
+      "translation": [
+        -3.5,
+        8.25,
+        0
+      ],
+      "scale": [
+        2.40625,
+        2.40625,
+        2.40625
+      ]
+    }
+  },
+  "groups": [
+    {
+      "name": "bone",
+      "origin": [
+        8,
+        24,
+        8
+      ],
+      "color": 0,
+      "children": [
+        0
+      ]
+    }
+  ]
+}

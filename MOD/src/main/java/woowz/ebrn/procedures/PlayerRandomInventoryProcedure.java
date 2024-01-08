@@ -1,7 +1,6 @@
 package woowz.ebrn.procedures;
 
 import woowz.ebrn.init.EbrModItems;
-import woowz.ebrn.init.EbrModBlocks;
 
 import net.minecraftforge.items.ItemHandlerHelper;
 
@@ -56,10 +55,89 @@ public class PlayerRandomInventoryProcedure {
 			}
 		}
 		if (RandomProcedure.execute() > 0.5) {
-			if (entity instanceof Player _player) {
-				ItemStack _setstack = new ItemStack(EbrModBlocks.LAY_PILL_WHITE.get());
-				_setstack.setCount(4);
-				ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+			if (RandomProcedure.execute() > 0.5) {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL_WHITE.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			} else {
+				if (RandomProcedure.execute() > 0.5) {
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL.get());
+						_setstack.setCount(1);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
+				} else {
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL_ORANGE.get());
+						_setstack.setCount(1);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
+				}
+			}
+			if (RandomProcedure.execute() > 0.5) {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL_WHITE.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			} else {
+				if (RandomProcedure.execute() > 0.5) {
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL.get());
+						_setstack.setCount(1);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
+				} else {
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL_ORANGE.get());
+						_setstack.setCount(1);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
+				}
+			}
+			if (RandomProcedure.execute() > 0.5) {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL_WHITE.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			} else {
+				if (RandomProcedure.execute() > 0.5) {
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL.get());
+						_setstack.setCount(1);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
+				} else {
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL_ORANGE.get());
+						_setstack.setCount(1);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
+				}
+			}
+			if (RandomProcedure.execute() > 0.5) {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL_WHITE.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			} else {
+				if (RandomProcedure.execute() > 0.5) {
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL.get());
+						_setstack.setCount(1);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
+				} else {
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_PILL_ORANGE.get());
+						_setstack.setCount(1);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
+				}
 			}
 		}
 		if (RandomProcedure.execute() > 0.5) {
@@ -68,10 +146,59 @@ public class PlayerRandomInventoryProcedure {
 				_setstack.setCount(1);
 				ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
 			}
-			if (entity instanceof Player _player) {
-				ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CAN.get());
-				_setstack.setCount(3);
-				ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+			if (RandomProcedure.execute() > 0.5) {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CAN.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			} else {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CAN_1.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			}
+			if (RandomProcedure.execute() > 0.5) {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CAN.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			} else {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CAN_1.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			}
+			if (RandomProcedure.execute() > 0.5) {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CAN.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			} else {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CAN_1.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			}
+		}
+		if (RandomProcedure.execute() > 0.9) {
+			if (RandomProcedure.execute() > 0.7) {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_KNIFE.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			} else {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_FORK.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
 			}
 		}
 	}

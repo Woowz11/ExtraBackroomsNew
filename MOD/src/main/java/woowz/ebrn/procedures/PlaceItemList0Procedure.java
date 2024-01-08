@@ -151,5 +151,11 @@ public class PlaceItemList0Procedure {
 		if (EbrModItems.ITEM_KNIFE.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_KNIFE.get().defaultBlockState(), 3);
 		}
+		if (EbrModItems.ITEM_COCKROACH.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_COCKROACH.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_SPIDER.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_SPIDER.get().defaultBlockState(), 3);
+		}
 	}
 }

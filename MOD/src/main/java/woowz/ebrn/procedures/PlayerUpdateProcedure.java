@@ -42,7 +42,6 @@ public class PlayerUpdateProcedure {
 					world.addParticle((SimpleParticleType) (EbrModParticleTypes.BLOOD.get()), (entityiterator.getX()), (entityiterator.getY() + 1), (entityiterator.getZ()), (Mth.nextDouble(RandomSource.create(), -0.025, 0.025)), 0,
 							(Mth.nextDouble(RandomSource.create(), -0.025, 0.025)));
 				}
-				PlayerShadersProcedure.execute(world, entityiterator);
 			}
 		}
 	}

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_spider",
+  "textures": {
+    "all": "ebr:block/spider",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/spider"
+  },
+  "render_type": "translucent"
+}

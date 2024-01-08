@@ -21,6 +21,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_WHITE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_BLACK.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WIP.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_STONE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CONCRETE_WALL.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CONCRETE_3.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CONCRETE_3_STAIRS.get().asItem());
@@ -151,6 +152,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_7_FRONT_WALLPAPER_14.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_7_SOCKET.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_SLAB.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_STAIRS_VERTICAL.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_BOTTOM.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_BOTTOM_STAIRS_VERTICAL.get().asItem());
@@ -163,17 +165,25 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_14_BOTTOM_CEILING_1.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_14_TOP_CARPET_2.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_15.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_15_SLAB.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_15_TOP.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_15_BOTTOM.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_MOLD.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_MOLD_BOTTOM.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_EMPTY.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_1.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_3.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_FLOOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CARPET.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CARPET_STAIRS.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CARPET_SLAB_VERTICAL.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CARPET_STAIRS_VERTICAL.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CARPET_TOP_CONCRETE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CARPET_TOP_CONCRETE_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CARPET_2_MOLD.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CARPET_2_MOLD_SLAB.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CARPET_1.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CARPET_1_STAIRS.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CARPET_2.get().asItem());
@@ -191,12 +201,14 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_BRICKS_SLAB.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_BRICKS_SLAB_VERTICAL.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_BRICKS_TOP_CONCRETE_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_BRICKS_1.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_RUST.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PLANKS.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PLANKS_1.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PLANKS_2.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PLANKS_3.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PLANKS_4.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WOOD_WALL.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_LAMP.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_LAMP_OFF.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_LAMP_GLITCHING.get().asItem());
@@ -204,6 +216,8 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_WINDOW_TOP.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WINDOW_MIDDLE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WINDOW_BOTTOM.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_ANGLE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_METAL_STEPS.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_METAL_STEPS_RAILING_LEFT.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_METAL_STEPS_RAILING_RIGHT.get().asItem());
@@ -234,10 +248,12 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_1.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_AVENUE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_AVENUE_RUST.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_RIVOLI.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_PRESSURE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_CANDLE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_FLUORESCENT.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_LAMP_HANGING.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_SOFA_RIGHT.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_SOFA_LEFT.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_BARBED_WIRE.get().asItem());
@@ -251,24 +267,12 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_DOOR_3_MIRRORED.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_AIR_CONDITIONER.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_METAL_LINE.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_BRICKS_1.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_15_SLAB.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_MOLD.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_MOLD_BOTTOM.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_CARPET_2_MOLD.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_CEILING_2.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_CEILING_3.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_MOLD.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_CARPET_2_MOLD_SLAB.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_10_SLAB.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_TRASH_ROCKS.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_TRASH_ROCKS_BIG.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_TRASH_RUST.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_TRASH_CANS.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_STONE.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_FLOOR.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_WALLLAMP_AVENUE_RUST.get().asItem());
-					tabData.accept(EbrModBlocks.BLOCK_CEILING_LAMP_HANGING.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_MOLD.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_TABLE.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -316,6 +320,8 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.ITEM_CEILING_3.get());
 					tabData.accept(EbrModItems.ITEM_FORK.get());
 					tabData.accept(EbrModItems.ITEM_KNIFE.get());
+					tabData.accept(EbrModItems.ITEM_COCKROACH.get());
+					tabData.accept(EbrModItems.ITEM_SPIDER.get());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_lays"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -367,6 +373,8 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.LAY_CAN_1_OPEN.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_FORK.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_KNIFE.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_COCKROACH.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_SPIDER.get().asItem());
 				})
 
 		);
@@ -383,5 +391,10 @@ public class EbrModTabs {
 				})
 
 		);
+		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_mobs"),
+				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_mobs")).icon(() -> new ItemStack(EbrModItems.COCKROACH_SPAWN_EGG.get())).displayItems((parameters, tabData) -> {
+					tabData.accept(EbrModItems.COCKROACH_SPAWN_EGG.get());
+					tabData.accept(EbrModItems.SPIDER_SPAWN_EGG.get());
+				}).withSearchBar());
 	}
 }

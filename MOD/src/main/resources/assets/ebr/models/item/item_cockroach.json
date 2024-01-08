@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_cockroach",
+  "textures": {
+    "0": "ebr:block/cockroach",
+    "particle": "ebr:item/make_it_invisible"
+  }
+}

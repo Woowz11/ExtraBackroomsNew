@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "type=0": {
+      "model": "ebr:block/lay_ceiling_5"
+    },
+    "type=1": {
+      "model": "ebr:block/lay_ceiling_5-1"
+    },
+    "type=2": {
+      "model": "ebr:block/lay_ceiling_5-2"
+    },
+    "type=3": {
+      "model": "ebr:block/lay_ceiling_5-3"
+    }
+  }
+}

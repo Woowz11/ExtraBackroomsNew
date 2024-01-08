@@ -18,6 +18,7 @@ import woowz.ebrn.init.EbrModParticleTypes;
 import woowz.ebrn.init.EbrModMobEffects;
 import woowz.ebrn.init.EbrModMenus;
 import woowz.ebrn.init.EbrModItems;
+import woowz.ebrn.init.EbrModEntities;
 import woowz.ebrn.init.EbrModBlocks;
 
 import org.apache.logging.log4j.Logger;
@@ -56,6 +57,7 @@ public class EbrMod {
 		EbrModSounds.REGISTRY.register(bus);
 		EbrModBlocks.REGISTRY.register(bus);
 		EbrModItems.REGISTRY.register(bus);
+		EbrModEntities.REGISTRY.register(bus);
 
 		EbrModParticleTypes.REGISTRY.register(bus);
 		EbrModMobEffects.REGISTRY.register(bus);

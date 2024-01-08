@@ -138,6 +138,12 @@
       },
       {
         "value": "CUSTOM:ItemKnife"
+      },
+      {
+        "value": "CUSTOM:ItemCockroach"
+      },
+      {
+        "value": "CUSTOM:ItemSpider"
       }
     ],
     "blocks": [],
