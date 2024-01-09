@@ -5,7 +5,9 @@
 package woowz.ebrn.init;
 
 import woowz.ebrn.client.model.Modelspider;
+import woowz.ebrn.client.model.Modelfly;
 import woowz.ebrn.client.model.Modelcockroach;
+import woowz.ebrn.client.model.Modelcentipede;
 
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -16,7 +18,9 @@ import net.minecraftforge.api.distmarker.Dist;
 public class EbrModModels {
 	@SubscribeEvent
 	public static void registerLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
+		event.registerLayerDefinition(Modelcentipede.LAYER_LOCATION, Modelcentipede::createBodyLayer);
 		event.registerLayerDefinition(Modelcockroach.LAYER_LOCATION, Modelcockroach::createBodyLayer);
 		event.registerLayerDefinition(Modelspider.LAYER_LOCATION, Modelspider::createBodyLayer);
+		event.registerLayerDefinition(Modelfly.LAYER_LOCATION, Modelfly::createBodyLayer);
 	}
 }

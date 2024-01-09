@@ -157,5 +157,8 @@ public class PlaceItemList0Procedure {
 		if (EbrModItems.ITEM_SPIDER.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_SPIDER.get().defaultBlockState(), 3);
 		}
+		if (EbrModItems.ITEM_CENTIPEDE.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CENTIPEDE.get().defaultBlockState(), 3);
+		}
 	}
 }

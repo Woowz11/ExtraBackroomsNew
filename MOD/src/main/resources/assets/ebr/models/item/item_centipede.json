@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_centipede",
+  "textures": {
+    "0": "ebr:block/skolopendra",
+    "particle": "ebr:item/make_it_invisible"
+  }
+}

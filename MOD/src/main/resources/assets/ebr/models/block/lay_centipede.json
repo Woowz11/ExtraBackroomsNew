@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_centipede",
+  "textures": {
+    "all": "ebr:block/skolopendra",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/skolopendra"
+  },
+  "render_type": "translucent"
+}

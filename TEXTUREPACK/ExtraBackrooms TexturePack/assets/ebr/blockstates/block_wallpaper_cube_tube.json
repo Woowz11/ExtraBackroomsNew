@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "ebr:block/block_wallpaper_cube_tube", "uvlock": true,
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "ebr:block/block_wallpaper_cube_tube", "uvlock": true
+    },
+    "axis=z": {
+      "model": "ebr:block/block_wallpaper_cube_tube", "uvlock": true,
+      "x": 90
+    }
+  }
+}

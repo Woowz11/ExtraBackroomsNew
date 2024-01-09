@@ -77,6 +77,7 @@ public class EbrModVariables {
 			PlayerVariables clone = ((PlayerVariables) event.getEntity().getCapability(PLAYER_VARIABLES_CAPABILITY, null).orElse(new PlayerVariables()));
 			clone.debug_overlay_id = original.debug_overlay_id;
 			clone.survival = original.survival;
+			clone.PlayerNickname = original.PlayerNickname;
 			if (!event.isWasDeath()) {
 				clone.food = original.food;
 				clone.water = original.water;
@@ -285,6 +286,7 @@ public class EbrModVariables {
 		public boolean sick_heightfear = false;
 		public boolean sick_nicotine = false;
 		public boolean ShiftPressed = false;
+		public String PlayerNickname = "\"\"";
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -318,6 +320,7 @@ public class EbrModVariables {
 			nbt.putBoolean("sick_heightfear", sick_heightfear);
 			nbt.putBoolean("sick_nicotine", sick_nicotine);
 			nbt.putBoolean("ShiftPressed", ShiftPressed);
+			nbt.putString("PlayerNickname", PlayerNickname);
 			return nbt;
 		}
 
@@ -345,6 +348,7 @@ public class EbrModVariables {
 			sick_heightfear = nbt.getBoolean("sick_heightfear");
 			sick_nicotine = nbt.getBoolean("sick_nicotine");
 			ShiftPressed = nbt.getBoolean("ShiftPressed");
+			PlayerNickname = nbt.getString("PlayerNickname");
 		}
 	}
 
@@ -388,6 +392,7 @@ public class EbrModVariables {
 					variables.sick_heightfear = message.data.sick_heightfear;
 					variables.sick_nicotine = message.data.sick_nicotine;
 					variables.ShiftPressed = message.data.ShiftPressed;
+					variables.PlayerNickname = message.data.PlayerNickname;
 				}
 			});
 			context.setPacketHandled(true);

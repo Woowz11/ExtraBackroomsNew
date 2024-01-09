@@ -144,9 +144,6 @@
       "locked_code": false,
       "registry_name": "sky_render_1",
       "metadata": {
-        "files": [
-          "src/main/java/woowz/ebrn/procedures/SkyRender1Procedure.java"
-        ],
         "dependencies": [
           {
             "name": "dimension",
@@ -10195,6 +10192,139 @@
         ]
       },
       "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "Centipede",
+      "type": "livingentity",
+      "sortid": 549,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "centipede",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/centipede_spawn_egg.json",
+          "src/main/java/woowz/ebrn/entity/CentipedeEntity.java",
+          "src/main/java/woowz/ebrn/client/renderer/CentipedeRenderer.java"
+        ]
+      },
+      "path": "~/Entities"
+    },
+    {
+      "name": "ItemCentipede",
+      "type": "item",
+      "sortid": 550,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_centipede",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/item_centipede.json",
+          "src/main/java/woowz/ebrn/item/ItemCentipedeItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "LayCentipede",
+      "type": "block",
+      "sortid": 551,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_centipede",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/lay_centipede.json",
+          "src/main/resources/assets/ebr/blockstates/lay_centipede.json",
+          "src/main/java/woowz/ebrn/block/LayCentipedeBlock.java",
+          "src/main/resources/assets/ebr/models/block/lay_centipede.json"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "EatCentipede",
+      "type": "procedure",
+      "sortid": 552,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eat_centipede",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/EatCentipedeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Items/Food"
+    },
+    {
+      "name": "BlockWallpaperTopPlanks3",
+      "type": "block",
+      "sortid": 553,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_top_planks_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_top_planks_3.json",
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_top_planks_3.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_top_planks_3.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaperTopPlanks3Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockWallpaperBottomCeiling2",
+      "type": "block",
+      "sortid": 554,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_wallpaper_bottom_ceiling_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/block_wallpaper_bottom_ceiling_2.json",
+          "src/main/resources/assets/ebr/models/block/block_wallpaper_bottom_ceiling_2.json",
+          "src/main/resources/assets/ebr/models/item/block_wallpaper_bottom_ceiling_2.json",
+          "src/main/java/woowz/ebrn/block/BlockWallpaperBottomCeiling2Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "Fly",
+      "type": "livingentity",
+      "sortid": 555,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fly",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/client/renderer/FlyRenderer.java",
+          "src/main/java/woowz/ebrn/entity/FlyEntity.java",
+          "src/main/resources/assets/ebr/models/item/fly_spawn_egg.json"
+        ]
+      },
+      "path": "~/Entities"
+    },
+    {
+      "name": "ClientUpdate",
+      "type": "procedure",
+      "sortid": 556,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "client_update",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/ClientUpdateProcedure.java"
+        ],
+        "dependencies": []
+      },
+      "path": "~/Player"
     }
   ],
   "variable_elements": [
@@ -10323,6 +10453,12 @@
       "type": "logic",
       "scope": "player_lifetime",
       "value": "false"
+    },
+    {
+      "name": "PlayerNickname",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": "\"\""
     }
   ],
   "sound_elements": [
@@ -10350,6 +10486,7 @@
       "block.ebr.block_railing_right": "Лестничные перила (ржавые) (правые)",
       "block.ebr.lay_bottle_water_dirty": "Л. Предмет (бутылка с грязной водой)",
       "gui.ebr.nutritional_window.tooltip_pokazatiel_vitamina_s": "Показатель витамина С",
+      "entity.ebr.centipede": "Сколопендра",
       "block.ebr.block_metal_steps_1_railing_right": "Металлические ступеньки (с перилами (справа))",
       "item.ebr.item_bottle_juice_red_half": "Бутылка с жидкостью",
       "block.ebr.block_wallpaper_10_slab": "Обои (с голубым) (плита)",
@@ -10369,11 +10506,13 @@
       "block.ebr.block_ceiling_lamp_generator": "Потолочная лампа [ГЕНЕРАТОР]",
       "block.ebr.block_wallpaper_bottom_2_panel": "Обои (панель) (плинтус)",
       "block.ebr.block_rust": "Ржавчина",
+      "item.ebr.centipede_spawn_egg": "Сколопендра Spawn Egg",
       "block.ebr.block_window_top": "Окно (верх)",
       "block.ebr.block_walllamp": "Настенная лампа",
       "block.ebr.lay_chocolade_bar_1_half": "Л. Предмет (половина шоколадного батончика с орехами)",
       "block.ebr.block_wallpaper_3_socket": "Обои (пустые) (с розеткой)",
       "block.ebr.block_wallpaper_7_socket": "Обои (тёмные) (с розеткой)",
+      "item.ebr.item_centipede": "Сколопендра",
       "block.ebr.block_metal_steps": "Металлические ступеньки (ржавые)",
       "item.ebr.item_can_opener": "Открывашка",
       "block.ebr.block_wallpaper_7_slab": "Обои (тёмные) (плита)",
@@ -10386,6 +10525,7 @@
       "effect.ebr.bleeding": "Кровотечение",
       "item_group.ebr.ebr_category_generators": "Генераторы",
       "block.ebr.block_bricks_top_concrete_2": "Кирпичи (сверху бетон (жёлтый))",
+      "block.ebr.block_wallpaper_top_planks_3": "Обои (сверху доски (ель))",
       "block.ebr.block_wallpaper_3_wall_slim": "Обои (пустые) (тонкая стена)",
       "block.ebr.lay_bread_half": "Л. Предмет (половина упаковки хлеба)",
       "block.ebr.block_ceiling_lamp_glitching": "Потолочная лампа (мигающая)",
@@ -10422,6 +10562,7 @@
       "gui.ebr.nutritional_window.tooltip_pokazatiel_zdorovia": "Показатель здоровья",
       "block.ebr.block_wallpaper_wall_top_half": "Обои (половина плиты сверху)",
       "block.ebr.block_wallpaper_bottom_3_slab_vertical": "Обои (плинтус) (повёрнутая плита)",
+      "item.ebr.fly_spawn_egg": "Муха Spawn Egg",
       "block.ebr.block_wallpaper_8_bottom": "Обои (серые) (плинтус)",
       "item.ebr.item_bottle_blood_half": "Бутылка с жидкостью",
       "block.ebr.lay_can_open": "Л. Предмет (открытая консерва (карась в томатном соусе))",
@@ -10430,6 +10571,7 @@
       "block.ebr.block_wallpaper_3_wall_corner": "Обои (пустые) (угол)",
       "gui.ebr.nutritional_window.label_okno_potriebnostiei": "Окно потребностей:",
       "block.ebr.block_wallpaper_3_wall_side": "Обои (пустые) (крайний столб)",
+      "entity.ebr.fly": "Муха",
       "block.ebr.block_bricks_stairs": "Кирпичи (ступеньки)",
       "item.ebr.item_cockroach": "Таракан",
       "item.ebr.item_pill_orange": "Таблетка",
@@ -10458,6 +10600,7 @@
       "item.ebr.item_bottle_cola": "Бутылка с жидкостью",
       "item.ebr.item_bread": "Упаковка с хлебом",
       "block.ebr.block_wallpaper_bottom_ceiling_1": "Обои (снизу потолок (инвертированный))",
+      "block.ebr.block_wallpaper_bottom_ceiling_2": "Обои (снизу потолок (жёлтый))",
       "block.ebr.block_trash_rocks": "Лежачие камни",
       "block.ebr.block_door_1_mirrored": "Дверь (отзеркаленная)",
       "block.ebr.lay_bottle_water_half": "Л. Предмет (бутылка с водой (половина))",
@@ -10692,6 +10835,7 @@
       "block.ebr.block_ventilation": "Вентиляция",
       "item.ebr.item_ceiling_1": "Потолочная плитка",
       "block.ebr.block_railing_1": "Лестничные перила",
+      "block.ebr.lay_centipede": "Л. Предмет (сколопендра)",
       "block.ebr.block_railing": "Лестничные перила (ржавые)",
       "block.ebr.block_carpet_2_mold": "Ковёр (тёмный) (с плесенью)",
       "item.ebr.item_can_1": "Консерва",
@@ -10916,7 +11060,7 @@
   "workspaceSettings": {
     "modid": "ebr",
     "modName": "ExtraBackroomsNew",
-    "version": "5.1",
+    "version": "5.2",
     "description": "Special for ExtraBackrooms Server",
     "author": "Woowz11",
     "websiteURL": "https://mcreator.net",

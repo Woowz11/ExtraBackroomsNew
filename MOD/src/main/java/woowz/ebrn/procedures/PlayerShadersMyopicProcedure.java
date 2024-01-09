@@ -1,8 +1,10 @@
 package woowz.ebrn.procedures;
 
 import woowz.ebrn.init.EbrModMobEffects;
+import woowz.ebrn.EbrMod;
 
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.resources.ResourceLocation;
@@ -12,18 +14,24 @@ public class PlayerShadersMyopicProcedure {
 	public static void execute(LevelAccessor world, Entity entity) {
 		if (entity == null)
 			return;
+		String ShaderName = "";
 		boolean Reset = false;
-		if (!(entity instanceof LivingEntity _livEnt0 && _livEnt0.hasEffect(EbrModMobEffects.BLURRED_EYES.get()) && Reset != true)) {
-			if (!(Minecraft.getInstance().gameRenderer.currentEffect() == null)) {
-				Minecraft.getInstance().gameRenderer.shutdownEffect();
-				Reset = false;
+		boolean EffectOneAndEffectTwo = false;
+		boolean EffectOneOrEffectTwo = false;
+		if (world.isClientSide() && entity instanceof Player) {
+			if (!(entity instanceof LivingEntity _livEnt2 && _livEnt2.hasEffect(EbrModMobEffects.BLURRED_EYES.get()) && Reset != true)) {
+				if (!(Minecraft.getInstance().gameRenderer.currentEffect() == null)) {
+					Minecraft.getInstance().gameRenderer.shutdownEffect();
+					Reset = false;
+				}
 			}
-		}
-		if (entity instanceof LivingEntity _livEnt4 && _livEnt4.hasEffect(EbrModMobEffects.BLURRED_EYES.get())) {
-			if (!(Minecraft.getInstance().gameRenderer.currentEffect() != null)) {
-				Minecraft.getInstance().gameRenderer.loadEffect(new ResourceLocation("ebr:shaders/myopic.json"));
-				Reset = true;
+			if (entity instanceof LivingEntity _livEnt6 && _livEnt6.hasEffect(EbrModMobEffects.BLURRED_EYES.get())) {
+				if (!(Minecraft.getInstance().gameRenderer.currentEffect() != null)) {
+					Minecraft.getInstance().gameRenderer.loadEffect(new ResourceLocation("ebr:shaders/myopic.json"));
+					Reset = true;
+				}
 			}
+			EbrMod.LOGGER.info("blur eyes " + entity.getDisplayName().getString());
 		}
 	}
 }

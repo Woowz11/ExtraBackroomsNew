@@ -69,14 +69,14 @@
     "armorBaseValue": 0.0,
     "trackingRange": 64,
     "followRange": 16,
-    "health": 1,
+    "health": 0,
     "xpAmount": 0,
     "waterMob": false,
     "breatheUnderwater": {
       "fixedValue": false
     },
     "pushedByFluids": {
-      "fixedValue": true
+      "fixedValue": false
     },
     "flyingMob": false,
     "guiBoundTo": "<NONE>",

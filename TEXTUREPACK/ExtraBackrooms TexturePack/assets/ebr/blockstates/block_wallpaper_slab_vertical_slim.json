@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_wallpaper_slab_vertical_slim", "uvlock": true
+    },
+    "facing=east": {
+      "model": "ebr:block/block_wallpaper_slab_vertical_slim", "uvlock": true,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_wallpaper_slab_vertical_slim", "uvlock": true,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_wallpaper_slab_vertical_slim", "uvlock": true,
+      "y": 270
+    }
+  }
+}

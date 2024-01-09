@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "ebr:block/block_metal_platform",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": [
+      { "model": "ebr:block/block_metal_platform" },
+	  { "model": "ebr:block/block_metal_platform", "y": 90 },
+	  { "model": "ebr:block/block_metal_platform", "y": 180 },
+	  { "model": "ebr:block/block_metal_platform", "y": 270 }
+    ],
+    "axis=z": {
+      "model": "ebr:block/block_metal_platform",
+      "x": 90
+    }
+  }
+}

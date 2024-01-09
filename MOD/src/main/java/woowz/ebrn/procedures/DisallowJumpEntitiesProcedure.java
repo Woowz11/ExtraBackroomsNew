@@ -1,6 +1,8 @@
 package woowz.ebrn.procedures;
 
+import woowz.ebrn.entity.SpiderEntity;
 import woowz.ebrn.entity.CockroachEntity;
+import woowz.ebrn.entity.CentipedeEntity;
 
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -26,7 +28,7 @@ public class DisallowJumpEntitiesProcedure {
 	private static void execute(@Nullable Event event, Entity entity) {
 		if (entity == null)
 			return;
-		if (entity instanceof CockroachEntity) {
+		if (entity instanceof CockroachEntity || entity instanceof SpiderEntity || entity instanceof CentipedeEntity) {
 			entity.setDeltaMovement(new Vec3(0, (-1), 0));
 		}
 	}

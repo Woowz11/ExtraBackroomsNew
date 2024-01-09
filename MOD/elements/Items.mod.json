@@ -144,6 +144,9 @@
       },
       {
         "value": "CUSTOM:ItemSpider"
+      },
+      {
+        "value": "CUSTOM:ItemCentipede"
       }
     ],
     "blocks": [],

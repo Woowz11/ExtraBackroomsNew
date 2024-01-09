@@ -52,8 +52,9 @@ public class CockroachEntity extends PathfinderMob {
 		super.registerGoals();
 		this.goalSelector.addGoal(1, new AvoidEntityGoal<>(this, Player.class, (float) 6, 0.75, 0.75));
 		this.goalSelector.addGoal(2, new AvoidEntityGoal<>(this, SpiderEntity.class, (float) 6, 0.75, 0.75));
-		this.goalSelector.addGoal(3, new WaterAvoidingRandomStrollGoal(this, 0.75));
-		this.goalSelector.addGoal(4, new RandomLookAroundGoal(this));
+		this.goalSelector.addGoal(3, new AvoidEntityGoal<>(this, CentipedeEntity.class, (float) 6, 0.75, 0.75));
+		this.goalSelector.addGoal(4, new WaterAvoidingRandomStrollGoal(this, 0.75));
+		this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
 	}
 
 	@Override
@@ -89,6 +90,16 @@ public class CockroachEntity extends PathfinderMob {
 	}
 
 	@Override
+	public boolean isPushedByFluid() {
+		double x = this.getX();
+		double y = this.getY();
+		double z = this.getZ();
+		Level world = this.level;
+		Entity entity = this;
+		return false;
+	}
+
+	@Override
 	public boolean isPushable() {
 		return false;
 	}
@@ -107,7 +118,7 @@ public class CockroachEntity extends PathfinderMob {
 	public static AttributeSupplier.Builder createAttributes() {
 		AttributeSupplier.Builder builder = Mob.createMobAttributes();
 		builder = builder.add(Attributes.MOVEMENT_SPEED, 0.1);
-		builder = builder.add(Attributes.MAX_HEALTH, 1);
+		builder = builder.add(Attributes.MAX_HEALTH, 0);
 		builder = builder.add(Attributes.ARMOR, 0);
 		builder = builder.add(Attributes.ATTACK_DAMAGE, 0);
 		builder = builder.add(Attributes.FOLLOW_RANGE, 16);

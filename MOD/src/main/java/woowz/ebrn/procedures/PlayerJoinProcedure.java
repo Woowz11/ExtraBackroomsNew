@@ -1,5 +1,7 @@
 package woowz.ebrn.procedures;
 
+import woowz.ebrn.network.EbrModVariables;
+
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.eventbus.api.Event;
@@ -24,6 +26,13 @@ public class PlayerJoinProcedure {
 	private static void execute(@Nullable Event event, LevelAccessor world, Entity entity) {
 		if (entity == null)
 			return;
+		{
+			String _setval = entity.getDisplayName().getString();
+			entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+				capability.PlayerNickname = _setval;
+				capability.syncPlayerVariables(entity);
+			});
+		}
 		InstallWarningProcedure.execute(world, entity);
 	}
 }

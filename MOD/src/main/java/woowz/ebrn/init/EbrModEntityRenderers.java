@@ -5,7 +5,9 @@
 package woowz.ebrn.init;
 
 import woowz.ebrn.client.renderer.SpiderRenderer;
+import woowz.ebrn.client.renderer.FlyRenderer;
 import woowz.ebrn.client.renderer.CockroachRenderer;
+import woowz.ebrn.client.renderer.CentipedeRenderer;
 
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -18,5 +20,7 @@ public class EbrModEntityRenderers {
 	public static void registerEntityRenderers(EntityRenderersEvent.RegisterRenderers event) {
 		event.registerEntityRenderer(EbrModEntities.COCKROACH.get(), CockroachRenderer::new);
 		event.registerEntityRenderer(EbrModEntities.SPIDER.get(), SpiderRenderer::new);
+		event.registerEntityRenderer(EbrModEntities.CENTIPEDE.get(), CentipedeRenderer::new);
+		event.registerEntityRenderer(EbrModEntities.FLY.get(), FlyRenderer::new);
 	}
 }

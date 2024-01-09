@@ -3,6 +3,9 @@ package woowz.ebrn.block;
 
 import woowz.ebrn.procedures.GeneratorCeilingProcedure;
 
+import net.minecraft.world.phys.shapes.VoxelShape;
+import net.minecraft.world.phys.shapes.Shapes;
+import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.material.Material;
 import net.minecraft.world.level.block.state.BlockState;
@@ -22,7 +25,7 @@ import java.util.Collections;
 
 public class BlockCeiling1GeneratorBlock extends Block {
 	public BlockCeiling1GeneratorBlock() {
-		super(BlockBehaviour.Properties.of(Material.WOOD).sound(SoundType.STONE).strength(-1, 3600000).randomTicks());
+		super(BlockBehaviour.Properties.of(Material.WOOD).sound(SoundType.STONE).strength(-1, 3600000).noOcclusion().randomTicks().isRedstoneConductor((bs, br, bp) -> false));
 	}
 
 	@Override
@@ -38,6 +41,11 @@ public class BlockCeiling1GeneratorBlock extends Block {
 	@Override
 	public int getLightBlock(BlockState state, BlockGetter worldIn, BlockPos pos) {
 		return 0;
+	}
+
+	@Override
+	public VoxelShape getVisualShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
+		return Shapes.empty();
 	}
 
 	@Override

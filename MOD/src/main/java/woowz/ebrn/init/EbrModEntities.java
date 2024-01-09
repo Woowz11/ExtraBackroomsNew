@@ -5,7 +5,9 @@
 package woowz.ebrn.init;
 
 import woowz.ebrn.entity.SpiderEntity;
+import woowz.ebrn.entity.FlyEntity;
 import woowz.ebrn.entity.CockroachEntity;
+import woowz.ebrn.entity.CentipedeEntity;
 import woowz.ebrn.EbrMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -31,6 +33,14 @@ public class EbrModEntities {
 			EntityType.Builder.<SpiderEntity>of(SpiderEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(SpiderEntity::new)
 
 					.sized(0.2f, 0.2f));
+	public static final RegistryObject<EntityType<CentipedeEntity>> CENTIPEDE = register("centipede",
+			EntityType.Builder.<CentipedeEntity>of(CentipedeEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(CentipedeEntity::new)
+
+					.sized(0.2f, 0.2f));
+	public static final RegistryObject<EntityType<FlyEntity>> FLY = register("fly",
+			EntityType.Builder.<FlyEntity>of(FlyEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(FlyEntity::new)
+
+					.sized(0.2f, 0.2f));
 
 	private static <T extends Entity> RegistryObject<EntityType<T>> register(String registryname, EntityType.Builder<T> entityTypeBuilder) {
 		return REGISTRY.register(registryname, () -> (EntityType<T>) entityTypeBuilder.build(registryname));
@@ -41,6 +51,8 @@ public class EbrModEntities {
 		event.enqueueWork(() -> {
 			CockroachEntity.init();
 			SpiderEntity.init();
+			CentipedeEntity.init();
+			FlyEntity.init();
 		});
 	}
 
@@ -48,5 +60,7 @@ public class EbrModEntities {
 	public static void registerAttributes(EntityAttributeCreationEvent event) {
 		event.put(COCKROACH.get(), CockroachEntity.createAttributes().build());
 		event.put(SPIDER.get(), SpiderEntity.createAttributes().build());
+		event.put(CENTIPEDE.get(), CentipedeEntity.createAttributes().build());
+		event.put(FLY.get(), FlyEntity.createAttributes().build());
 	}
 }

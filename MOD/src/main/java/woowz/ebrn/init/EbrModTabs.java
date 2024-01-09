@@ -273,6 +273,8 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_TRASH_CANS.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_MOLD.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_TABLE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_TOP_PLANKS_3.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_CEILING_2.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -322,6 +324,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.ITEM_KNIFE.get());
 					tabData.accept(EbrModItems.ITEM_COCKROACH.get());
 					tabData.accept(EbrModItems.ITEM_SPIDER.get());
+					tabData.accept(EbrModItems.ITEM_CENTIPEDE.get());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_lays"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -375,6 +378,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.LAY_KNIFE.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_COCKROACH.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_SPIDER.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CENTIPEDE.get().asItem());
 				})
 
 		);
@@ -395,6 +399,8 @@ public class EbrModTabs {
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_mobs")).icon(() -> new ItemStack(EbrModItems.COCKROACH_SPAWN_EGG.get())).displayItems((parameters, tabData) -> {
 					tabData.accept(EbrModItems.COCKROACH_SPAWN_EGG.get());
 					tabData.accept(EbrModItems.SPIDER_SPAWN_EGG.get());
+					tabData.accept(EbrModItems.CENTIPEDE_SPAWN_EGG.get());
+					tabData.accept(EbrModItems.FLY_SPAWN_EGG.get());
 				}).withSearchBar());
 	}
 }

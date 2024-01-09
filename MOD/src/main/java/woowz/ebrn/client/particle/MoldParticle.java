@@ -31,6 +31,8 @@ public class MoldParticle extends TextureSheetParticle {
 	}
 
 	private final SpriteSet spriteSet;
+	private float angularVelocity;
+	private float angularAcceleration;
 
 	protected MoldParticle(ClientLevel world, double x, double y, double z, double vx, double vy, double vz, SpriteSet spriteSet) {
 		super(world, x, y, z);
@@ -43,6 +45,8 @@ public class MoldParticle extends TextureSheetParticle {
 		this.xd = vx * 1;
 		this.yd = vy * 1;
 		this.zd = vz * 1;
+		this.angularVelocity = 0f;
+		this.angularAcceleration = 0.01f;
 		this.pickSprite(spriteSet);
 	}
 
@@ -54,5 +58,8 @@ public class MoldParticle extends TextureSheetParticle {
 	@Override
 	public void tick() {
 		super.tick();
+		this.oRoll = this.roll;
+		this.roll += this.angularVelocity;
+		this.angularVelocity += this.angularAcceleration;
 	}
 }

@@ -29,6 +29,26 @@
       "woowz/empty"
     ]
   },
+  "entity.generic.big_fall": {
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "entity.hostile.big_fall": {
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "entity.hostile.small_fall": {
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "entity.generic.small_fall": {
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
   
   "block.lava.ambient": {
     "replace" : true,
@@ -199,26 +219,17 @@
       "woowz/block/anvil/step/1",
 	  "woowz/block/anvil/step/2",
 	  "woowz/block/anvil/step/3",
-	  "woowz/block/anvil/step/4",
-	  "woowz/block/anvil/step/5",
-	  "woowz/block/anvil/step/6",
-	  "woowz/block/anvil/step/7",
-	  "woowz/block/anvil/step/8",
-	  "woowz/block/anvil/step/9",
-	  "woowz/block/anvil/step/10",
-	  "woowz/block/anvil/step/11",
-	  "woowz/block/anvil/step/12",
-	  "woowz/block/anvil/step/13"
+	  "woowz/block/anvil/step/4"
     ],
     "subtitle": "subtitles.block.generic.footsteps"
   },
   "block.glass.step": {
   "replace" : true,
     "sounds": [
-      "woowz/block/glass/step/1",
-	  "woowz/block/glass/step/2",
-	  "woowz/block/glass/step/3",
-	  "woowz/block/glass/step/4"
+      "woowz/block/glass/step/11",
+	  "woowz/block/glass/step/21",
+	  "woowz/block/glass/step/31",
+	  "woowz/block/glass/step/41"
     ],
     "subtitle": "subtitles.block.generic.footsteps"
   },

@@ -63,9 +63,9 @@ public class BlockPipeBlock extends Block implements SimpleWaterloggedBlock {
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return switch (state.getValue(AXIS)) {
-			case X -> Shapes.join(box(0, -1, -1, 16, 17, 17), box(0, 0, 0, 16, 16, 16), BooleanOp.ONLY_FIRST);
-			case Y -> Shapes.join(box(-1, 0, -1, 17, 16, 17), box(0, 0, 0, 16, 16, 16), BooleanOp.ONLY_FIRST);
-			case Z -> Shapes.join(box(-1, -1, 0, 17, 17, 16), box(0, 0, 0, 16, 16, 16), BooleanOp.ONLY_FIRST);
+			case X -> Shapes.join(box(0, -1, -1, 16, 17, 17), box(0, 1, 1, 16, 15, 15), BooleanOp.ONLY_FIRST);
+			case Y -> Shapes.join(box(-1, 0, -1, 17, 16, 17), box(1, 0, 1, 15, 16, 15), BooleanOp.ONLY_FIRST);
+			case Z -> Shapes.join(box(-1, -1, 0, 17, 17, 16), box(1, 1, 0, 15, 15, 16), BooleanOp.ONLY_FIRST);
 		};
 	}
 

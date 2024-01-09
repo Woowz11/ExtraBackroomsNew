@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [
+     { "model": "ebr:block/block_ceiling_lamp" },
+	 { "model": "ebr:block/block_ceiling_lamp", "y": 180  }
+    ]
+  }
+}

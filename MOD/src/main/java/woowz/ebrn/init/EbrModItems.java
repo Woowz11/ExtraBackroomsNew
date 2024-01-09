@@ -18,6 +18,7 @@ import woowz.ebrn.item.ItemChocoladeBarHalfItem;
 import woowz.ebrn.item.ItemChocoladeBar1Item;
 import woowz.ebrn.item.ItemChocoladeBar1HalfItem;
 import woowz.ebrn.item.ItemChipsItem;
+import woowz.ebrn.item.ItemCentipedeItem;
 import woowz.ebrn.item.ItemCeilingItem;
 import woowz.ebrn.item.ItemCeiling3Item;
 import woowz.ebrn.item.ItemCeiling2Item;
@@ -433,6 +434,12 @@ public class EbrModItems {
 	public static final RegistryObject<Item> SPIDER_SPAWN_EGG = REGISTRY.register("spider_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.SPIDER, -13421773, -16777216, new Item.Properties()));
 	public static final RegistryObject<Item> ITEM_SPIDER = REGISTRY.register("item_spider", () -> new ItemSpiderItem());
 	public static final RegistryObject<Item> LAY_SPIDER = block(EbrModBlocks.LAY_SPIDER);
+	public static final RegistryObject<Item> CENTIPEDE_SPAWN_EGG = REGISTRY.register("centipede_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.CENTIPEDE, -12045785, -1261694, new Item.Properties()));
+	public static final RegistryObject<Item> ITEM_CENTIPEDE = REGISTRY.register("item_centipede", () -> new ItemCentipedeItem());
+	public static final RegistryObject<Item> LAY_CENTIPEDE = block(EbrModBlocks.LAY_CENTIPEDE);
+	public static final RegistryObject<Item> BLOCK_WALLPAPER_TOP_PLANKS_3 = block(EbrModBlocks.BLOCK_WALLPAPER_TOP_PLANKS_3);
+	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_CEILING_2 = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_CEILING_2);
+	public static final RegistryObject<Item> FLY_SPAWN_EGG = REGISTRY.register("fly_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.FLY, -16777216, -3355444, new Item.Properties()));
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));
