@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_fly",
+  "textures": {
+    "all": "ebr:block/fly",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/fly"
+  },
+  "render_type": "translucent"
+}

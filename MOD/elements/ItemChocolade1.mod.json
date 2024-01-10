@@ -1,0 +1,61 @@
+{
+  "_fv": 57,
+  "_type": "item",
+  "definition": {
+    "renderType": 1,
+    "texture": "chocolade_partical",
+    "customModelName": "item_chocolade:nuts",
+    "customProperties": {},
+    "states": [],
+    "name": "Плитка шоколада",
+    "rarity": "COMMON",
+    "creativeTab": {
+      "value": "CUSTOM:EBRCategoryItems"
+    },
+    "stackSize": 1,
+    "enchantability": 0,
+    "useDuration": 100,
+    "toolType": 1.0,
+    "damageCount": 0,
+    "recipeRemainder": {
+      "value": ""
+    },
+    "destroyAnyBlock": false,
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "specialInformation": {
+      "fixedValue": [
+        "§7Состав: Сахар, изюм, какао тертое, масло какао, сыворотка сухая молочная, молоко сухое цельное, фундук обжаренный дробленый, жир молочный, эмульгаторы (лецитин соевый, Е476), ароматизатор"
+      ]
+    },
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "guiBoundTo": "<NONE>",
+    "inventorySize": 9,
+    "inventoryStackSize": 64,
+    "onRightClickedOnBlock": {
+      "name": "PlaceItem"
+    },
+    "onFinishUsingItem": {
+      "name": "EatChocoladeNuts"
+    },
+    "enableRanged": false,
+    "shootConstantly": false,
+    "projectile": {
+      "value": "Arrow"
+    },
+    "isFood": true,
+    "nutritionalValue": 0,
+    "saturation": 0.0,
+    "eatResultItem": {
+      "value": "CUSTOM:ItemChocolade1Half"
+    },
+    "isMeat": false,
+    "isAlwaysEdible": true,
+    "animation": "eat"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_rat",
+  "textures": {
+    "0": "ebr:block/rat",
+    "particle": "ebr:item/rat_particles"
+  }
+}

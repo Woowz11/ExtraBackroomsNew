@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_rat",
+  "textures": {
+    "all": "ebr:block/rat",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/rat"
+  },
+  "render_type": "translucent"
+}

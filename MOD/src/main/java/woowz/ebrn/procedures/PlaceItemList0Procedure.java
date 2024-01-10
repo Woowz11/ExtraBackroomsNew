@@ -160,5 +160,23 @@ public class PlaceItemList0Procedure {
 		if (EbrModItems.ITEM_CENTIPEDE.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CENTIPEDE.get().defaultBlockState(), 3);
 		}
+		if (EbrModItems.ITEM_FLY.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_FLY.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_RAT.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_RAT.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CHOCOLADE.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CHOCOLADE.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CHOCOLADE_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CHOCOLADE_HALF.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CHOCOLADE_1.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CHOCOLADE_1.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CHOCOLADE_1_HALF.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CHOCOLADE_1_HALF.get().defaultBlockState(), 3);
+		}
 	}
 }

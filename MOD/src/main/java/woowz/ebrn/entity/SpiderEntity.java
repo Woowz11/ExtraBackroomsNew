@@ -51,8 +51,9 @@ public class SpiderEntity extends PathfinderMob {
 	protected void registerGoals() {
 		super.registerGoals();
 		this.goalSelector.addGoal(1, new AvoidEntityGoal<>(this, Player.class, (float) 6, 0.75, 1));
-		this.goalSelector.addGoal(2, new WaterAvoidingRandomStrollGoal(this, 0.75));
-		this.goalSelector.addGoal(3, new RandomLookAroundGoal(this));
+		this.goalSelector.addGoal(2, new AvoidEntityGoal<>(this, RatEntity.class, (float) 6, 0.75, 1));
+		this.goalSelector.addGoal(3, new WaterAvoidingRandomStrollGoal(this, 0.75));
+		this.goalSelector.addGoal(4, new RandomLookAroundGoal(this));
 	}
 
 	@Override

@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_fly",
+  "textures": {
+    "0": "ebr:block/fly",
+    "particle": "ebr:item/make_it_invisible"
+  }
+}

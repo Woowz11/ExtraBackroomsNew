@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_wallpaper_15_bottom_front_wallpaper"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_wallpaper_15_bottom_front_wallpaper",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_wallpaper_15_bottom_front_wallpaper",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_wallpaper_15_bottom_front_wallpaper",
+      "y": 270
+    }
+  }
+}

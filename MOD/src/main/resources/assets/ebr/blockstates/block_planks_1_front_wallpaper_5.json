@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_planks_1_front_wallpaper_5"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_planks_1_front_wallpaper_5",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_planks_1_front_wallpaper_5",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_planks_1_front_wallpaper_5",
+      "y": 270
+    }
+  }
+}

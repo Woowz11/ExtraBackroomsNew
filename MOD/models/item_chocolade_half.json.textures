@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "chocolade"
+      },
+      "name": "default"
+    },
+    "nuts": {
+      "map": {
+        "0": "chocolade1"
+      },
+      "name": "nuts"
+    }
+  }
+}

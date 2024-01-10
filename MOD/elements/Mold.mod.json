@@ -13,7 +13,7 @@
     "maxAge": 500,
     "maxAgeDiff": 50,
     "angularVelocity": 0.0,
-    "angularAcceleration": 0.01,
+    "angularAcceleration": 0.0,
     "canCollide": false,
     "alwaysShow": true,
     "renderType": "TRANSLUCENT"

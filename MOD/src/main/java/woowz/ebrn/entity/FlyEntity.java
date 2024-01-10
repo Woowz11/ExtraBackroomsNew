@@ -1,6 +1,7 @@
 
 package woowz.ebrn.entity;
 
+import woowz.ebrn.init.EbrModItems;
 import woowz.ebrn.init.EbrModEntities;
 
 import net.minecraftforge.registries.ForgeRegistries;
@@ -10,6 +11,7 @@ import net.minecraftforge.network.NetworkHooks;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.ai.navigation.PathNavigation;
 import net.minecraft.world.entity.ai.navigation.FlyingPathNavigation;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
@@ -73,6 +75,11 @@ public class FlyEntity extends PathfinderMob {
 	@Override
 	public MobType getMobType() {
 		return MobType.UNDEFINED;
+	}
+
+	protected void dropCustomDeathLoot(DamageSource source, int looting, boolean recentlyHitIn) {
+		super.dropCustomDeathLoot(source, looting, recentlyHitIn);
+		this.spawnAtLocation(new ItemStack(EbrModItems.ITEM_FLY.get()));
 	}
 
 	@Override

@@ -147,6 +147,24 @@
       },
       {
         "value": "CUSTOM:ItemCentipede"
+      },
+      {
+        "value": "CUSTOM:ItemFly"
+      },
+      {
+        "value": "CUSTOM:ItemRat"
+      },
+      {
+        "value": "CUSTOM:ItemChocolade"
+      },
+      {
+        "value": "CUSTOM:ItemChocoladeHalf"
+      },
+      {
+        "value": "CUSTOM:ItemChocolade1"
+      },
+      {
+        "value": "CUSTOM:ItemChocolade1Half"
       }
     ],
     "blocks": [],

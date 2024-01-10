@@ -275,6 +275,30 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_TABLE.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_TOP_PLANKS_3.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_CEILING_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PLANKS_1_FRONT_WALLPAPER_5.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CONCRETE_FRONT_WALLPAPER_9.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_BRICKS_FRONT_WALLPAPER_9.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_FRONT_WALLPAPER_9.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_15_FRONT_WALLPAPER.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_15_BOTTOM_FRONT_WALLPAPER.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_WALLPAPER_15_TOP_FRONT_WALLPAPER.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CARPET_FRONT_WALLPAPER_9.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CONCRETE_2_FRONT_WALLPAPER_9.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_GRAVEL.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_FLOOR_METAL.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_LINOLEUM.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CONCRETE_7.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_BRICKS_TOP_CONCRETE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DIRT.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PLANKS_5.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_COBBLESTONE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_METAL.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_STONE_1.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_BRICKS_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_BRICKS_3.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_STONE_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DIRT_1.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_STONE_2_SLAB.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -325,6 +349,12 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.ITEM_COCKROACH.get());
 					tabData.accept(EbrModItems.ITEM_SPIDER.get());
 					tabData.accept(EbrModItems.ITEM_CENTIPEDE.get());
+					tabData.accept(EbrModItems.ITEM_FLY.get());
+					tabData.accept(EbrModItems.ITEM_RAT.get());
+					tabData.accept(EbrModItems.ITEM_CHOCOLADE.get());
+					tabData.accept(EbrModItems.ITEM_CHOCOLADE_HALF.get());
+					tabData.accept(EbrModItems.ITEM_CHOCOLADE_1.get());
+					tabData.accept(EbrModItems.ITEM_CHOCOLADE_1_HALF.get());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_lays"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -379,6 +409,12 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.LAY_COCKROACH.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_SPIDER.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_CENTIPEDE.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_FLY.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_RAT.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CHOCOLADE.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_1.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_1_HALF.get().asItem());
 				})
 
 		);
@@ -401,6 +437,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.SPIDER_SPAWN_EGG.get());
 					tabData.accept(EbrModItems.CENTIPEDE_SPAWN_EGG.get());
 					tabData.accept(EbrModItems.FLY_SPAWN_EGG.get());
+					tabData.accept(EbrModItems.RAT_SPAWN_EGG.get());
 				}).withSearchBar());
 	}
 }

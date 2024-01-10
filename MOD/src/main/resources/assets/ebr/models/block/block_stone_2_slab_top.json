@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "ebr:block/invisible",
+    "bottom": "ebr:block/stone2",
+    "top": "ebr:block/stone2",
+    "side": "ebr:block/stone2"
+  },
+  "render_type": "solid"
+}

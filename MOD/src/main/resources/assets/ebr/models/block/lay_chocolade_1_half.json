@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_chocolade_half",
+  "textures": {
+    "all": "ebr:block/chocolade1",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/chocolade1"
+  },
+  "render_type": "translucent"
+}
