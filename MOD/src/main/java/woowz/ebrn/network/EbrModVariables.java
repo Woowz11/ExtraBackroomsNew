@@ -78,6 +78,7 @@ public class EbrModVariables {
 			clone.debug_overlay_id = original.debug_overlay_id;
 			clone.survival = original.survival;
 			clone.PlayerNickname = original.PlayerNickname;
+			clone.FirstLogged = original.FirstLogged;
 			if (!event.isWasDeath()) {
 				clone.food = original.food;
 				clone.water = original.water;
@@ -287,6 +288,7 @@ public class EbrModVariables {
 		public boolean sick_nicotine = false;
 		public boolean ShiftPressed = false;
 		public String PlayerNickname = "\"\"";
+		public boolean FirstLogged = true;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -321,6 +323,7 @@ public class EbrModVariables {
 			nbt.putBoolean("sick_nicotine", sick_nicotine);
 			nbt.putBoolean("ShiftPressed", ShiftPressed);
 			nbt.putString("PlayerNickname", PlayerNickname);
+			nbt.putBoolean("FirstLogged", FirstLogged);
 			return nbt;
 		}
 
@@ -349,6 +352,7 @@ public class EbrModVariables {
 			sick_nicotine = nbt.getBoolean("sick_nicotine");
 			ShiftPressed = nbt.getBoolean("ShiftPressed");
 			PlayerNickname = nbt.getString("PlayerNickname");
+			FirstLogged = nbt.getBoolean("FirstLogged");
 		}
 	}
 
@@ -393,6 +397,7 @@ public class EbrModVariables {
 					variables.sick_nicotine = message.data.sick_nicotine;
 					variables.ShiftPressed = message.data.ShiftPressed;
 					variables.PlayerNickname = message.data.PlayerNickname;
+					variables.FirstLogged = message.data.FirstLogged;
 				}
 			});
 			context.setPacketHandled(true);

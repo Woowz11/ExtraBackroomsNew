@@ -16,9 +16,9 @@ public class ShakingProcedureProcedure {
 			{
 				Entity _ent = entity;
 				_ent.setYRot((float) (entity.getYRot() + Mth.nextDouble(RandomSource.create(), -1, 1)
-						* Math.pow(2, entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(EbrModMobEffects.SHAKING.get()) ? _livEnt.getEffect(EbrModMobEffects.SHAKING.get()).getAmplifier() : 0)));
+						* Math.pow(2, Math.min(entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(EbrModMobEffects.SHAKING.get()) ? _livEnt.getEffect(EbrModMobEffects.SHAKING.get()).getAmplifier() : 0, 5))));
 				_ent.setXRot((float) (entity.getXRot() + Mth.nextDouble(RandomSource.create(), -1, 1)
-						* Math.pow(2, entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(EbrModMobEffects.SHAKING.get()) ? _livEnt.getEffect(EbrModMobEffects.SHAKING.get()).getAmplifier() : 0)));
+						* Math.pow(2, Math.min(entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(EbrModMobEffects.SHAKING.get()) ? _livEnt.getEffect(EbrModMobEffects.SHAKING.get()).getAmplifier() : 0, 5))));
 				_ent.setYBodyRot(_ent.getYRot());
 				_ent.setYHeadRot(_ent.getYRot());
 				_ent.yRotO = _ent.getYRot();

@@ -7,21 +7,22 @@
       {
         "type": "label",
         "data": {
-          "name": "label_hello_i_am_a_text",
+          "name": "label_your_nickname_test",
           "text": {
-            "fixedValue": "HELLO I AM A TEXT!!!!!!"
+            "fixedValue": "Your nickname: TEST",
+            "name": "RetrunPlayerValueNickname"
           },
           "color": {
             "value": -1,
             "falpha": 0.0
           },
-          "anchorPoint": "CENTER",
-          "x": 15,
-          "y": 171
+          "anchorPoint": "BOTTOM_LEFT",
+          "x": 4,
+          "y": 183
         }
       }
     ],
-    "baseTexture": "debug_overlay.png",
+    "baseTexture": "",
     "overlayTarget": "MainMenu",
     "gridSettings": {
       "sx": 18,

@@ -4,11 +4,11 @@ license="Custom license"
 
 [[mods]]
 modId="ebr"
-version="5.2"
+version="5.3"
 displayName="ExtraBackroomsNew"
 displayURL="https://mcreator.net"
 logoFile="logo.png"
-credits="Created using mod maker MCreator - https://mcreator.net/about"
+credits="TEST"
 authors="Woowz11"
 description="Special for ExtraBackrooms Server"
 
@@ -21,4 +21,10 @@ description="Special for ExtraBackrooms Server"
 
 
 
+[[dependencies.ebr]]
+    modId="kleidersplayerrenderer"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
 

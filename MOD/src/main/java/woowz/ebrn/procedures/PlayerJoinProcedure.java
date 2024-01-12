@@ -34,5 +34,16 @@ public class PlayerJoinProcedure {
 			});
 		}
 		InstallWarningProcedure.execute(world, entity);
+		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).FirstLogged && EbrModVariables.MapVariables.get(world).public_ebr
+				&& (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
+			PlayerRandomInventoryProcedure.execute(entity);
+		}
+		{
+			boolean _setval = false;
+			entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+				capability.FirstLogged = _setval;
+				capability.syncPlayerVariables(entity);
+			});
+		}
 	}
 }

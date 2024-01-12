@@ -1,0 +1,7 @@
+{
+  "_fv": 57,
+  "_type": "procedure",
+  "definition": {
+    "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><variables><variable type=\"Number\" id=\"n\">n</variable></variables><block type=\"event_trigger\" deletable=\"false\" x=\"40\" y=\"40\"><field name=\"trigger\">no_ext_trigger</field><next><block type=\"return_string\"><value name=\"return\"><block type=\"text\"><field name=\"TEXT\">Ваш никнейм: ЧЕК КОНСОЛЬ!</field></block></value></block></next></block><block type=\"text_print\" x=\"779\" y=\"122\"><value name=\"TEXT\"><block type=\"text_join\"><mutation items=\"2\"></mutation><value name=\"ADD0\"><block type=\"text\"><field name=\"TEXT\">Ваш никнейм: </field></block></value><value name=\"ADD1\"><block type=\"entity_name\"><value name=\"entity\"><block type=\"entity_from_deps\"></block></value></block></value></block></value></block><block type=\"text_join\" x=\"177\" y=\"300\"><mutation items=\"2\"></mutation><value name=\"ADD1\"><block type=\"entity_name\"><value name=\"entity\"><block type=\"entity_from_deps\"></block></value></block></value></block></xml>"
+  }
+}

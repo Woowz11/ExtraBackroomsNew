@@ -34,24 +34,53 @@ public class PlayerRandomInventoryProcedure {
 					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
 				}
 			} else {
-				if (entity instanceof Player _player) {
-					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_BOTTLE_JUICE_RED.get());
-					_setstack.setCount(2);
-					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				if (RandomProcedure.execute() > 0.75) {
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_BOTTLE_JUICE_RED.get());
+						_setstack.setCount(2);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
+				} else {
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_BOTTLE_JUICE_RED.get());
+						_setstack.setCount(1);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
+					if (entity instanceof Player _player) {
+						ItemStack _setstack = new ItemStack(EbrModItems.ITEM_BOTTLE_PAIN.get());
+						_setstack.setCount(1);
+						ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+					}
 				}
 			}
 		}
 		if (RandomProcedure.execute() > 0.5) {
-			if (entity instanceof Player _player) {
-				ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CHOCOLADE_BAR_1.get());
-				_setstack.setCount(2);
-				ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+			if (RandomProcedure.execute() > 0.5) {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CHOCOLADE_BAR_1.get());
+					_setstack.setCount(2);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			} else {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CHOCOLADE_BAR.get());
+					_setstack.setCount(2);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
 			}
 		} else {
-			if (entity instanceof Player _player) {
-				ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CHOCOLADE_BAR.get());
-				_setstack.setCount(2);
-				ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+			if (RandomProcedure.execute() > 0.5) {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CHOCOLADE.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
+			} else {
+				if (entity instanceof Player _player) {
+					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_CHOCOLADE_1.get());
+					_setstack.setCount(1);
+					ItemHandlerHelper.giveItemToPlayer(_player, _setstack);
+				}
 			}
 		}
 		if (RandomProcedure.execute() > 0.5) {
@@ -186,7 +215,7 @@ public class PlayerRandomInventoryProcedure {
 				}
 			}
 		}
-		if (RandomProcedure.execute() > 0.9) {
+		if (RandomProcedure.execute() > 0.7) {
 			if (RandomProcedure.execute() > 0.7) {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(EbrModItems.ITEM_KNIFE.get());
