@@ -1,8 +1,6 @@
 
 package woowz.ebrn.client.screens;
 
-import woowz.ebrn.procedures.RetrunPlayerValueNicknameProcedure;
-
 import org.checkerframework.checker.units.qual.h;
 
 import net.minecraftforge.fml.common.Mod;
@@ -35,9 +33,6 @@ public class MainMenuShowNicknameOverlay {
 				z = entity.getZ();
 			}
 			if (true) {
-				Minecraft.getInstance().font.draw(event.getPoseStack(),
-
-						RetrunPlayerValueNicknameProcedure.execute(), 4, h - 57, -1);
 			}
 		}
 	}

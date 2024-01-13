@@ -37,9 +37,6 @@
     "guiBoundTo": "<NONE>",
     "inventorySize": 9,
     "inventoryStackSize": 64,
-    "onRightClickedOnBlock": {
-      "name": "PlaceItem"
-    },
     "onFinishUsingItem": {
       "name": "DrinkWater"
     },

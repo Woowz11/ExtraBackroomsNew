@@ -3,8 +3,8 @@
   "textures": {
     "all": "ebr:block/concrete_2",
     "particle": "ebr:block/invisible",
-    "1": "ebr:block/concrete",
-    "2": "ebr:block/concrete"
+    "1": "ebr:block/concrete_2",
+    "2": "ebr:block/concrete_2"
   },
   "render_type": "solid"
 }

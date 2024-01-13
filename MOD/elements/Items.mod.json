@@ -165,6 +165,9 @@
       },
       {
         "value": "CUSTOM:ItemChocolade1Half"
+      },
+      {
+        "value": "CUSTOM:ItemScrewdriver"
       }
     ],
     "blocks": [],

@@ -1,0 +1,81 @@
+{
+  "mappings": {
+    "default7": {
+      "map": {
+        "0": "painting7",
+        "1": "painting_back"
+      },
+      "name": "default7"
+    },
+    "default8": {
+      "map": {
+        "0": "painting8",
+        "1": "painting_back"
+      },
+      "name": "default8"
+    },
+    "default": {
+      "map": {
+        "0": "painting",
+        "1": "painting_back"
+      },
+      "name": "default"
+    },
+    "default5": {
+      "map": {
+        "0": "painting4",
+        "1": "painting_back"
+      },
+      "name": "default5"
+    },
+    "default6": {
+      "map": {
+        "0": "painting5",
+        "1": "painting_back"
+      },
+      "name": "default6"
+    },
+    "default3": {
+      "map": {
+        "0": "painting2",
+        "1": "painting_back"
+      },
+      "name": "default3"
+    },
+    "default4": {
+      "map": {
+        "0": "painting3",
+        "1": "painting_back"
+      },
+      "name": "default4"
+    },
+    "default2": {
+      "map": {
+        "0": "painting1",
+        "1": "painting_back"
+      },
+      "name": "default2"
+    },
+    "default9": {
+      "map": {
+        "0": "painting9",
+        "1": "painting_back"
+      },
+      "name": "default9"
+    },
+    "default10": {
+      "map": {
+        "0": "painting6",
+        "1": "painting_back"
+      },
+      "name": "default10"
+    },
+    "generator": {
+      "map": {
+        "0": "painting_generator",
+        "1": "painting_back"
+      },
+      "name": "generator"
+    }
+  }
+}

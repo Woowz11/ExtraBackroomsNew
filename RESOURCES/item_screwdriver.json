@@ -1,0 +1,74 @@
+{
+	"credit": "Specially for Blood Raw Texture Pack! By Woowz11",
+	"textures": {
+		"0": "screwdriver",
+		"particle": "screwdriver"
+	},
+	"elements": [
+		{
+			"from": [7, 0, 9],
+			"to": [9, 2, 13.5],
+			"faces": {
+				"north": {"uv": [0, 5, 2, 7], "rotation": 90, "texture": "#0"},
+				"east": {"uv": [0, 0.5, 2, 5], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [0, 5, 2, 7], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [0, 5, 2, 0.5], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [0, 0.5, 2, 5], "texture": "#0"},
+				"down": {"uv": [0, 5, 2, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.5, 0.5, 2.5],
+			"to": [8.5, 1.5, 9.5],
+			"faces": {
+				"north": {"uv": [2, 0, 3, 1], "texture": "#0"},
+				"east": {"uv": [2, 0, 3, 7], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [2, 7, 3, 0], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [2, 0, 3, 7], "texture": "#0"},
+				"down": {"uv": [2, 7, 3, 0], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 0, 7.5],
+			"to": [9, 2, 8.5],
+			"faces": {
+				"north": {"uv": [0, 5, 2, 7], "rotation": 90, "texture": "#0"},
+				"east": {"uv": [0, 0, 2, 1], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [0, 5, 2, 7], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [0, 0, 2, 1], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [0, 0, 2, 1], "texture": "#0"},
+				"down": {"uv": [0, 0, 2, 1], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [71, 0, 0],
+			"translation": [0, 2.75, 5.5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [71, 0, 0],
+			"translation": [0, 2.75, 5.5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_righthand": {
+			"rotation": [79, 0, 0],
+			"translation": [1.5, 2.75, 5.5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_lefthand": {
+			"rotation": [79, 0, 0],
+			"translation": [1.5, 2.75, 5.5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"ground": {
+			"translation": [0, 6, 0]
+		},
+		"gui": {
+			"rotation": [61.98, -15.54, 14.15],
+			"translation": [-2.75, 5.75, 0],
+			"scale": [1.52539, 1.52539, 1.52539]
+		}
+	}
+}

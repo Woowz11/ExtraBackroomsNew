@@ -302,6 +302,26 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_TRASH_CANS.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_MOLD.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_TABLE.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CONCRETE_BOTTOM_CONCRETE_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_TILES_STAIRS.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_TILES_SLAB.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_BRICKS_4.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_ASPHALT.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_TILES_4_TOP_TILES.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CONCRETE_TOP_LINOLEUM.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CONCRETE_TOP_LINOLEUM_STAIRS.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING_1.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING_3.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING_4.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING_5.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING_6.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING_7.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING_8.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING_9.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DIRT_SLAB.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_LINOLEUM_STAIRS.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -358,6 +378,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.ITEM_KNIFE.get());
 					tabData.accept(EbrModItems.ITEM_FORK.get());
 					tabData.accept(EbrModItems.ITEM_CAN_OPENER.get());
+					tabData.accept(EbrModItems.ITEM_SCREWDRIVER.get());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_lays"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -418,6 +439,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_HALF.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_1.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_1_HALF.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_SCREWDRIVER.get().asItem());
 				})
 
 		);
@@ -431,6 +453,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_2_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_3_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_TRASH_GENERATOR_UNDERWATER.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PAINTING_GENERATOR.get().asItem());
 				})
 
 		);

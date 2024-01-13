@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_screwdriver",
+  "textures": {
+    "0": "ebr:block/screwdriver",
+    "particle": "ebr:item/screwdriver"
+  }
+}

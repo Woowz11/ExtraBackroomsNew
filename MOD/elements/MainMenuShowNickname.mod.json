@@ -3,25 +3,7 @@
   "_type": "overlay",
   "definition": {
     "priority": "HIGHEST",
-    "components": [
-      {
-        "type": "label",
-        "data": {
-          "name": "label_your_nickname_test",
-          "text": {
-            "fixedValue": "Your nickname: TEST",
-            "name": "RetrunPlayerValueNickname"
-          },
-          "color": {
-            "value": -1,
-            "falpha": 0.0
-          },
-          "anchorPoint": "BOTTOM_LEFT",
-          "x": 4,
-          "y": 183
-        }
-      }
-    ],
+    "components": [],
     "baseTexture": "",
     "overlayTarget": "MainMenu",
     "gridSettings": {

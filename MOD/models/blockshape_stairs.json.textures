@@ -7,6 +7,14 @@
         "2": "wallpaper_carpet_stairs"
       },
       "name": "default"
+    },
+    "concrete_linoleum": {
+      "map": {
+        "0": "linoleum",
+        "1": "concrete",
+        "2": "concrete_top_linoleum_stairs"
+      },
+      "name": "concrete_linoleum"
     }
   }
 }

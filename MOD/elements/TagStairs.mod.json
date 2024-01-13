@@ -46,6 +46,12 @@
       },
       {
         "value": "CUSTOM:BlockBricksStairs"
+      },
+      {
+        "value": "CUSTOM:BlockTilesStairs"
+      },
+      {
+        "value": "CUSTOM:BlockLinoleumStairs"
       }
     ],
     "functions": [],

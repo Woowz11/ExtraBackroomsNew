@@ -7,14 +7,10 @@ import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.core.BlockPos;
 
 public class PlaceItemCeilingProcedure {
-	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
-		if (entity == null)
-			return;
+	public static void execute(LevelAccessor world, double x, double y, double z, ItemStack itemstackiterator) {
 		double id = 0;
 		double old_c_1 = 0;
 		double old_c_2 = 0;
@@ -23,11 +19,7 @@ public class PlaceItemCeilingProcedure {
 		double old_c_5 = 0;
 		double old_c_6 = 0;
 		double old_c_7 = 0;
-		id = (EbrModItems.ITEM_CEILING.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem())
-				? 0
-				: (EbrModItems.ITEM_CEILING_1.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem())
-						? 1
-						: (EbrModItems.ITEM_CEILING_2.get() == (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem()) ? 2 : 3;
+		id = (EbrModItems.ITEM_CEILING.get() == itemstackiterator.getItem()) ? 0 : (EbrModItems.ITEM_CEILING_1.get() == itemstackiterator.getItem()) ? 1 : (EbrModItems.ITEM_CEILING_2.get() == itemstackiterator.getItem()) ? 2 : 3;
 		old_c_1 = (world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip10 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip10) : -1;
 		if (EbrModBlocks.LAY_CEILING.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CEILING_2.get().defaultBlockState(), 3);

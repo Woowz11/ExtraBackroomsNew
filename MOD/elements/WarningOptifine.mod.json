@@ -1,0 +1,20 @@
+{
+  "_fv": 57,
+  "_type": "overlay",
+  "definition": {
+    "priority": "HIGHEST",
+    "components": [],
+    "baseTexture": "please_install_optifine.png",
+    "overlayTarget": "Ingame",
+    "displayCondition": {
+      "name": "OverlayWarningOptifine"
+    },
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

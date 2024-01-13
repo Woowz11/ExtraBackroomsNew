@@ -5,6 +5,7 @@
 package woowz.ebrn.init;
 
 import woowz.ebrn.item.ItemSpiderItem;
+import woowz.ebrn.item.ItemScrewdriverItem;
 import woowz.ebrn.item.ItemRatItem;
 import woowz.ebrn.item.ItemPillWhiteItem;
 import woowz.ebrn.item.ItemPillOrangeItem;
@@ -486,6 +487,29 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_DOOR_2_MIRRORED_OPEN = block(EbrModBlocks.BLOCK_DOOR_2_MIRRORED_OPEN);
 	public static final RegistryObject<Item> BLOCK_DOOR_3_OPEN = block(EbrModBlocks.BLOCK_DOOR_3_OPEN);
 	public static final RegistryObject<Item> BLOCK_DOOR_3_MIRRORED_OPEN = block(EbrModBlocks.BLOCK_DOOR_3_MIRRORED_OPEN);
+	public static final RegistryObject<Item> ITEM_SCREWDRIVER = REGISTRY.register("item_screwdriver", () -> new ItemScrewdriverItem());
+	public static final RegistryObject<Item> LAY_SCREWDRIVER = block(EbrModBlocks.LAY_SCREWDRIVER);
+	public static final RegistryObject<Item> BLOCK_CONCRETE_BOTTOM_CONCRETE_2 = block(EbrModBlocks.BLOCK_CONCRETE_BOTTOM_CONCRETE_2);
+	public static final RegistryObject<Item> BLOCK_TILES_STAIRS = block(EbrModBlocks.BLOCK_TILES_STAIRS);
+	public static final RegistryObject<Item> BLOCK_TILES_SLAB = block(EbrModBlocks.BLOCK_TILES_SLAB);
+	public static final RegistryObject<Item> BLOCK_BRICKS_4 = block(EbrModBlocks.BLOCK_BRICKS_4);
+	public static final RegistryObject<Item> BLOCK_ASPHALT = block(EbrModBlocks.BLOCK_ASPHALT);
+	public static final RegistryObject<Item> BLOCK_TILES_4_TOP_TILES = block(EbrModBlocks.BLOCK_TILES_4_TOP_TILES);
+	public static final RegistryObject<Item> BLOCK_CONCRETE_TOP_LINOLEUM = block(EbrModBlocks.BLOCK_CONCRETE_TOP_LINOLEUM);
+	public static final RegistryObject<Item> BLOCK_CONCRETE_TOP_LINOLEUM_STAIRS = block(EbrModBlocks.BLOCK_CONCRETE_TOP_LINOLEUM_STAIRS);
+	public static final RegistryObject<Item> BLOCK_PAINTING = block(EbrModBlocks.BLOCK_PAINTING);
+	public static final RegistryObject<Item> BLOCK_PAINTING_1 = block(EbrModBlocks.BLOCK_PAINTING_1);
+	public static final RegistryObject<Item> BLOCK_PAINTING_2 = block(EbrModBlocks.BLOCK_PAINTING_2);
+	public static final RegistryObject<Item> BLOCK_PAINTING_3 = block(EbrModBlocks.BLOCK_PAINTING_3);
+	public static final RegistryObject<Item> BLOCK_PAINTING_4 = block(EbrModBlocks.BLOCK_PAINTING_4);
+	public static final RegistryObject<Item> BLOCK_PAINTING_5 = block(EbrModBlocks.BLOCK_PAINTING_5);
+	public static final RegistryObject<Item> BLOCK_PAINTING_6 = block(EbrModBlocks.BLOCK_PAINTING_6);
+	public static final RegistryObject<Item> BLOCK_PAINTING_7 = block(EbrModBlocks.BLOCK_PAINTING_7);
+	public static final RegistryObject<Item> BLOCK_PAINTING_8 = block(EbrModBlocks.BLOCK_PAINTING_8);
+	public static final RegistryObject<Item> BLOCK_PAINTING_9 = block(EbrModBlocks.BLOCK_PAINTING_9);
+	public static final RegistryObject<Item> BLOCK_PAINTING_GENERATOR = block(EbrModBlocks.BLOCK_PAINTING_GENERATOR);
+	public static final RegistryObject<Item> BLOCK_DIRT_SLAB = block(EbrModBlocks.BLOCK_DIRT_SLAB);
+	public static final RegistryObject<Item> BLOCK_LINOLEUM_STAIRS = block(EbrModBlocks.BLOCK_LINOLEUM_STAIRS);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));

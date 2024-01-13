@@ -34,7 +34,7 @@ public class EbrModKeyMappings {
 			isDownOld = isDown;
 		}
 	};
-	public static final KeyMapping SHIFT = new KeyMapping("key.ebr.shift", GLFW.GLFW_KEY_LEFT_SHIFT, "key.categories.misc") {
+	public static final KeyMapping SHIFT = new KeyMapping("key.ebr.shift", GLFW.GLFW_KEY_LEFT_SHIFT, "key.categories.gameplay") {
 		private boolean isDownOld = false;
 
 		@Override

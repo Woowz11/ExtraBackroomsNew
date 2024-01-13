@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_screwdriver",
+  "textures": {
+    "all": "ebr:block/screwdriver",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/screwdriver"
+  },
+  "render_type": "translucent"
+}

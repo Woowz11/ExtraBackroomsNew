@@ -1,0 +1,11 @@
+{
+  "parent": "ebr:custom/blockshape_stairs",
+  "textures": {
+    "all": "ebr:block/concrete_top_linoleum_stairs",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/linoleum",
+    "1": "ebr:block/concrete",
+    "2": "ebr:block/concrete_top_linoleum_stairs"
+  },
+  "render_type": "solid"
+}

@@ -29,13 +29,16 @@ public class CanPlaceItemReturnProcedure {
 		}.getDirection((world.getBlockState(BlockPos.containing(x, y, z))))) == Direction.UP) {
 			can = true;
 		}
+		if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == EbrModBlocks.BLOCK_TABLE.get()) {
+			can = true;
+		}
 		if ((world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(new ResourceLocation("minecraft:stairs")))
-				&& !(((world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("half") instanceof EnumProperty _getep11 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getep11).toString() : "")
+				&& !(((world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("half") instanceof EnumProperty _getep13 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getep13).toString() : "")
 						.equals("top"))) {
 			can = false;
 		}
 		if ((world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(new ResourceLocation("minecraft:slabs")))
-				&& !(((world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("type") instanceof EnumProperty _getep15 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getep15).toString() : "")
+				&& !(((world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("type") instanceof EnumProperty _getep17 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getep17).toString() : "")
 						.equals("top"))) {
 			can = false;
 		}

@@ -38,9 +38,6 @@
     "onRightClickedInAir": {
       "name": "EmptyBottle"
     },
-    "onRightClickedOnBlock": {
-      "name": "PlaceItem"
-    },
     "enableRanged": false,
     "shootConstantly": false,
     "projectile": {

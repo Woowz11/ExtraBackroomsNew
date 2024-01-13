@@ -1,11 +1,9 @@
 
 package woowz.ebrn.item;
 
-import woowz.ebrn.procedures.PlaceItemProcedure;
 import woowz.ebrn.procedures.PillOrangeProcedure;
 
 import net.minecraft.world.level.Level;
-import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.item.UseAnim;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.Rarity;
@@ -13,7 +11,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.InteractionResult;
 import net.minecraft.network.chat.Component;
 
 import java.util.List;
@@ -46,12 +43,5 @@ public class ItemPillOrangeItem extends Item {
 		double z = entity.getZ();
 		PillOrangeProcedure.execute(entity);
 		return retval;
-	}
-
-	@Override
-	public InteractionResult useOn(UseOnContext context) {
-		super.useOn(context);
-		PlaceItemProcedure.execute(context.getLevel(), context.getClickedPos().getX(), context.getClickedPos().getY(), context.getClickedPos().getZ(), context.getPlayer());
-		return InteractionResult.SUCCESS;
 	}
 }

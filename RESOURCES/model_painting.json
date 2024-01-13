@@ -1,0 +1,60 @@
+{
+	"credit": "Specially for Blood Raw Texture Pack! By Woowz11",
+	"textures": {
+		"0": "painting",
+		"1": "painting_back",
+		"particle": "painting"
+	},
+	"elements": [
+		{
+			"from": [2, 1, 15],
+			"to": [14, 13, 16],
+			"faces": {
+				"north": {"uv": [2, 2, 14, 14], "texture": "#0"},
+				"east": {"uv": [13, 4, 14, 16], "texture": "#1"},
+				"south": {"uv": [2, 4, 14, 16], "texture": "#1"},
+				"west": {"uv": [2, 4, 3, 16], "texture": "#1"},
+				"up": {"uv": [2, 4, 14, 5], "texture": "#1"},
+				"down": {"uv": [2, 15, 14, 16], "texture": "#1"}
+			}
+		},
+		{
+			"from": [5.5, 13, 15.9],
+			"to": [10.5, 16, 15.9],
+			"faces": {
+				"north": {"uv": [5, 1, 10, 4], "texture": "#1"},
+				"south": {"uv": [5, 1, 10, 4], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 45, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 225, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [0, 180, 0]
+		},
+		"fixed": {
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
+}

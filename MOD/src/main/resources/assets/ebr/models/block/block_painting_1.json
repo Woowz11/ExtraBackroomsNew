@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/model_painting",
+  "textures": {
+    "all": "ebr:block/painting1",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/painting1",
+    "1": "ebr:block/painting_back"
+  },
+  "render_type": "translucent"
+}
