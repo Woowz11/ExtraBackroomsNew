@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_pipe_middle",
+  "textures": {
+    "all": "ebr:block/pipe3",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/pipe3"
+  },
+  "render_type": "solid"
+}

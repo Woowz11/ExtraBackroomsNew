@@ -20,7 +20,7 @@ public class GeneratorCeilingLampProcedure {
 			}
 		}
 		if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.AIR) {
-			world.setBlock(BlockPos.containing(x, y + 1, z), EbrModBlocks.BLOCK_CONCRETE_1.get().defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y + 1, z), EbrModBlocks.BLOCK_CONCRETE_1_CEILING.get().defaultBlockState(), 3);
 		}
 	}
 }

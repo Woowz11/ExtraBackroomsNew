@@ -22,11 +22,13 @@ public class GeneratorCeilingProcedure {
 					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_2.get().defaultBlockState(), 3);
 				} else if (EbrModBlocks.BLOCK_CEILING_3_GENERATOR.get() == blockstate.getBlock()) {
 					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_3.get().defaultBlockState(), 3);
+				} else if (EbrModBlocks.BLOCK_CEILING_VENTILATION_GENERATOR.get() == blockstate.getBlock()) {
+					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_VENTILATION.get().defaultBlockState(), 3);
 				}
 			}
 		}
 		if (!world.getBlockState(BlockPos.containing(x, y + 1, z)).canOcclude()) {
-			world.setBlock(BlockPos.containing(x, y + 1, z), EbrModBlocks.BLOCK_CONCRETE_1.get().defaultBlockState(), 3);
+			world.setBlock(BlockPos.containing(x, y + 1, z), EbrModBlocks.BLOCK_CONCRETE_1_CEILING.get().defaultBlockState(), 3);
 		}
 	}
 }

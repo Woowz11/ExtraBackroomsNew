@@ -168,6 +168,12 @@
       },
       {
         "value": "CUSTOM:ItemScrewdriver"
+      },
+      {
+        "value": "CUSTOM:ItemBandages"
+      },
+      {
+        "value": "CUSTOM:ItemPillRed"
       }
     ],
     "blocks": [],

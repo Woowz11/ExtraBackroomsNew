@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_bandages",
+  "textures": {
+    "0": "ebr:block/bandages",
+    "particle": "ebr:item/bandages"
+  }
+}

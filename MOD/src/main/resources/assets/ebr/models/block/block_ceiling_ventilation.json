@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_ceiling_ventilation",
+  "textures": {
+    "all": "ebr:block/ceiling_ventilation",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/ceiling_ventilation"
+  },
+  "render_type": "translucent"
+}

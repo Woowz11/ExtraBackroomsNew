@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_officechair",
+  "textures": {
+    "all": "ebr:block/officechair",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/officechair"
+  },
+  "render_type": "solid"
+}

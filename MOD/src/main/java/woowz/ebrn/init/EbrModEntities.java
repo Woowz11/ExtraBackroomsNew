@@ -6,6 +6,7 @@ package woowz.ebrn.init;
 
 import woowz.ebrn.entity.SpiderEntity;
 import woowz.ebrn.entity.RatEntity;
+import woowz.ebrn.entity.HowlerEntity;
 import woowz.ebrn.entity.FlyEntity;
 import woowz.ebrn.entity.CockroachEntity;
 import woowz.ebrn.entity.CentipedeEntity;
@@ -46,6 +47,8 @@ public class EbrModEntities {
 			EntityType.Builder.<RatEntity>of(RatEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(RatEntity::new)
 
 					.sized(0.3f, 0.3f));
+	public static final RegistryObject<EntityType<HowlerEntity>> HOWLER = register("howler",
+			EntityType.Builder.<HowlerEntity>of(HowlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(HowlerEntity::new).fireImmune().sized(0.8f, 2.4f));
 
 	private static <T extends Entity> RegistryObject<EntityType<T>> register(String registryname, EntityType.Builder<T> entityTypeBuilder) {
 		return REGISTRY.register(registryname, () -> (EntityType<T>) entityTypeBuilder.build(registryname));
@@ -59,6 +62,7 @@ public class EbrModEntities {
 			CentipedeEntity.init();
 			FlyEntity.init();
 			RatEntity.init();
+			HowlerEntity.init();
 		});
 	}
 
@@ -69,5 +73,6 @@ public class EbrModEntities {
 		event.put(CENTIPEDE.get(), CentipedeEntity.createAttributes().build());
 		event.put(FLY.get(), FlyEntity.createAttributes().build());
 		event.put(RAT.get(), RatEntity.createAttributes().build());
+		event.put(HOWLER.get(), HowlerEntity.createAttributes().build());
 	}
 }

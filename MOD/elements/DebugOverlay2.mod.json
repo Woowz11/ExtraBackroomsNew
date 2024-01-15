@@ -54,6 +54,23 @@
           "x": 15,
           "y": 44
         }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_return_player_value_debug_o4",
+          "text": {
+            "fixedValue": "",
+            "name": "ReturnPlayerValueDebugOverlayLightPower"
+          },
+          "color": {
+            "value": -3355444,
+            "falpha": 0.0
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 15,
+          "y": 62
+        }
       }
     ],
     "baseTexture": "",

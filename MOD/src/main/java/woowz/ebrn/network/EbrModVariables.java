@@ -97,6 +97,10 @@ public class EbrModVariables {
 				clone.sick_heightfear = original.sick_heightfear;
 				clone.sick_nicotine = original.sick_nicotine;
 				clone.ShiftPressed = original.ShiftPressed;
+				clone.bandage1 = original.bandage1;
+				clone.bandage2 = original.bandage2;
+				clone.bandage3 = original.bandage3;
+				clone.bandage4 = original.bandage4;
 			}
 		}
 
@@ -292,6 +296,10 @@ public class EbrModVariables {
 		public boolean ShiftPressed = false;
 		public String PlayerNickname = "\"\"";
 		public boolean FirstLogged = true;
+		public boolean bandage1 = false;
+		public boolean bandage2 = false;
+		public boolean bandage3 = false;
+		public boolean bandage4 = false;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -327,6 +335,10 @@ public class EbrModVariables {
 			nbt.putBoolean("ShiftPressed", ShiftPressed);
 			nbt.putString("PlayerNickname", PlayerNickname);
 			nbt.putBoolean("FirstLogged", FirstLogged);
+			nbt.putBoolean("bandage1", bandage1);
+			nbt.putBoolean("bandage2", bandage2);
+			nbt.putBoolean("bandage3", bandage3);
+			nbt.putBoolean("bandage4", bandage4);
 			return nbt;
 		}
 
@@ -356,6 +368,10 @@ public class EbrModVariables {
 			ShiftPressed = nbt.getBoolean("ShiftPressed");
 			PlayerNickname = nbt.getString("PlayerNickname");
 			FirstLogged = nbt.getBoolean("FirstLogged");
+			bandage1 = nbt.getBoolean("bandage1");
+			bandage2 = nbt.getBoolean("bandage2");
+			bandage3 = nbt.getBoolean("bandage3");
+			bandage4 = nbt.getBoolean("bandage4");
 		}
 	}
 
@@ -401,6 +417,10 @@ public class EbrModVariables {
 					variables.ShiftPressed = message.data.ShiftPressed;
 					variables.PlayerNickname = message.data.PlayerNickname;
 					variables.FirstLogged = message.data.FirstLogged;
+					variables.bandage1 = message.data.bandage1;
+					variables.bandage2 = message.data.bandage2;
+					variables.bandage3 = message.data.bandage3;
+					variables.bandage4 = message.data.bandage4;
 				}
 			});
 			context.setPacketHandled(true);

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_bandages",
+  "textures": {
+    "all": "ebr:block/bandages",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/bandages"
+  },
+  "render_type": "translucent"
+}

@@ -8,6 +8,7 @@ import woowz.ebrn.item.ItemSpiderItem;
 import woowz.ebrn.item.ItemScrewdriverItem;
 import woowz.ebrn.item.ItemRatItem;
 import woowz.ebrn.item.ItemPillWhiteItem;
+import woowz.ebrn.item.ItemPillRedItem;
 import woowz.ebrn.item.ItemPillOrangeItem;
 import woowz.ebrn.item.ItemPillItem;
 import woowz.ebrn.item.ItemKnifeItem;
@@ -58,6 +59,7 @@ import woowz.ebrn.item.ItemBottleColaItem;
 import woowz.ebrn.item.ItemBottleColaHalfItem;
 import woowz.ebrn.item.ItemBottleBloodItem;
 import woowz.ebrn.item.ItemBottleBloodHalfItem;
+import woowz.ebrn.item.ItemBandagesItem;
 import woowz.ebrn.EbrMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -510,6 +512,26 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_PAINTING_GENERATOR = block(EbrModBlocks.BLOCK_PAINTING_GENERATOR);
 	public static final RegistryObject<Item> BLOCK_DIRT_SLAB = block(EbrModBlocks.BLOCK_DIRT_SLAB);
 	public static final RegistryObject<Item> BLOCK_LINOLEUM_STAIRS = block(EbrModBlocks.BLOCK_LINOLEUM_STAIRS);
+	public static final RegistryObject<Item> ITEM_BANDAGES = REGISTRY.register("item_bandages", () -> new ItemBandagesItem());
+	public static final RegistryObject<Item> LAY_BANDAGES = block(EbrModBlocks.LAY_BANDAGES);
+	public static final RegistryObject<Item> ITEM_PILL_RED = REGISTRY.register("item_pill_red", () -> new ItemPillRedItem());
+	public static final RegistryObject<Item> LAY_PILL_RED = block(EbrModBlocks.LAY_PILL_RED);
+	public static final RegistryObject<Item> BLOCK_PICTURE_FAKE_SKY = block(EbrModBlocks.BLOCK_PICTURE_FAKE_SKY);
+	public static final RegistryObject<Item> BLOCK_CEILING_VENTILATION = block(EbrModBlocks.BLOCK_CEILING_VENTILATION);
+	public static final RegistryObject<Item> BLOCK_CEILING_VENTILATION_GENERATOR = block(EbrModBlocks.BLOCK_CEILING_VENTILATION_GENERATOR);
+	public static final RegistryObject<Item> BLOCK_OFFICE_CHAIR = block(EbrModBlocks.BLOCK_OFFICE_CHAIR);
+	public static final RegistryObject<Item> BLOCK_CONCRETE_1_CEILING = block(EbrModBlocks.BLOCK_CONCRETE_1_CEILING);
+	public static final RegistryObject<Item> HOWLER_SPAWN_EGG = REGISTRY.register("howler_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.HOWLER, -1, -16777216, new Item.Properties()));
+	public static final RegistryObject<Item> BLOCK_CHAIR = block(EbrModBlocks.BLOCK_CHAIR);
+	public static final RegistryObject<Item> BLOCK_PIPE_1 = block(EbrModBlocks.BLOCK_PIPE_1);
+	public static final RegistryObject<Item> BLOCK_PIPE_2 = block(EbrModBlocks.BLOCK_PIPE_2);
+	public static final RegistryObject<Item> BLOCK_PIPE_3 = block(EbrModBlocks.BLOCK_PIPE_3);
+	public static final RegistryObject<Item> BLOCK_PIPE_4 = block(EbrModBlocks.BLOCK_PIPE_4);
+	public static final RegistryObject<Item> BLOCK_PIPE_5 = block(EbrModBlocks.BLOCK_PIPE_5);
+	public static final RegistryObject<Item> BLOCK_PIPE_6 = block(EbrModBlocks.BLOCK_PIPE_6);
+	public static final RegistryObject<Item> BLOCK_PIPE_7 = block(EbrModBlocks.BLOCK_PIPE_7);
+	public static final RegistryObject<Item> BLOCK_PIPE_8 = block(EbrModBlocks.BLOCK_PIPE_8);
+	public static final RegistryObject<Item> BLOCK_PIPE_8_VALVE = block(EbrModBlocks.BLOCK_PIPE_8_VALVE);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));

@@ -6,6 +6,7 @@ package woowz.ebrn.init;
 
 import woowz.ebrn.client.model.Modelspider;
 import woowz.ebrn.client.model.Modelrat;
+import woowz.ebrn.client.model.Modelhowler;
 import woowz.ebrn.client.model.Modelfly;
 import woowz.ebrn.client.model.Modelcockroach;
 import woowz.ebrn.client.model.Modelcentipede;
@@ -23,6 +24,7 @@ public class EbrModModels {
 		event.registerLayerDefinition(Modelrat.LAYER_LOCATION, Modelrat::createBodyLayer);
 		event.registerLayerDefinition(Modelcockroach.LAYER_LOCATION, Modelcockroach::createBodyLayer);
 		event.registerLayerDefinition(Modelspider.LAYER_LOCATION, Modelspider::createBodyLayer);
+		event.registerLayerDefinition(Modelhowler.LAYER_LOCATION, Modelhowler::createBodyLayer);
 		event.registerLayerDefinition(Modelfly.LAYER_LOCATION, Modelfly::createBodyLayer);
 	}
 }

@@ -322,6 +322,20 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_PAINTING_9.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_DIRT_SLAB.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_LINOLEUM_STAIRS.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PICTURE_FAKE_SKY.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_VENTILATION.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_OFFICE_CHAIR.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CONCRETE_1_CEILING.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CHAIR.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_1.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_3.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_4.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_5.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_6.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_7.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_8.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_8_VALVE.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -379,6 +393,8 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.ITEM_FORK.get());
 					tabData.accept(EbrModItems.ITEM_CAN_OPENER.get());
 					tabData.accept(EbrModItems.ITEM_SCREWDRIVER.get());
+					tabData.accept(EbrModItems.ITEM_BANDAGES.get());
+					tabData.accept(EbrModItems.ITEM_PILL_RED.get());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_lays"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_lays")).icon(() -> new ItemStack(EbrModBlocks.LAY_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -440,6 +456,8 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_1.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_CHOCOLADE_1_HALF.get().asItem());
 					tabData.accept(EbrModBlocks.LAY_SCREWDRIVER.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_BANDAGES.get().asItem());
+					tabData.accept(EbrModBlocks.LAY_PILL_RED.get().asItem());
 				})
 
 		);
@@ -454,6 +472,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_3_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_TRASH_GENERATOR_UNDERWATER.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PAINTING_GENERATOR.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_CEILING_VENTILATION_GENERATOR.get().asItem());
 				})
 
 		);
@@ -464,6 +483,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.CENTIPEDE_SPAWN_EGG.get());
 					tabData.accept(EbrModItems.FLY_SPAWN_EGG.get());
 					tabData.accept(EbrModItems.RAT_SPAWN_EGG.get());
+					tabData.accept(EbrModItems.HOWLER_SPAWN_EGG.get());
 				}).withSearchBar());
 	}
 }

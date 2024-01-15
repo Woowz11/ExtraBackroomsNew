@@ -170,6 +170,23 @@
           "x": 15,
           "y": 161
         }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_return_player_value_debug_o9",
+          "text": {
+            "fixedValue": "",
+            "name": "ReturnPlayerValueDebugOverlayOxygen"
+          },
+          "color": {
+            "value": -3355444,
+            "falpha": 0.0
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 15,
+          "y": 179
+        }
       }
     ],
     "baseTexture": "",

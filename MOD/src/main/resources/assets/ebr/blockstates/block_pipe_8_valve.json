@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_pipe_8_valve"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_pipe_8_valve",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_pipe_8_valve",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_pipe_8_valve",
+      "y": 270
+    }
+  }
+}

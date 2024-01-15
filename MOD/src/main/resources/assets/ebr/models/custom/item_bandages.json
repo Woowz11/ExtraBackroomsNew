@@ -1,0 +1,201 @@
+{
+  "credit": "Specially for Blood Raw Texture Pack! By Woowz11",
+  "elements": [
+    {
+      "from": [
+        8.5,
+        0,
+        4.5
+      ],
+      "to": [
+        10.5,
+        2,
+        11.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            3,
+            14,
+            5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            2,
+            7,
+            4,
+            14
+          ],
+          "rotation": 90,
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            12,
+            3,
+            14,
+            5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            6,
+            14,
+            8,
+            7
+          ],
+          "rotation": 90,
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0,
+            7,
+            2,
+            14
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            4,
+            14,
+            6,
+            7
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        0.1,
+        4.5
+      ],
+      "to": [
+        8.5,
+        0.1,
+        11.5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            16,
+            16,
+            13,
+            9
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            16,
+            9,
+            13,
+            16
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        70.97,
+        5.85,
+        92.53
+      ],
+      "translation": [
+        -5.5,
+        -1.75,
+        -0.25
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        70.97,
+        5.85,
+        92.53
+      ],
+      "translation": [
+        -5.5,
+        -1.75,
+        -0.25
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        68.03,
+        -29.9,
+        79.14
+      ],
+      "translation": [
+        -3.75,
+        4.75,
+        -0.25
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        68.03,
+        -29.9,
+        79.14
+      ],
+      "translation": [
+        -3.75,
+        4.75,
+        -0.25
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        5.25,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        54.68,
+        -15.48,
+        14.23
+      ],
+      "translation": [
+        -3.75,
+        8.5,
+        0
+      ],
+      "scale": [
+        1.85742,
+        1.85742,
+        1.85742
+      ]
+    }
+  }
+}

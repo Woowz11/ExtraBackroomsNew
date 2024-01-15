@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/model_pipe_full",
+  "textures": {
+    "all": "ebr:block/pipe1",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/pipe1",
+    "1": "ebr:block/pipe1_top"
+  },
+  "render_type": "solid"
+}

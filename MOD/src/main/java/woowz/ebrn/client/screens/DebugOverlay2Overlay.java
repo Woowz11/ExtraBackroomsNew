@@ -3,6 +3,7 @@ package woowz.ebrn.client.screens;
 
 import woowz.ebrn.procedures.ShowDebugOverlay2Procedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayLiquidPainTimerProcedure;
+import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayLightPowerProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayEatNutsProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayDrinkPainProcedure;
 
@@ -45,6 +46,9 @@ public class DebugOverlay2Overlay {
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
 					ReturnPlayerValueDebugOverlayEatNutsProcedure.execute(entity), 15, 44, -3355444);
+			Minecraft.getInstance().font.draw(event.getPoseStack(),
+
+					ReturnPlayerValueDebugOverlayLightPowerProcedure.execute(world, x, y, z), 15, 62, -3355444);
 		}
 	}
 }

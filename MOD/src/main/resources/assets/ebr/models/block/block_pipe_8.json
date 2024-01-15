@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_pipe_valve1",
+  "textures": {
+    "all": "ebr:block/pipe8",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/pipe8"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,17 @@
+package woowz.ebrn.procedures;
+
+import woowz.ebrn.network.EbrModVariables;
+
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+
+public class PillRedProcedure {
+	public static void execute(Entity entity) {
+		if (entity == null)
+			return;
+		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
+			if (entity instanceof LivingEntity _entity)
+				_entity.setHealth((float) Math.min((entity instanceof LivingEntity _livEnt ? _livEnt.getHealth() : -1) + 2, entity instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1));
+		}
+	}
+}

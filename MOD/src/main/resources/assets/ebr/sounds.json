@@ -6,5 +6,101 @@
         "stream": false
       }
     ]
+  },
+  "howler.living": {
+    "sounds": [
+      {
+        "name": "ebr:1",
+        "stream": false
+      },
+      {
+        "name": "ebr:2",
+        "stream": false
+      },
+      {
+        "name": "ebr:3",
+        "stream": false
+      },
+      {
+        "name": "ebr:4",
+        "stream": false
+      },
+      {
+        "name": "ebr:5",
+        "stream": false
+      },
+      {
+        "name": "ebr:6",
+        "stream": false
+      },
+      {
+        "name": "ebr:7",
+        "stream": false
+      },
+      {
+        "name": "ebr:8",
+        "stream": false
+      },
+      {
+        "name": "ebr:9",
+        "stream": false
+      },
+      {
+        "name": "ebr:10",
+        "stream": false
+      },
+      {
+        "name": "ebr:11",
+        "stream": false
+      },
+      {
+        "name": "ebr:12",
+        "stream": false
+      },
+      {
+        "name": "ebr:13",
+        "stream": false
+      },
+      {
+        "name": "ebr:14",
+        "stream": false
+      },
+      {
+        "name": "ebr:15",
+        "stream": false
+      },
+      {
+        "name": "ebr:16",
+        "stream": false
+      },
+      {
+        "name": "ebr:17",
+        "stream": false
+      },
+      {
+        "name": "ebr:18",
+        "stream": false
+      },
+      {
+        "name": "ebr:19",
+        "stream": false
+      },
+      {
+        "name": "ebr:20",
+        "stream": false
+      }
+    ]
+  },
+  "howler.hurt": {
+    "sounds": [
+      {
+        "name": "ebr:1",
+        "stream": false
+      },
+      {
+        "name": "ebr:2",
+        "stream": false
+      }
+    ]
   }
 }

@@ -43,6 +43,11 @@ public class PlayerForeachProcedure {
 			}
 			if ((entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
 				PlayerSurvivalUpdateProcedure.execute(world, entityiterator.getX(), entityiterator.getY(), entityiterator.getZ(), entityiterator);
+				if (EbrModVariables.MapVariables.get(world).public_ebr) {
+					if (Math.random() > 0.99) {
+						EntitiesSpawnProcedure.execute(world, (entityiterator.getX()), (entityiterator.getY()), (entityiterator.getZ()));
+					}
+				}
 			}
 		}
 	}

@@ -19,20 +19,25 @@ public class CustomFOVProcedure {
 		try {
 			ClientLevel clientLevel = Minecraft.getInstance().level;
 			Entity entity = event.getCamera().getEntity();
-			execute(event, event);
+			execute(event, entity, event.getFOV(), event);
 		} catch (Exception e) {
 		}
 	}
 
-	public static void execute(ViewportEvent viewport) {
-		execute(null, viewport);
+	public static void execute(Entity entity, double fov, ViewportEvent viewport) {
+		execute(null, entity, fov, viewport);
 	}
 
-	private static void execute(@Nullable Event event, ViewportEvent viewport) {
-		if (viewport == null)
+	private static void execute(@Nullable Event event, Entity entity, double fov, ViewportEvent viewport) {
+		if (entity == null || viewport == null)
 			return;
+		double result = 0;
+		result = Math.max(Math.min(fov, 80), 60);
+		if (entity.isUnderWater()) {
+			result = result - 10;
+		}
 		if (viewport instanceof ViewportEvent.ComputeFov _computeFov) {
-			_computeFov.setFOV(70);
+			_computeFov.setFOV(result);
 		}
 	}
 }

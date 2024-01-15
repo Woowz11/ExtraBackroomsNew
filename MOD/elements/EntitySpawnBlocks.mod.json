@@ -1,0 +1,28 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Blocks",
+    "items": [],
+    "blocks": [
+      {
+        "value": "CUSTOM:BlockMetalPlatform"
+      },
+      {
+        "value": "CUSTOM:BlockMetalPtalform1"
+      },
+      {
+        "value": "CUSTOM:LayCeiling8"
+      },
+      {
+        "value": "CUSTOM:BlockTable"
+      }
+    ],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "entity_spawn_blocks",
+    "namespace": "mod"
+  }
+}

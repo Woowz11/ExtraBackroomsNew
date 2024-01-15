@@ -175,5 +175,11 @@ public class PlaceItemList0Procedure {
 		if (EbrModItems.ITEM_SCREWDRIVER.get() == itemstackiterator.getItem()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_SCREWDRIVER.get().defaultBlockState(), 3);
 		}
+		if (EbrModItems.ITEM_BANDAGES.get() == itemstackiterator.getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_BANDAGES.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_PILL_RED.get() == itemstackiterator.getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_PILL_RED.get().defaultBlockState(), 3);
+		}
 	}
 }

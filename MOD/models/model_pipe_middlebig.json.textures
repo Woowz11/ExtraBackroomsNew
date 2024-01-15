@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "pipe4"
+      },
+      "name": "default"
+    },
+    "default1": {
+      "map": {
+        "0": "pipe6"
+      },
+      "name": "default1"
+    }
+  }
+}

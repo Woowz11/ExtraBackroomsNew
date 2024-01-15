@@ -11122,6 +11122,14 @@
         ],
         "dependencies": [
           {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "fov",
+            "type": "number"
+          },
+          {
             "name": "viewport",
             "type": "viewport"
           }
@@ -11721,6 +11729,612 @@
         ]
       },
       "path": "~/Blocks"
+    },
+    {
+      "name": "ItemBandages",
+      "type": "item",
+      "sortid": 639,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_bandages",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/item_bandages.json",
+          "src/main/java/woowz/ebrn/item/ItemBandagesItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "UseBandages",
+      "type": "procedure",
+      "sortid": 640,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "use_bandages",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/UseBandagesProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Items/Use/Medicine"
+    },
+    {
+      "name": "LayBandages",
+      "type": "block",
+      "sortid": 641,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_bandages",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/lay_bandages.json",
+          "src/main/java/woowz/ebrn/block/LayBandagesBlock.java",
+          "src/main/resources/assets/ebr/models/item/lay_bandages.json",
+          "src/main/resources/assets/ebr/blockstates/lay_bandages.json"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "ItemPillRed",
+      "type": "item",
+      "sortid": 642,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "item_pill_red",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/item_pill_red.json",
+          "src/main/java/woowz/ebrn/item/ItemPillRedItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "PillRed",
+      "type": "procedure",
+      "sortid": 643,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pill_red",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/PillRedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Items/Food"
+    },
+    {
+      "name": "LayPillRed",
+      "type": "block",
+      "sortid": 644,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lay_pill_red",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/blockstates/lay_pill_red.json",
+          "src/main/resources/assets/ebr/models/item/lay_pill_red.json",
+          "src/main/java/woowz/ebrn/block/LayPillRedBlock.java",
+          "src/main/resources/assets/ebr/models/block/lay_pill_red.json"
+        ]
+      },
+      "path": "~/Blocks/LayItems"
+    },
+    {
+      "name": "BlockPictureFakeSky",
+      "type": "block",
+      "sortid": 645,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_picture_fake_sky",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_picture_fake_sky.json",
+          "src/main/resources/assets/ebr/blockstates/block_picture_fake_sky.json",
+          "src/main/resources/assets/ebr/models/block/block_picture_fake_sky.json",
+          "src/main/java/woowz/ebrn/block/BlockPictureFakeSkyBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCeilingVentilation",
+      "type": "block",
+      "sortid": 646,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_ceiling_ventilation",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_ceiling_ventilation.json",
+          "src/main/resources/assets/ebr/models/item/block_ceiling_ventilation.json",
+          "src/main/java/woowz/ebrn/block/BlockCeilingVentilationBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_ceiling_ventilation.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockCeilingVentilationGenerator",
+      "type": "block",
+      "sortid": 647,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_ceiling_ventilation_generator",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_ceiling_ventilation_generator.json",
+          "src/main/resources/assets/ebr/models/block/block_ceiling_ventilation_generator.json",
+          "src/main/resources/assets/ebr/blockstates/block_ceiling_ventilation_generator.json",
+          "src/main/java/woowz/ebrn/block/BlockCeilingVentilationGeneratorBlock.java"
+        ]
+      },
+      "path": "~/Blocks/Generators"
+    },
+    {
+      "name": "EntitiesSpawn",
+      "type": "procedure",
+      "sortid": 648,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "entities_spawn",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/EntitiesSpawnProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Base/EntitiesSpawn"
+    },
+    {
+      "name": "CheckEntitiesFloor",
+      "type": "procedure",
+      "sortid": 650,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "check_entities_floor",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/CheckEntitiesFloorProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Base/EntitiesSpawn"
+    },
+    {
+      "name": "SpawnEntity",
+      "type": "procedure",
+      "sortid": 651,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spawn_entity",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/SpawnEntityProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Base/EntitiesSpawn"
+    },
+    {
+      "name": "EBREntitiesSpawn",
+      "type": "command",
+      "sortid": 652,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ebr_entities_spawn",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/command/EBREntitiesSpawnCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "SpawnEntitiesCommand",
+      "type": "procedure",
+      "sortid": 653,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spawn_entities_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/SpawnEntitiesCommandProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Commands/Procedures"
+    },
+    {
+      "name": "EntitySpawnBlocks",
+      "type": "tag",
+      "sortid": 654,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "entity_spawn_blocks",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ebr/tags/blocks/entity_spawn_blocks.json"
+        ]
+      },
+      "path": "~/Tags"
+    },
+    {
+      "name": "ReturnPlayerValueDebugOverlayOxygen",
+      "type": "procedure",
+      "sortid": 655,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "return_player_value_debug_overlay_oxygen",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/ReturnPlayerValueDebugOverlayOxygenProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Overlays/Procedures"
+    },
+    {
+      "name": "ReturnPlayerValueDebugOverlayLightPower",
+      "type": "procedure",
+      "sortid": 657,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "return_player_value_debug_overlay_light_power",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/woowz/ebrn/procedures/ReturnPlayerValueDebugOverlayLightPowerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Overlays/Procedures"
+    },
+    {
+      "name": "BlockOfficeChair",
+      "type": "block",
+      "sortid": 658,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_office_chair",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockOfficeChairBlock.java",
+          "src/main/resources/assets/ebr/blockstates/block_office_chair.json",
+          "src/main/resources/assets/ebr/models/block/block_office_chair.json",
+          "src/main/resources/assets/ebr/models/item/block_office_chair.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockConcrete1Ceiling",
+      "type": "block",
+      "sortid": 659,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_concrete_1_ceiling",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockConcrete1CeilingBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_concrete_1_ceiling.json",
+          "src/main/resources/assets/ebr/blockstates/block_concrete_1_ceiling.json",
+          "src/main/resources/assets/ebr/models/item/block_concrete_1_ceiling.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "Howler",
+      "type": "livingentity",
+      "sortid": 660,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "howler",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/entity/HowlerEntity.java",
+          "src/main/resources/assets/ebr/models/item/howler_spawn_egg.json",
+          "src/main/java/woowz/ebrn/client/renderer/HowlerRenderer.java"
+        ]
+      },
+      "path": "~/Entities"
+    },
+    {
+      "name": "BlockChair",
+      "type": "block",
+      "sortid": 661,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_chair",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockChairBlock.java",
+          "src/main/resources/assets/ebr/models/block/block_chair.json",
+          "src/main/resources/assets/ebr/blockstates/block_chair.json",
+          "src/main/resources/assets/ebr/models/item/block_chair.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockPipe1",
+      "type": "block",
+      "sortid": 662,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_pipe_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_pipe_1.json",
+          "src/main/java/woowz/ebrn/block/BlockPipe1Block.java",
+          "src/main/resources/assets/ebr/blockstates/block_pipe_1.json",
+          "src/main/resources/assets/ebr/models/item/block_pipe_1.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockPipe2",
+      "type": "block",
+      "sortid": 663,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_pipe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_pipe_2.json",
+          "src/main/resources/assets/ebr/blockstates/block_pipe_2.json",
+          "src/main/java/woowz/ebrn/block/BlockPipe2Block.java",
+          "src/main/resources/assets/ebr/models/block/block_pipe_2.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockPipe3",
+      "type": "block",
+      "sortid": 664,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_pipe_3",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockPipe3Block.java",
+          "src/main/resources/assets/ebr/models/item/block_pipe_3.json",
+          "src/main/resources/assets/ebr/blockstates/block_pipe_3.json",
+          "src/main/resources/assets/ebr/models/block/block_pipe_3.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockPipe4",
+      "type": "block",
+      "sortid": 665,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_pipe_4",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/block/block_pipe_4.json",
+          "src/main/resources/assets/ebr/models/item/block_pipe_4.json",
+          "src/main/java/woowz/ebrn/block/BlockPipe4Block.java",
+          "src/main/resources/assets/ebr/blockstates/block_pipe_4.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockPipe5",
+      "type": "block",
+      "sortid": 666,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_pipe_5",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_pipe_5.json",
+          "src/main/resources/assets/ebr/models/block/block_pipe_5.json",
+          "src/main/resources/assets/ebr/blockstates/block_pipe_5.json",
+          "src/main/java/woowz/ebrn/block/BlockPipe5Block.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockPipe6",
+      "type": "block",
+      "sortid": 667,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_pipe_6",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockPipe6Block.java",
+          "src/main/resources/assets/ebr/blockstates/block_pipe_6.json",
+          "src/main/resources/assets/ebr/models/item/block_pipe_6.json",
+          "src/main/resources/assets/ebr/models/block/block_pipe_6.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockPipe7",
+      "type": "block",
+      "sortid": 668,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_pipe_7",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockPipe7Block.java",
+          "src/main/resources/assets/ebr/blockstates/block_pipe_7.json",
+          "src/main/resources/assets/ebr/models/item/block_pipe_7.json",
+          "src/main/resources/assets/ebr/models/block/block_pipe_7.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockPipe8",
+      "type": "block",
+      "sortid": 669,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_pipe_8",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ebr/models/item/block_pipe_8.json",
+          "src/main/resources/assets/ebr/models/block/block_pipe_8.json",
+          "src/main/java/woowz/ebrn/block/BlockPipe8Block.java",
+          "src/main/resources/assets/ebr/blockstates/block_pipe_8.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "BlockPipe8Valve",
+      "type": "block",
+      "sortid": 670,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_pipe_8_valve",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/ebrn/block/BlockPipe8ValveBlock.java",
+          "src/main/resources/assets/ebr/models/item/block_pipe_8_valve.json",
+          "src/main/resources/assets/ebr/models/block/block_pipe_8_valve.json",
+          "src/main/resources/assets/ebr/blockstates/block_pipe_8_valve.json"
+        ]
+      },
+      "path": "~/Blocks"
     }
   ],
   "variable_elements": [
@@ -11867,6 +12481,30 @@
       "type": "logic",
       "scope": "map",
       "value": "false"
+    },
+    {
+      "name": "bandage1",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
+    },
+    {
+      "name": "bandage2",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
+    },
+    {
+      "name": "bandage3",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
+    },
+    {
+      "name": "bandage4",
+      "type": "logic",
+      "scope": "player_lifetime",
+      "value": "false"
     }
   ],
   "sound_elements": [
@@ -11876,6 +12514,42 @@
         "empty"
       ],
       "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "howler.living",
+      "files": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "category": "hostile",
+      "subtitle": ""
+    },
+    {
+      "name": "howler.hurt",
+      "files": [
+        "1",
+        "2"
+      ],
+      "category": "hostile",
       "subtitle": ""
     }
   ],
@@ -11929,8 +12603,12 @@
       "gui.ebr.main_menu_show_nickname.label_your_nickname_test": "Your nickname: TEST",
       "item.ebr.item_centipede": "Сколопендра",
       "block.ebr.block_metal_steps": "Металлические ступеньки (ржавые)",
+      "block.ebr.block_pipe_7": "Труба (металлическая)",
       "item.ebr.item_can_opener": "Открывашка",
+      "block.ebr.block_pipe_8": "Труба (стальная)",
       "block.ebr.block_wallpaper_7_slab": "Обои (тёмные) (плита)",
+      "block.ebr.block_pipe_5": "Труба (пурпурная)",
+      "block.ebr.block_pipe_6": "Труба (пластмассовая)",
       "block.ebr.block_ceiling": "Потолок",
       "item.ebr.item_bottle_juice_half": "Бутылка с жидкостью",
       "item.ebr.item_rat": "Труп мыши",
@@ -11940,7 +12618,12 @@
       "block.ebr.block_wallpaper_top_carpet_stairs": "Обои (сверху ковёр) (ступеньки)",
       "block.ebr.block_concrete_bottom_concrete_2": "Бетон (снизу бетон (жёлтый))",
       "block.ebr.block_wallpaper_top_carpet_2": "Обои (сверху ковёр (тёмный))",
+      "block.ebr.block_pipe_3": "Труба (светлая-ржавая)",
       "effect.ebr.bleeding": "Кровотечение",
+      "block.ebr.block_pipe_4": "Труба (тёмная)",
+      "subtitles.howler.living": "",
+      "block.ebr.block_pipe_1": "Большая труба (сплошная)",
+      "block.ebr.block_pipe_2": "Труба",
       "item_group.ebr.ebr_category_generators": "Генераторы",
       "block.ebr.block_bricks_top_concrete_2": "Кирпичи (сверху бетон (жёлтый))",
       "block.ebr.block_wallpaper_top_planks_3": "Обои (сверху доски (ель))",
@@ -11971,6 +12654,7 @@
       "block.ebr.block_wallpaper_panel": "Обои (панель)",
       "item.ebr.item_fly": "Муха",
       "entity.ebr.rat": "Мышь",
+      "block.ebr.block_pipe_8_valve": "Труба (стальная) (с вентилем)",
       "item.ebr.item_bottle_pain_half": "Бутылка с жидкостью",
       "block.ebr.block_wallpaper_15_bottom": "Обои (голубые) (плинтус)",
       "block.ebr.block_wallpaper_9_bottom_concrete_1": "Обои (серые, пустые) (снизу бетон (тёмный))",
@@ -11983,6 +12667,7 @@
       "block.ebr.block_door_open": "Дверь (ржавая) (открытая)",
       "block.ebr.block_wallpaper_bottom_3_slab_vertical_slim": "Обои (плинтус) (повёрнутая тонкая плита)",
       "block.ebr.block_concrete_2_slab": "Бетон (жёлтый) (плита)",
+      "block.ebr.lay_pill_red": "Л. Предмет (красная таблетка)",
       "block.ebr.block_wallpaper_3_slab": "Обои (пустые) (плита)",
       "item.ebr.item_chocolade_bar": "Шоколадный батончик",
       "block.ebr.block_wallpaper_top_carpet_bottom_ceiling": "Обои (сверху ковёр) (снизу потолок)",
@@ -12042,6 +12727,7 @@
       "block.ebr.block_ladder_1": "Лестница (ржавая)",
       "block.ebr.lay_screwdriver": "Л. Предмет (отвёртка)",
       "block.ebr.block_dirt_slab": "Земля (плита)",
+      "item.ebr.howler_spawn_egg": "Ховлер Spawn Egg",
       "block.ebr.block_wallpaper_wall": "Обои (стена)",
       "block.ebr.lay_rat": "Л. Предмет (труп мыши)",
       "block.ebr.block_walllamp_fluorescent": "Настенная лампа (люминесцентная)",
@@ -12118,6 +12804,7 @@
       "item.ebr.item_chips": "Чипсы",
       "death.attack.damage_bleeding.item": "%1$s was killed by %2$s using %3$s",
       "block.ebr.block_sofa_right": "Диван (право)",
+      "block.ebr.block_ceiling_ventilation": "Потолок с вентиляцией",
       "block.ebr.block_wallpaper_3_cube_tube": "Обои (пустые) (столб)",
       "block.ebr.block_metal_steps_railing_left": "Металлические ступеньки (ржавые) (с перилами (слева))",
       "block.ebr.block_tiles_4": "Плитка (голубая)",
@@ -12180,8 +12867,10 @@
       "block.ebr.lay_ceiling_6": "Л. Предмет (6 потолочной плиты)",
       "block.ebr.lay_ceiling_3": "Л. Предмет (3 потолочной плиты)",
       "block.ebr.lay_ceiling_4": "Л. Предмет (4 потолочной плиты)",
+      "block.ebr.block_chair": "Стул",
       "block.ebr.lay_ceiling": "Л. Предмет (Потолочная плита)",
       "block.ebr.lay_bottle_blood": "Л. Предмет (бутылка с кровью)",
+      "entity.ebr.howler": "Ховлер",
       "block.ebr.block_bricks_front_wallpaper_9": "Кирпичи (спереди обои (серые, пустые))",
       "block.ebr.block_bricks": "Кирпичи",
       "block.ebr.block_concrete": "Бетон",
@@ -12229,11 +12918,13 @@
       "block.ebr.block_wallpaper_wall_corner": "Обои (угол)",
       "block.ebr.block_concrete_wall": "Бетон (стена)",
       "block.ebr.block_wallpaper_6_stairs": "Обои (тёмные, пустые) (ступеньки)",
+      "item.ebr.item_bandages": "Бинты",
       "block.ebr.block_planks_1": "Доски (берёза)",
       "block.ebr.block_concrete_2_stairs_vertical": "Бетон (жёлтый) (повёрнутая лестница)",
       "block.ebr.block_wallpaper_8_slab": "Обои (серые) (плита)",
       "block.ebr.block_wallpaper_slab": "Обои (плита)",
       "block.ebr.block_concrete_slab_vertical": "Бетон (повёрнутая плита)",
+      "item.ebr.item_pill_red": "Таблетка",
       "block.ebr.block_concrete_bottom_ceiling_1": "Бетон (снизу потолок (инвертированный))",
       "block.ebr.block_wallpaper_3_wall_bottom": "Обои (пустые) (стена плита)",
       "block.ebr.block_planks_3": "Доски (ель)",
@@ -12262,6 +12953,7 @@
       "block.ebr.block_wallpaper_3_wall_top_half": "Обои (пустые) (половина плиты сверху)",
       "block.ebr.lay_bottle_mindal": "Л. Предмет (бутылка с миндальной водой)",
       "item.ebr.item_can_open": "Консерва",
+      "block.ebr.lay_bandages": "Л. Предмет (бинты)",
       "block.ebr.block_concrete_stairs": "Бетон (ступеньки)",
       "subtitles.empty": "",
       "block.ebr.block_concrete_1_stairs": "Бетон (тёмный) (ступеньки)",
@@ -12280,8 +12972,10 @@
       "block.ebr.block_railing_1_right": "Лестничные перила (правые)",
       "block.ebr.block_black": "Чёрный",
       "block.ebr.block_walllamp_candle": "Настенная лампа (свеча)",
+      "subtitles.howler.hurt": "",
       "block.ebr.block_concrete_3_wall_top_half": "Бетон (светлый) (половина плиты сверху)",
       "block.ebr.block_wallpaper_15_bottom_front_wallpaper": "Обои (голубые) (плинтус) (спереди обои)",
+      "block.ebr.block_office_chair": "Офисный стул",
       "block.ebr.lay_bottle_cola": "Л. Предмет (бутылка с колой)",
       "item.ebr.item_bottle_water_dirty_half": "Бутылка с жидкостью",
       "effect.ebr.shaking": "Тряска",
@@ -12311,6 +13005,7 @@
       "block.ebr.lay_chocolade": "Л. Предмет (плитка шоколадки)",
       "block.ebr.block_concrete_1_wall_top_half": "Бетон (тёмный) (половина плиты сверху)",
       "item.ebr.item_ceiling_2": "Потолочная плитка",
+      "block.ebr.block_ceiling_ventilation_generator": "Потолок с вентиляцией [ГЕНЕРАТОР]",
       "item.ebr.item_ceiling_3": "Потолочная плитка",
       "block.ebr.block_concrete_3_stairs_vertical": "Бетон (светлый) (повёрнутая лестница)",
       "block.ebr.block_door_1_open": "Дверь (открытая)",
@@ -12323,6 +13018,7 @@
       "block.ebr.block_concrete_wall_top_half": "Бетон (половина плиты сверху)",
       "block.ebr.block_concrete_1_slab_vertical": "Бетон (тёмный) (повёрнутая плита)",
       "block.ebr.block_door_2_mirrored": "Дверь (с окном) (отзеркаленная)",
+      "block.ebr.block_concrete_1_ceiling": "Бетон (тёмный, потолок)",
       "block.ebr.block_wallpaper_3_bottom_ceiling_1": "Обои (пустые) (снизу потолок (инвертированный))",
       "block.ebr.block_tiles": "Плитка",
       "block.ebr.block_door_3_mirrored_open": "Дверь (тёмная) (отзеркаленная) (открытая)",
@@ -12330,6 +13026,7 @@
       "block.ebr.block_metal_railing_1": "Перила",
       "gui.ebr.nutritional_window.tooltip_pokazatiel_tiempieratury": "Показатель температуры",
       "block.ebr.block_carpet_stairs": "Ковёр (ступеньки)",
+      "block.ebr.block_picture_fake_sky": "Картинка (ненастоящее небо)",
       "block.ebr.block_wallpaper_bottom_tiles": "Обои (снизу плитка)",
       "block.ebr.block_concrete_3_slab_vertical": "Бетон (светлый) (повёрнутая плита)",
       "block.ebr.block_walllamp_rivoli": "Настенная лампа (бра)",
@@ -12385,6 +13082,15 @@
           {
             "name": "Attack",
             "children": []
+          },
+          {
+            "name": "EntitiesSpawn",
+            "children": [
+              {
+                "name": "Biomes",
+                "children": []
+              }
+            ]
           }
         ]
       },
@@ -12450,7 +13156,12 @@
           },
           {
             "name": "Use",
-            "children": []
+            "children": [
+              {
+                "name": "Medicine",
+                "children": []
+              }
+            ]
           }
         ]
       },
