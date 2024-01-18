@@ -76,7 +76,7 @@
     },
     "colorOnMap": "DEFAULT",
     "creativePickItem": {
-      "value": ""
+      "value": "CUSTOM:BlockDoorMirrored"
     },
     "offsetType": "NONE",
     "aiPathNodeType": "DEFAULT",

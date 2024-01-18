@@ -61,6 +61,12 @@ public class DoorProcedureProcedure {
 		if (EbrModBlocks.BLOCK_DOOR_3_MIRRORED_OPEN.get() == blockstate.getBlock()) {
 			result = EbrModBlocks.BLOCK_DOOR_3_MIRRORED.get().defaultBlockState();
 		}
+		if (EbrModBlocks.BLOCK_TRAPDOOR.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_TRAPDOOR_OPEN.get().defaultBlockState();
+		}
+		if (EbrModBlocks.BLOCK_TRAPDOOR_OPEN.get() == blockstate.getBlock()) {
+			result = EbrModBlocks.BLOCK_TRAPDOOR.get().defaultBlockState();
+		}
 		{
 			BlockPos _bp = BlockPos.containing(x, y, z);
 			BlockState _bs = result;

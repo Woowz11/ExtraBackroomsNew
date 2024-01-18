@@ -76,7 +76,7 @@
     },
     "colorOnMap": "DEFAULT",
     "creativePickItem": {
-      "value": ""
+      "value": "CUSTOM:BlockDoor3"
     },
     "offsetType": "NONE",
     "aiPathNodeType": "DEFAULT",

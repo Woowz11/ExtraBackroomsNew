@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_trapdoor_open",
+  "textures": {
+    "all": "ebr:block/trapdoor",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/trapdoor"
+  },
+  "render_type": "translucent"
+}

@@ -7,98 +7,98 @@
       }
     ]
   },
-  "howler.living": {
+  "howler.hurt": {
     "sounds": [
       {
-        "name": "ebr:1",
+        "name": "ebr:ebr.entities.howler.hurt",
         "stream": false
       },
       {
-        "name": "ebr:2",
-        "stream": false
-      },
-      {
-        "name": "ebr:3",
-        "stream": false
-      },
-      {
-        "name": "ebr:4",
-        "stream": false
-      },
-      {
-        "name": "ebr:5",
-        "stream": false
-      },
-      {
-        "name": "ebr:6",
-        "stream": false
-      },
-      {
-        "name": "ebr:7",
-        "stream": false
-      },
-      {
-        "name": "ebr:8",
-        "stream": false
-      },
-      {
-        "name": "ebr:9",
-        "stream": false
-      },
-      {
-        "name": "ebr:10",
-        "stream": false
-      },
-      {
-        "name": "ebr:11",
-        "stream": false
-      },
-      {
-        "name": "ebr:12",
-        "stream": false
-      },
-      {
-        "name": "ebr:13",
-        "stream": false
-      },
-      {
-        "name": "ebr:14",
-        "stream": false
-      },
-      {
-        "name": "ebr:15",
-        "stream": false
-      },
-      {
-        "name": "ebr:16",
-        "stream": false
-      },
-      {
-        "name": "ebr:17",
-        "stream": false
-      },
-      {
-        "name": "ebr:18",
-        "stream": false
-      },
-      {
-        "name": "ebr:19",
-        "stream": false
-      },
-      {
-        "name": "ebr:20",
+        "name": "ebr:ebr.entities.howler.hurt1",
         "stream": false
       }
     ]
   },
-  "howler.hurt": {
+  "howler.living": {
     "sounds": [
       {
-        "name": "ebr:1",
+        "name": "ebr:ebr.entities.howler.living",
         "stream": false
       },
       {
-        "name": "ebr:2",
+        "name": "ebr:ebr.entities.howler.living1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living2",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living3",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living4",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living5",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living6",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living7",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living8",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living9",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living10",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living11",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living12",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living13",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living14",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living15",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living16",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living17",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living18",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.howler.living19",
         "stream": false
       }
     ]

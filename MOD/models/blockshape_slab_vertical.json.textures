@@ -97,6 +97,13 @@
         "2": "carpet"
       },
       "name": "carpet"
+    },
+    "yellow": {
+      "map": {
+        "1": "wallpaper11",
+        "2": "wallpaper11"
+      },
+      "name": "yellow"
     }
   }
 }

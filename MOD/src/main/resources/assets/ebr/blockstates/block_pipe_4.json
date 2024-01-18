@@ -14,6 +14,14 @@
     "facing=west": {
       "model": "ebr:block/block_pipe_4",
       "y": 270
+    },
+    "facing=up": {
+      "model": "ebr:block/block_pipe_4",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "ebr:block/block_pipe_4",
+      "x": 90
     }
   }
 }

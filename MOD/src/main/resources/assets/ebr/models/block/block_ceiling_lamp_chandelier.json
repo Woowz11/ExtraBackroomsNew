@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_ceiling_lamp2",
+  "textures": {
+    "all": "ebr:block/model_ceiling_lamp1",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/model_ceiling_lamp1"
+  },
+  "render_type": "cutout"
+}

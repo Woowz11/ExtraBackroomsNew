@@ -14,6 +14,14 @@
     "facing=west": {
       "model": "ebr:block/block_pipe_8_valve",
       "y": 270
+    },
+    "facing=up": {
+      "model": "ebr:block/block_pipe_8_valve",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "ebr:block/block_pipe_8_valve",
+      "x": 90
     }
   }
 }

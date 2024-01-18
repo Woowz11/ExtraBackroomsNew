@@ -2,10 +2,12 @@
 package woowz.ebrn.block;
 
 import woowz.ebrn.procedures.DoorProcedureProcedure;
+import woowz.ebrn.init.EbrModBlocks;
 
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.material.Material;
@@ -108,6 +110,11 @@ public class BlockDoor1MirroredOpenBlock extends Block implements SimpleWaterlog
 			world.scheduleTick(currentPos, Fluids.WATER, Fluids.WATER.getTickDelay(world));
 		}
 		return super.updateShape(state, facing, facingState, world, currentPos, facingPos);
+	}
+
+	@Override
+	public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
+		return new ItemStack(EbrModBlocks.BLOCK_DOOR_1_MIRRORED.get());
 	}
 
 	@Override

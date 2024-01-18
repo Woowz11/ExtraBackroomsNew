@@ -27,7 +27,7 @@ public class ItemBandagesItem extends Item {
 
 	@Override
 	public int getUseDuration(ItemStack itemstack) {
-		return 200;
+		return 100;
 	}
 
 	@Override
