@@ -1,0 +1,34 @@
+{
+  "mappings": {
+    "rust": {
+      "map": {
+        "0": "radiator1"
+      },
+      "name": "rust"
+    },
+    "default": {
+      "map": {
+        "0": "radiator"
+      },
+      "name": "default"
+    },
+    "old": {
+      "map": {
+        "0": "radiator3"
+      },
+      "name": "old"
+    },
+    "black": {
+      "map": {
+        "0": "radiator2"
+      },
+      "name": "black"
+    },
+    "mold": {
+      "map": {
+        "0": "radiator4"
+      },
+      "name": "mold"
+    }
+  }
+}

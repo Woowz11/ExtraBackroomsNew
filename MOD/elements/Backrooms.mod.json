@@ -25,7 +25,7 @@
       "falpha": 0.0
     },
     "ambientSound": {
-      "value": ""
+      "value": "CUSTOM:levels.ambients.level0"
     },
     "additionsSound": {
       "value": ""

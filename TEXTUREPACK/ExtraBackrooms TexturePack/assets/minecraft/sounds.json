@@ -24,32 +24,220 @@
 		"woowz/empty"
     ]
   },
+  "ambient.underwater.enter": {
+  "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "ambient.underwater.exit": {
+  "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "ambient.underwater.loop": {
+  "replace" : true,
+    "sounds": [
+      {
+        "name": "ambient/underwater/underwater_ambience",
+        "stream": true,
+        "volume": 0.65
+      }
+    ]
+  },
+  "ambient.underwater.loop.additions": {
+  "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "ambient.underwater.loop.additions.rare": {
+  "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "ambient.underwater.loop.additions.ultra_rare": {
+  "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
   "entity.player.burp": {
+  "replace" : true,
     "sounds": [
       "woowz/empty"
     ]
   },
   "entity.generic.big_fall": {
+  "replace" : true,
     "sounds": [
       "woowz/empty"
     ]
   },
   "entity.hostile.big_fall": {
+  "replace" : true,
     "sounds": [
       "woowz/empty"
     ]
   },
   "entity.hostile.small_fall": {
+  "replace" : true,
     "sounds": [
       "woowz/empty"
     ]
   },
   "entity.generic.small_fall": {
+  "replace" : true,
     "sounds": [
       "woowz/empty"
     ]
   },
-  
+  "music.creative": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.credits": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.dragon": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.end": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.game": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.menu": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.nether.basalt_deltas": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.nether.crimson_forest": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.nether.nether_wastes": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.nether.soul_sand_valley": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.nether.warped_forest": {
+  "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.deep_dark": {
+      "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.dripstone_caves": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.frozen_peaks": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.grove": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.jagged_peaks": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.jungle_and_forest": {
+      "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.lush_caves": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.meadow": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.old_growth_taiga": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.snowy_slopes": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.stony_peaks": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.overworld.swamp": {
+      "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
+  "music.under_water": {
+     "replace" : true,
+    "sounds": [
+      "woowz/empty"
+    ]
+  },
   "block.lava.ambient": {
     "replace" : true,
     "sounds": [

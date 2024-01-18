@@ -103,7 +103,7 @@
       "value": "CUSTOM:ItemFly"
     },
     "livingSound": {
-      "value": ""
+      "value": "CUSTOM:entities.fly"
     },
     "hurtSound": {
       "value": "CUSTOM:empty"

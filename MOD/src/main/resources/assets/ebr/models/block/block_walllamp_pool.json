@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_walllamp_pool",
+  "textures": {
+    "all": "ebr:block/model_walllamp_6",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/model_walllamp_6"
+  },
+  "render_type": "cutout"
+}

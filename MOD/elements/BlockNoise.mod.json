@@ -119,6 +119,9 @@
     "isFluidTank": false,
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
+    "onRandomUpdateEvent": {
+      "name": "PlaySoundNoise"
+    },
     "generateFeature": false,
     "restrictionBiomes": [],
     "blocksToReplace": [

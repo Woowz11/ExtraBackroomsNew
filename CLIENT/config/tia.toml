@@ -3,8 +3,8 @@
 ["General options"]
 	#The speed at which item pickup / insert animations play
 	#Range: 0.01 ~ 10.0
-	animation_speed = 0.1
+	animation_speed = 0.05
 	#The scale at which items are rendered when picked up
 	#Range: 0.01 ~ 10.0
-	pickup_scale = 2.5
+	pickup_scale = 1.5
 

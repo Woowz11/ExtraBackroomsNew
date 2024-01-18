@@ -122,6 +122,9 @@
     "onTickUpdate": {
       "name": "BlockCeilingLampGlitchingProcedure"
     },
+    "onRandomUpdateEvent": {
+      "name": "PlaySoundCeilingLampGlitching"
+    },
     "generateFeature": false,
     "restrictionBiomes": [],
     "blocksToReplace": [

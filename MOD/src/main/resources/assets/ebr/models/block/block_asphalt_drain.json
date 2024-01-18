@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "ebr:block/asphalt",
+    "up": "ebr:block/asphalt_drain",
+    "north": "ebr:block/asphalt",
+    "east": "ebr:block/asphalt",
+    "south": "ebr:block/asphalt",
+    "west": "ebr:block/asphalt",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

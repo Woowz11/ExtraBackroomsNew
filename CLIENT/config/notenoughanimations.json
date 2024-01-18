@@ -39,7 +39,7 @@
   "holdUpItemOffset": 0.0,
   "itemSwapAnimation": true,
   "tweakElytraAnimation": true,
-  "petAnimation": true,
+  "petAnimation": false,
   "fallingAnimation": true,
   "freezingAnimation": true,
   "huggingAnimation": false,

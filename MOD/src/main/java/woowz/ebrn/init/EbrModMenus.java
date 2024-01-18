@@ -5,6 +5,7 @@
 package woowz.ebrn.init;
 
 import woowz.ebrn.world.inventory.NutritionalWindowMenu;
+import woowz.ebrn.world.inventory.GUIGeneratorRandomBlockMenu;
 import woowz.ebrn.EbrMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -17,4 +18,5 @@ import net.minecraft.world.inventory.MenuType;
 public class EbrModMenus {
 	public static final DeferredRegister<MenuType<?>> REGISTRY = DeferredRegister.create(ForgeRegistries.MENU_TYPES, EbrMod.MODID);
 	public static final RegistryObject<MenuType<NutritionalWindowMenu>> NUTRITIONAL_WINDOW = REGISTRY.register("nutritional_window", () -> IForgeMenuType.create(NutritionalWindowMenu::new));
+	public static final RegistryObject<MenuType<GUIGeneratorRandomBlockMenu>> GUI_GENERATOR_RANDOM_BLOCK = REGISTRY.register("gui_generator_random_block", () -> IForgeMenuType.create(GUIGeneratorRandomBlockMenu::new));
 }

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_officechair_broken",
+  "textures": {
+    "all": "ebr:block/officechair",
+    "particle": "ebr:block/invisible",
+    "2": "ebr:block/officechair"
+  },
+  "render_type": "solid"
+}

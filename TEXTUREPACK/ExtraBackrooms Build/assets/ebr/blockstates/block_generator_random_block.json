@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_generator_random_block"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_generator_random_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_generator_random_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_generator_random_block",
+      "y": 270
+    }
+  }
+}

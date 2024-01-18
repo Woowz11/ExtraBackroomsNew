@@ -118,7 +118,7 @@
       "value": "CUSTOM:howler.hurt"
     },
     "stepSound": {
-      "value": "CUSTOM:empty"
+      "value": ""
     },
     "entityDataEntries": [],
     "hasAI": true,

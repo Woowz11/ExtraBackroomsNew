@@ -102,5 +102,173 @@
         "stream": false
       }
     ]
+  },
+  "doors.close": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.doors.close",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.close1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.close2",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.close3",
+        "stream": false
+      }
+    ]
+  },
+  "doors.open.wood": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.doors.open.wood",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.open.wood1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.open.wood2",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.open.wood3",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.open.wood4",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.open.wood5",
+        "stream": false
+      }
+    ]
+  },
+  "doors.open.metal": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.doors.open.metal",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.open.metal1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.open.metal2",
+        "stream": false
+      }
+    ]
+  },
+  "doors.trapdoor": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.doors.trapdoor",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.trapdoor1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.doors.trapdoor2",
+        "stream": false
+      }
+    ]
+  },
+  "items.cans.open": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.items.cans.open",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.items.cans.open1",
+        "stream": false
+      }
+    ]
+  },
+  "entities.fly": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.entities.fly",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.fly1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.fly2",
+        "stream": false
+      }
+    ]
+  },
+  "block.ceiling_lamp_glitching": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.block.ceiling_lamp_glitching",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.ceiling_lamp_glitching1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.ceiling_lamp_glitching2",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.ceiling_lamp_glitching3",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.ceiling_lamp_glitching4",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.ceiling_lamp_glitching5",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.ceiling_lamp_glitching6",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.ceiling_lamp_glitching7",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.ceiling_lamp_glitching8",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.ceiling_lamp_glitching9",
+        "stream": false
+      }
+    ]
+  },
+  "levels.ambients.level0": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.levels.ambients.level0",
+        "stream": false
+      }
+    ]
+  },
+  "block.noise": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.block.noise",
+        "stream": false
+      }
+    ]
   }
 }

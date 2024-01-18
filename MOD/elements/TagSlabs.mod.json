@@ -58,6 +58,12 @@
       },
       {
         "value": "CUSTOM:BlockDirtSlab"
+      },
+      {
+        "value": "CUSTOM:BlockWallpaper11Slab"
+      },
+      {
+        "value": "CUSTOM:BlockAsphaltSlab"
       }
     ],
     "functions": [],

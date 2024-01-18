@@ -1,0 +1,19 @@
+#Tue Aug 08 00:00:25 MSK 2023
+shaderPack=OFF
+handDepthMul=0.125
+TexMinFilB=0
+oldLighting=default
+TexMagFilN=0
+tweakBlockDamage=false
+cloudShadow=false
+TexMagFilS=0
+TexMinFilN=0
+specularMapEnabled=true
+normalMapEnabled=true
+renderResMul=0.9
+oldHandLight=default
+TexMinFilS=0
+shadowResMul=1.0
+shadowClipFrustrum=true
+TexMagFilB=0
+antialiasingLevel=0

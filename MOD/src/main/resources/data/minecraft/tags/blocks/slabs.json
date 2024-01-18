@@ -2,7 +2,9 @@
   "replace": false,
   "values": [
     "ebr:block_wallpaper_7_slab",
+    "ebr:block_wallpaper_11_slab",
     "ebr:block_wallpaper_slab",
+    "ebr:block_asphalt_slab",
     "ebr:block_wallpaper_5_slab",
     "ebr:block_dirt_slab",
     "ebr:block_wallpaper_15_slab",

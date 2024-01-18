@@ -5,6 +5,7 @@
 package woowz.ebrn.init;
 
 import woowz.ebrn.client.gui.NutritionalWindowScreen;
+import woowz.ebrn.client.gui.GUIGeneratorRandomBlockScreen;
 
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -19,6 +20,7 @@ public class EbrModScreens {
 	public static void clientLoad(FMLClientSetupEvent event) {
 		event.enqueueWork(() -> {
 			MenuScreens.register(EbrModMenus.NUTRITIONAL_WINDOW.get(), NutritionalWindowScreen::new);
+			MenuScreens.register(EbrModMenus.GUI_GENERATOR_RANDOM_BLOCK.get(), GUIGeneratorRandomBlockScreen::new);
 		});
 	}
 }

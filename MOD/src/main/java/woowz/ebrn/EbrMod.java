@@ -20,6 +20,7 @@ import woowz.ebrn.init.EbrModMenus;
 import woowz.ebrn.init.EbrModItems;
 import woowz.ebrn.init.EbrModEntities;
 import woowz.ebrn.init.EbrModBlocks;
+import woowz.ebrn.init.EbrModBlockEntities;
 
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
@@ -58,6 +59,7 @@ public class EbrMod {
 		EbrModBlocks.REGISTRY.register(bus);
 		EbrModItems.REGISTRY.register(bus);
 		EbrModEntities.REGISTRY.register(bus);
+		EbrModBlockEntities.REGISTRY.register(bus);
 
 		EbrModParticleTypes.REGISTRY.register(bus);
 		EbrModMobEffects.REGISTRY.register(bus);

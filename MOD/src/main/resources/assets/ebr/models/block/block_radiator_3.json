@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_radiator",
+  "textures": {
+    "all": "ebr:block/radiator3",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/radiator3"
+  },
+  "render_type": "solid"
+}
