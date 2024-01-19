@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_emergency_ration",
+  "textures": {
+    "0": "ebr:block/emergency_ration",
+    "particle": "ebr:item/emergency_ration_particle"
+  }
+}

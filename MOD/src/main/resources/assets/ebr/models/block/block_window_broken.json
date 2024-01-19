@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/model_window",
+  "textures": {
+    "all": "ebr:block/window_broken",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/window_broken",
+    "1": "ebr:block/window_rama"
+  },
+  "render_type": "translucent"
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_chocolade" },
+	{ "model": "ebr:block/lay_chocolade", "y":90 },
+	{ "model": "ebr:block/lay_chocolade", "y":180 },
+	{ "model": "ebr:block/lay_chocolade", "y":270 }]
+  }
+}

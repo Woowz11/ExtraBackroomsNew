@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_bread_half" },
+	{ "model": "ebr:block/lay_bread_half", "y":90 },
+	{ "model": "ebr:block/lay_bread_half", "y":180 },
+	{ "model": "ebr:block/lay_bread_half", "y":270 }]
+  }
+}

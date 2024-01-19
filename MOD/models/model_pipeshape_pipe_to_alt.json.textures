@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "pipe9"
+      },
+      "name": "default"
+    },
+    "default_invert": {
+      "map": {
+        "0": "pipe10"
+      },
+      "name": "default_invert"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_chair_broken"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_chair_broken",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_chair_broken",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_chair_broken",
+      "y": 270
+    }
+  }
+}

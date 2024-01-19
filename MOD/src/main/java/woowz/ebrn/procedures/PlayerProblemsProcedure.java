@@ -8,8 +8,9 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.effect.MobEffectInstance;
-import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.core.registries.Registries;
 
 public class PlayerProblemsProcedure {
@@ -31,13 +32,14 @@ public class PlayerProblemsProcedure {
 			}
 			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).sick_nutallergy
 					&& (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).Eat_Nuts) {
-				if ((entity instanceof LivingEntity _livEnt ? _livEnt.getHealth() : -1) > 10) {
-					if (Math.random() > 0.95 || Math.random() > 0.95 && 20 < entity.getAirSupply()) {
-						entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(DamageTypes.GENERIC)), 1);
-					}
+				if (Math.random() > 0.95 && entity.getAirSupply() <= 0) {
+					entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("ebr:damage_allergy")))), 1);
+				}
+				if (!entity.isUnderWater()) {
+					entity.setAirSupply((int) (entity.getAirSupply() - 6));
 				} else {
-					if (!entity.isInWater()) {
-						entity.setAirSupply((int) (entity.getAirSupply() - 6));
+					if (Math.random() > 0.95) {
+						entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("ebr:damage_allergy")))), 1);
 					}
 				}
 			}

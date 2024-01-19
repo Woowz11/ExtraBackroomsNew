@@ -7,6 +7,7 @@ import net.minecraft.world.level.GameType;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.core.BlockPos;
 import net.minecraft.client.Minecraft;
 
 import java.util.ArrayList;
@@ -46,6 +47,23 @@ public class PlayerForeachProcedure {
 				if (EbrModVariables.MapVariables.get(world).public_ebr) {
 					if (Math.random() > 0.99) {
 						EntitiesSpawnProcedure.execute(world, (entityiterator.getX()), (entityiterator.getY()), (entityiterator.getZ()));
+					}
+				}
+				if (world.getMaxLocalRawBrightness(BlockPos.containing(entityiterator.getX(), entityiterator.getY() + 1, entityiterator.getZ())) <= 2) {
+					{
+						double _setval = (entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).DarkTimer + 1;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.DarkTimer = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
+					}
+				} else {
+					{
+						double _setval = 0;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.DarkTimer = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
 					}
 				}
 			}

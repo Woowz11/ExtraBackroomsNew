@@ -7,7 +7,7 @@
     "baseTexture": "please_install_optifine.png",
     "overlayTarget": "Ingame",
     "displayCondition": {
-      "name": "OverlayWarningOptifine"
+      "name": "OverlayWarningTexturePack"
     },
     "gridSettings": {
       "sx": 18,

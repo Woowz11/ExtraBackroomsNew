@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "ebr:block/block_pipeshape",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "ebr:block/block_pipeshape"
+    },
+    "axis=z": {
+      "model": "ebr:block/block_pipeshape",
+      "x": 90
+    }
+  }
+}

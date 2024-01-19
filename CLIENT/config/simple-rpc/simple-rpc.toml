@@ -16,172 +16,123 @@
 
 #The Game Loading event
 [init]
-	#Enable/Disable the Game Loading Event
 	enabled = true
-	#The first line of text under the app name
-	description = "Загружается Minecraft..."
-	#The second line of text under the app name
-	state = "Загружается остальное..."
-	#The Asset ID of the image to display as the large image
-	largeImageKey = ["mclogonew"]
-	#The text that gets displayed when the large image is hovered
-	largeImageText = "It's Minecraft %mcver%, but modded"
-	#The Asset ID of the image to display as the small image
-	smallImageKey = ["mclogo"]
-	#The text that gets displayed when the small image is hovered
-	smallImageText = "%mods% mods installed"
-	#The buttons to display on Discord
+	description = "Загружается игра..."
+	state = ""
+	largeImageKey = ["mclogo"]
+	largeImageText = "Проект ExtraBackrooms"
+	smallImageKey = [""]
+	smallImageText = ""
 	buttons = []
 
 #The Main Menu event
 [main_menu]
-	#Enable/Disable the Main Menu Event
 	enabled = true
-	#The first line of text under the app name
-	description = "%player% is currently lazy"
-	#The seconds line of text under the app name
-	state = "Chilling in the menu"
-	#The Asset ID of the image to display as the large image
-	largeImageKey = ["mclogonew"]
-	#The text that gets displayed when the large image is hovered
-	largeImageText = "It's Minecraft %mcver%, but modded"
-	#The Asset ID of the image to display as the small image
-	smallImageKey = ["mclogo"]
-	#The text that gets displayed when the small image is hovered
-	smallImageText = "%mods% mods installed"
-	#The buttons to display on Discord
+	description = "Сидит в меню"
+	state = "Никнейм: %player%"
+	largeImageKey = ["mclogo"]
+	largeImageText = "Проект ExtraBackrooms"
+	smallImageKey = [""]
+	smallImageText = ""
 	buttons = []
 
 #The Server List event
 [server_list]
-	#Enable/Disable the Server List Event
 	enabled = true
-	#The first line of text under the app name
-	description = "%player% is looking for a server"
-	#The second line of text under the app name
-	state = "Searching for friends"
-	#The Asset ID of the image to display as the large image
-	largeImageKey = ["mclogonew"]
-	#The text that gets displayed when the large image is hovered
-	largeImageText = "It's Minecraft %mcver%, but modded"
-	#The Asset ID of the image to display as the small image
-	smallImageKey = ["mclogo"]
-	#The text that gets displayed when the small image is hovered
-	smallImageText = "%mods% mods installed"
-	#The buttons to display on Discord
+	description = "Выбирает сервер"
+	state = "Никнейм: %player%"
+	largeImageKey = ["mclogo"]
+	largeImageText = "Проект ExtraBackrooms"
+	smallImageKey = [""]
+	smallImageText = ""
 	buttons = []
 
 #The Realms Screen event
 [realms_list]
-	#Enable/Disable the Realms Screen Event
 	enabled = false
-	#The first line of text under the app name
-	description = "%player% is looking for a Realm"
-	#The second line of text under the app name
-	state = "Browsing Realms"
-	#The Asset ID of the image to display as the large image
-	largeImageKey = ["mclogonew"]
-	#The text that gets displayed when the large image is hovered
-	largeImageText = "It's Minecraft %mcver%, but modded"
-	#The Asset ID of the image to display as the small image
-	smallImageKey = ["mclogo"]
-	#The text that gets displayed when the small image is hovered
-	smallImageText = "%mods% mods installed"
-	#The buttons to display on Discord
+	description = ""
+	state = ""
+	largeImageKey = [""]
+	largeImageText = ""
+	smallImageKey = [""]
+	smallImageText = ""
 	buttons = []
 
 #The Join Game Event
 [join_game]
-	#Enable/Disable the Join Game Event
 	enabled = true
-	#The first line of text under the app name
-	description = "%player% is joining a game"
-	#The second line of text under the app name
-	state = "Joining Game"
-	#The Asset ID of the image to display as the large image
-	largeImageKey = ["mclogonew"]
-	#The text that gets displayed when the large image is hovered
-	largeImageText = "It's Minecraft %mcver%, but modded"
-	#The Asset ID of the image to display as the small image
-	smallImageKey = ["mclogo"]
-	#The text that gets displayed when the small image is hovered
-	smallImageText = "%mods% mods installed"
-	#The buttons to display on Discord
+	description = "Присоеденяется к игре..."
+	state = "Никнейм: %player%"
+	largeImageKey = ["mclogo"]
+	largeImageText = "Проект ExtraBackrooms"
+	smallImageKey = [""]
+	smallImageText = ""
 	buttons = []
 
 #The Single Player Event
 [single_player]
-	#Enable/Disable the Single Player Event
-	enabled = false
-	#The first line of text under the app name
-	description = "Currently In %world%"
-	#The second line of text under the app name
-	state = "Playing lonely mode"
-	#The Asset ID of the image to display as the large image
-	largeImageKey = ["mclogonew"]
-	#The text that gets displayed when the large image is hovered
-	largeImageText = "It's Minecraft %mcver%, but modded"
-	#The Asset ID of the image to display as the small image
+	enabled = true
+	description = "Играет в одиночной"
+	state = "Никнейм: %player%"
+	largeImageKey = ["mclogo"]
+	largeImageText = "Проект ExtraBackrooms"
 	smallImageKey = ["mclogo"]
-	#The text that gets displayed when the small image is hovered
-	smallImageText = "%mods% mods installed"
-	#The buttons to display on Discord
+	smallImageText = "Карта: %savename%"
 	buttons = []
 
 #The Multi Player Event
 [multi_player]
-	#Enable/Disable the Multi Player Event
 	enabled = true
-	#The first line of text under the app name
-	description = "Playing on %servername% with %players% players"
-	#The second line of text under the app name
-	state = "Playing online"
-	#The Asset ID of the image to display as the large image
-	largeImageKey = ["mclogonew"]
-	#The text that gets displayed when the large image is hovered
-	largeImageText = "It's Minecraft %mcver%, but modded"
-	#The Asset ID of the image to display as the small image
+	description = "Играет на сервере"
+	state = "Никнейм: %player%"
+	largeImageKey = ["mclogo"]
+	largeImageText = "Проект ExtraBackrooms"
 	smallImageKey = ["mclogo"]
-	#The text that gets displayed when the small image is hovered
-	smallImageText = "%mods% mods installed"
-	#The buttons to display on Discord
+	smallImageText = "IP: %server%"
 	buttons = []
 
 #The Realms Game Event
 [realms]
-	#Enable/Disable the Realms Game Event
 	enabled = false
-	#The first line of text under the app name
-	description = "Playing on %realmname%"
-	#The second line of text under the app name
-	state = "Playing on a Realm"
-	#The Asset ID of the image to display as the large image
-	largeImageKey = ["mclogonew"]
-	#The text that gets displayed when the large image is hovered
-	largeImageText = "It's Minecraft %mcver%, but modded"
-	#The Asset ID of the image to display as the small image
-	smallImageKey = ["mclogo"]
-	#The text that gets displayed when the small image is hovered
-	smallImageText = "%realmdescription%"
-	#The buttons to display on Discord
+	description = ""
+	state = ""
+	largeImageKey = [""]
+	largeImageText = ""
+	smallImageKey = [""]
+	smallImageText = ""
 	buttons = []
 
 #Fallback event for disabled events
 [generic]
-	#The first line of text under the app name
+	enabled = true
 	description = "Играет в EBR"
-	#The second line of text under the app name
-	state = ""
-	#The Asset ID of the image to display as the large image
-	largeImageKey = ["imagekey","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPxszDTAPVM3-6Hapm4xw8Ed2y7HYrHMjEJOtCuuUBuFBCTUxMVgoq_4iHkV23ZNHcxcY"]
-	#The text that gets displayed when the large image is hovered
-	largeImageText = "It's Minecraft %mcver%, but modded"
-	#The Asset ID of the image to display as the small image
+	state = "Никнейм: %player%"
+	largeImageKey = ["mclogo"]
+	largeImageText = "Проект ExtraBackrooms"
 	smallImageKey = [""]
-	#The text that gets displayed when the small image is hovered
 	smallImageText = ""
-	#The buttons to display on Discord
 	buttons = []
+	[[main_menu.buttons]]
+		label = "EBR Discord"
+		url = "https://discord.gg/GjWpq4qSnN"
+	[[server_list.buttons]]
+		label = "EBR Discord"
+		url = "https://discord.gg/GjWpq4qSnN"
+	[[generic.buttons]]
+		label = "EBR Discord"
+		url = "https://discord.gg/GjWpq4qSnN"
+	[[multi_player.buttons]]
+		label = "EBR Discord"
+		url = "https://discord.gg/GjWpq4qSnN"
+	[[single_player.buttons]]
+		label = "EBR Discord"
+		url = "https://discord.gg/GjWpq4qSnN"
+	[[join_game.buttons]]
+		label = "EBR Discord"
+		url = "https://discord.gg/GjWpq4qSnN"
+	[[init.buttons]]
+		label = "EBR Discord"
+		url = "https://discord.gg/GjWpq4qSnN"
 
 #Custom Config Variables that you can use
 [custom]

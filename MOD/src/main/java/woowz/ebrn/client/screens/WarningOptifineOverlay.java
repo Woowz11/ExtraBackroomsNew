@@ -1,7 +1,7 @@
 
 package woowz.ebrn.client.screens;
 
-import woowz.ebrn.procedures.OverlayWarningOptifineProcedure;
+import woowz.ebrn.procedures.OverlayWarningTexturePackProcedure;
 
 import org.checkerframework.checker.units.qual.h;
 
@@ -43,7 +43,7 @@ public class WarningOptifineOverlay {
 		RenderSystem.setShader(GameRenderer::getPositionTexShader);
 		RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ZERO);
 		RenderSystem.setShaderColor(1, 1, 1, 1);
-		if (OverlayWarningOptifineProcedure.execute(world)) {
+		if (OverlayWarningTexturePackProcedure.execute(world)) {
 			RenderSystem.setShaderTexture(0, new ResourceLocation("ebr:textures/screens/please_install_optifine.png"));
 			Minecraft.getInstance().gui.blit(event.getPoseStack(), 0, 0, 0, 0, w, h, w, h);
 		}

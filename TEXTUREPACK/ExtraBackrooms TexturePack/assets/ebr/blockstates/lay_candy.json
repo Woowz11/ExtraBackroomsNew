@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_candy" },{ "model": "ebr:block/lay_candy", "y":90 }]
+  }
+}

@@ -155,5 +155,17 @@
     },
     "done": true
   },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_by_something": "2024-01-19 20:07:29 +0300"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2024-01-19 16:28:50 +0300"
+    },
+    "done": true
+  },
   "DataVersion": 3337
 }

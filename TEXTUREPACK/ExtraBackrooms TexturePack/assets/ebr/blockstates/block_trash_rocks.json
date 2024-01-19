@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": [ { "model": "ebr:block/block_trash_rocks" },{ "model": "ebr:block/block_trash_rocks", "y": 90 },{ "model": "ebr:block/block_trash_rocks", "y": 180 },{ "model": "ebr:block/block_trash_rocks", "y": 270 },
+	{ "model": "ebr:block/block_trash_rocks1" },{ "model": "ebr:block/block_trash_rocks1", "y": 90 },{ "model": "ebr:block/block_trash_rocks1", "y": 180 },{ "model": "ebr:block/block_trash_rocks1", "y": 270 },
+	{ "model": "ebr:block/block_trash_rocks2" },{ "model": "ebr:block/block_trash_rocks2", "y": 90 },{ "model": "ebr:block/block_trash_rocks2", "y": 180 },{ "model": "ebr:block/block_trash_rocks2", "y": 270 } ]
+  }
+}

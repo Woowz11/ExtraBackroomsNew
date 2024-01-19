@@ -121,7 +121,7 @@ key_key.hotbar.9:key.keyboard.9
 key_of.key.zoom:key.keyboard.unknown
 key_key.prone:key.keyboard.unknown
 key_key.prone.toggle:key.keyboard.c
-key_key.modernui.openCenter:key.keyboard.k:CONTROL
+key_key.modernui.openCenter:key.keyboard.unknown
 key_key.modernui.zoom:key.keyboard.unknown
 key_key.ebr.open_nutritional_window:key.keyboard.n
 key_key.ebr.shift:key.keyboard.left.shift

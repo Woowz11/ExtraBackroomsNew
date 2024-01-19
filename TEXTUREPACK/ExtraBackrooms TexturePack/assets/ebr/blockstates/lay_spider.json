@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_spider" },
+	{ "model": "ebr:block/lay_spider", "y":90 }]
+  }
+}

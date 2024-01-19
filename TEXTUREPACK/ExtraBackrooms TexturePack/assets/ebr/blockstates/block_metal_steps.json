@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": [{ "model": "ebr:block/block_metal_steps" },{ "model": "ebr:block/block_metal_steps_fragile" }],
+    "facing=east": [{ "model": "ebr:block/block_metal_steps", "y": 90 },{ "model": "ebr:block/block_metal_steps_fragile", "y": 90 }],
+    "facing=south": [{ "model": "ebr:block/block_metal_steps", "y": 180 },{ "model": "ebr:block/block_metal_steps_fragile", "y": 180 }],
+    "facing=west": [{ "model": "ebr:block/block_metal_steps", "y": 270 },{ "model": "ebr:block/block_metal_steps_fragile", "y": 270 }]
+  }
+}

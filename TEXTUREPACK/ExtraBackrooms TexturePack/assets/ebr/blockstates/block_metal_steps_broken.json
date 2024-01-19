@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": [{ "model": "ebr:block/block_metal_steps_broken" },{ "model": "ebr:block/block_metal_steps_broken1" },{ "model": "ebr:block/block_metal_steps_broken2" }],
+    "facing=east": [{ "model": "ebr:block/block_metal_steps_broken", "y": 90 },{ "model": "ebr:block/block_metal_steps_broken1", "y": 90 },{ "model": "ebr:block/block_metal_steps_broken2", "y": 90 }],
+    "facing=south": [{ "model": "ebr:block/block_metal_steps_broken", "y": 180 },{ "model": "ebr:block/block_metal_steps_broken1", "y": 180 },{ "model": "ebr:block/block_metal_steps_broken2", "y": 180 }],
+    "facing=west": [{ "model": "ebr:block/block_metal_steps_broken", "y": 270 },{ "model": "ebr:block/block_metal_steps_broken1", "y": 270 },{ "model": "ebr:block/block_metal_steps_broken2", "y": 270 }]
+  }
+}

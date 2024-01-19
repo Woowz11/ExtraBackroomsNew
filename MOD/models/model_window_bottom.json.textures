@@ -6,6 +6,13 @@
         "1": "window_rama"
       },
       "name": "default"
+    },
+    "broken": {
+      "map": {
+        "0": "window_broken",
+        "1": "window_rama"
+      },
+      "name": "broken"
     }
   }
 }

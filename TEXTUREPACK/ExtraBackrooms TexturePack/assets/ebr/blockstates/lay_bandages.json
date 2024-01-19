@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_bandages" },
+	{ "model": "ebr:block/lay_bandages", "y":90 },
+	{ "model": "ebr:block/lay_bandages", "y":180 },
+	{ "model": "ebr:block/lay_bandages", "y":270 }]
+  }
+}

@@ -3,19 +3,12 @@
   "temperature": 0.5,
   "downfall": 0.5,
   "effects": {
-    "ambient_sound": "ebr:levels.ambients.level0",
-    "particle": {
-      "options": {
-        "type": "ebr:dust"
-      },
-      "probability": 0.001
-    },
     "foliage_color": 10387789,
     "grass_color": 9470285,
     "sky_color": -16777216,
     "fog_color": -16777216,
-    "water_color": -13143967,
-    "water_fog_color": -15523298
+    "water_color": 4159204,
+    "water_fog_color": 329011
   },
   "spawners": {
     "monster": [],

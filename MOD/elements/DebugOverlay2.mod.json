@@ -71,6 +71,23 @@
           "x": 15,
           "y": 62
         }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_return_value_debug_overlay",
+          "text": {
+            "fixedValue": "",
+            "name": "ReturnValueDebugOverlayDarknessTimer"
+          },
+          "color": {
+            "value": -3355444,
+            "falpha": 0.0
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 15,
+          "y": 80
+        }
       }
     ],
     "baseTexture": "",

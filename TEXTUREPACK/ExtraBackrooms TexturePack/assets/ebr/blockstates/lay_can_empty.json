@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_can_empty" },
+	{ "model": "ebr:block/lay_can_empty", "y":90 },
+	{ "model": "ebr:block/lay_can_empty", "y":180 },
+	{ "model": "ebr:block/lay_can_empty", "y":270 }]
+  }
+}

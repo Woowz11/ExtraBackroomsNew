@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_fork" },
+	{ "model": "ebr:block/lay_fork", "y":90 },
+	{ "model": "ebr:block/lay_fork", "y":180 },
+	{ "model": "ebr:block/lay_fork", "y":270 }]
+  }
+}

@@ -28,7 +28,7 @@ public class CheckEntitiesFloorProcedure {
 			if (!((world.getBlockState(BlockPos.containing(x, y + 3, z))).getBlock() == Blocks.AIR)) {
 				result = false;
 			}
-			if (!world.getEntitiesOfClass(Player.class, AABB.ofSize(new Vec3(x, y, z), 10, 10, 10), e -> true).isEmpty()) {
+			if (!world.getEntitiesOfClass(Player.class, AABB.ofSize(new Vec3(x, y, z), 40, 40, 40), e -> true).isEmpty()) {
 				result = false;
 			}
 		}

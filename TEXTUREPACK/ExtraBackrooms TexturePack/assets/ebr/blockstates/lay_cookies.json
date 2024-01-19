@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_cookies" },{ "model": "ebr:block/lay_cookies", "y":90 },{ "model": "ebr:block/lay_cookies", "y":180 },{ "model": "ebr:block/lay_cookies", "y":270 }]
+  }
+}

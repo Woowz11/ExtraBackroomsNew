@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_chair_broken",
+  "textures": {
+    "all": "ebr:block/chair",
+    "particle": "ebr:block/invisible",
+    "1": "ebr:block/chair"
+  },
+  "render_type": "solid"
+}

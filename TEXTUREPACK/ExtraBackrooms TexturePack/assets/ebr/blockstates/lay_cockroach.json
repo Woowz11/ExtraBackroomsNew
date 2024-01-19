@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_cockroach" },
+	{ "model": "ebr:block/lay_cockroach", "y":90 }]
+  }
+}

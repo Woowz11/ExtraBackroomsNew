@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_pipeshape_pipe_to_wall_alt",
+  "textures": {
+    "all": "ebr:block/pipe9",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/pipe9"
+  },
+  "render_type": "solid"
+}

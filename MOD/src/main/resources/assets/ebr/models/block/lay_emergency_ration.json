@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_emergency_ration",
+  "textures": {
+    "all": "ebr:block/emergency_ration",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/emergency_ration"
+  },
+  "render_type": "translucent"
+}

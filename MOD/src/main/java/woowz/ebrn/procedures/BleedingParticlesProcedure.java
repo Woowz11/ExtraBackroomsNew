@@ -8,6 +8,8 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.util.RandomSource;
+import net.minecraft.util.Mth;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.network.chat.Component;
 import net.minecraft.commands.CommandSourceStack;
@@ -24,7 +26,10 @@ public class BleedingParticlesProcedure {
 						if (Math.random() > 0.5) {
 							if (world instanceof ServerLevel _level)
 								_level.getServer().getCommands().performPrefixedCommand(
-										new CommandSourceStack(CommandSource.NULL, new Vec3((entity.getX()), (entity.getY() + 1), (entity.getZ())), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+										new CommandSourceStack(CommandSource.NULL,
+												new Vec3((entity.getX() + Mth.nextDouble(RandomSource.create(), -0.1, 0.1)), (entity.getY() + 1 + Mth.nextDouble(RandomSource.create(), -0.25, 0.25)),
+														(entity.getZ() + Mth.nextDouble(RandomSource.create(), -0.1, 0.1))),
+												Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
 										"particle ebr:blood ~ ~ ~ 0 0 0 0.025 1");
 						}
 					}

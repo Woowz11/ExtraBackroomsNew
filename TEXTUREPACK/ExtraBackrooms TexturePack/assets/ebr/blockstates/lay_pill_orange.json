@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_pill_orange" },{ "model": "ebr:block/lay_pill_orange", "y":90 }]
+  }
+}

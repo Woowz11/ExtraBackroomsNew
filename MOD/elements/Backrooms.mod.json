@@ -2,7 +2,7 @@
   "_fv": 57,
   "_type": "biome",
   "definition": {
-    "name": "Level 0",
+    "name": "Backrooms",
     "groundBlock": {
       "value": "Blocks.AIR"
     },
@@ -16,16 +16,8 @@
       "value": -16777216,
       "falpha": 0.0
     },
-    "waterColor": {
-      "value": -13143967,
-      "falpha": 0.0
-    },
-    "waterFogColor": {
-      "value": -15523298,
-      "falpha": 0.0
-    },
     "ambientSound": {
-      "value": "CUSTOM:levels.ambients.level0"
+      "value": ""
     },
     "additionsSound": {
       "value": ""
@@ -37,7 +29,7 @@
       "value": ""
     },
     "moodSoundDelay": 6000,
-    "spawnParticles": true,
+    "spawnParticles": false,
     "particleToSpawn": {
       "value": "CUSTOM:Dust"
     },

@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/lay_bottle" },{ "model": "ebr:block/lay_bottle1" },{ "model": "ebr:block/lay_bottle1", "y":90 },{ "model": "ebr:block/lay_bottle1", "y":180 },{ "model": "ebr:block/lay_bottle1", "y":270 }]
+  }
+}
