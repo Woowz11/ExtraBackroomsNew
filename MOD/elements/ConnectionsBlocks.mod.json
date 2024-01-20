@@ -1,0 +1,22 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Blocks",
+    "items": [],
+    "blocks": [
+      {
+        "value": "CUSTOM:BlockCeilingLamp"
+      },
+      {
+        "value": "CUSTOM:BlockCeilingLampOff"
+      }
+    ],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "connections_blocks",
+    "namespace": "mod"
+  }
+}

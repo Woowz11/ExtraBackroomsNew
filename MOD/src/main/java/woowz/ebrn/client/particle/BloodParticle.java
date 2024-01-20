@@ -40,7 +40,7 @@ public class BloodParticle extends TextureSheetParticle {
 		this.spriteSet = spriteSet;
 		this.setSize(0.3f, 0.3f);
 		this.quadSize *= 0.7f;
-		this.lifetime = (int) Math.max(1, 1000 + (this.random.nextInt(400) - 200));
+		this.lifetime = (int) Math.max(1, 2000 + (this.random.nextInt(1000) - 500));
 		this.gravity = 1f;
 		this.hasPhysics = true;
 		this.xd = vx * 1;

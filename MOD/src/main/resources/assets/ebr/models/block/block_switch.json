@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_switch",
+  "textures": {
+    "all": "ebr:block/switch",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/switch"
+  },
+  "render_type": "solid"
+}

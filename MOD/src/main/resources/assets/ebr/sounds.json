@@ -270,5 +270,41 @@
         "stream": false
       }
     ]
+  },
+  "block.metal_stairs_broke": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.block.metal_stairs_broke",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.metal_stairs_broke1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.metal_stairs_broke2",
+        "stream": false
+      }
+    ]
+  },
+  "block.switch": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.block.switch",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.switch1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.switch2",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.block.switch3",
+        "stream": false
+      }
+    ]
   }
 }

@@ -400,6 +400,18 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_PAINTING_7.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PAINTING_8.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_PAINTING_9.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PARKING_SIGN.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PARKING_SIGN_1.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PARKING_SIGN_2.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PARKING_SIGN_3.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PARKING_SIGN_4.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PARKING_SIGN_5.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PARKING_SIGN_6.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PARKING_SIGN_7.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_SWITCHBOARD.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DECAL_LAY.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_DECAL_LAY_1.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_SWITCH.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -542,6 +554,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_PAINTING_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_CEILING_VENTILATION_GENERATOR.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_GENERATOR_RANDOM_BLOCK.get().asItem());
+					tabData.accept(EbrModItems.TOOL_CONNECTOR.get());
 				})
 
 		);

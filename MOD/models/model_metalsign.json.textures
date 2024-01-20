@@ -1,0 +1,60 @@
+{
+  "mappings": {
+    "default7": {
+      "map": {
+        "0": "metalsheet",
+        "1": "metalsheet_parkinglevel7"
+      },
+      "name": "default7"
+    },
+    "default": {
+      "map": {
+        "0": "metalsheet",
+        "1": "metalsheet_parkinglevel"
+      },
+      "name": "default"
+    },
+    "default5": {
+      "map": {
+        "0": "metalsheet",
+        "1": "metalsheet_parkinglevel5"
+      },
+      "name": "default5"
+    },
+    "default6": {
+      "map": {
+        "0": "metalsheet",
+        "1": "metalsheet_parkinglevel6"
+      },
+      "name": "default6"
+    },
+    "default3": {
+      "map": {
+        "0": "metalsheet",
+        "1": "metalsheet_parkinglevel3"
+      },
+      "name": "default3"
+    },
+    "default4": {
+      "map": {
+        "0": "metalsheet",
+        "1": "metalsheet_parkinglevel4"
+      },
+      "name": "default4"
+    },
+    "default1": {
+      "map": {
+        "0": "metalsheet",
+        "1": "metalsheet_parkinglevel1"
+      },
+      "name": "default1"
+    },
+    "default2": {
+      "map": {
+        "0": "metalsheet",
+        "1": "metalsheet_parkinglevel2"
+      },
+      "name": "default2"
+    }
+  }
+}

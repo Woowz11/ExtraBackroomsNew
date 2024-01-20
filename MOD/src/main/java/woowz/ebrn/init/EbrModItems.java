@@ -4,6 +4,7 @@
  */
 package woowz.ebrn.init;
 
+import woowz.ebrn.item.ToolConnectorItem;
 import woowz.ebrn.item.ItemSpiderItem;
 import woowz.ebrn.item.ItemScrewdriverItem;
 import woowz.ebrn.item.ItemRatItem;
@@ -604,6 +605,19 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_DOOR_3_OPEN = block(EbrModBlocks.BLOCK_DOOR_3_OPEN);
 	public static final RegistryObject<Item> BLOCK_DOOR_3_MIRRORED_OPEN = block(EbrModBlocks.BLOCK_DOOR_3_MIRRORED_OPEN);
 	public static final RegistryObject<Item> BLOCK_TRAPDOOR_OPEN = block(EbrModBlocks.BLOCK_TRAPDOOR_OPEN);
+	public static final RegistryObject<Item> BLOCK_PARKING_SIGN = block(EbrModBlocks.BLOCK_PARKING_SIGN);
+	public static final RegistryObject<Item> BLOCK_PARKING_SIGN_1 = block(EbrModBlocks.BLOCK_PARKING_SIGN_1);
+	public static final RegistryObject<Item> BLOCK_PARKING_SIGN_2 = block(EbrModBlocks.BLOCK_PARKING_SIGN_2);
+	public static final RegistryObject<Item> BLOCK_PARKING_SIGN_3 = block(EbrModBlocks.BLOCK_PARKING_SIGN_3);
+	public static final RegistryObject<Item> BLOCK_PARKING_SIGN_4 = block(EbrModBlocks.BLOCK_PARKING_SIGN_4);
+	public static final RegistryObject<Item> BLOCK_PARKING_SIGN_5 = block(EbrModBlocks.BLOCK_PARKING_SIGN_5);
+	public static final RegistryObject<Item> BLOCK_PARKING_SIGN_6 = block(EbrModBlocks.BLOCK_PARKING_SIGN_6);
+	public static final RegistryObject<Item> BLOCK_PARKING_SIGN_7 = block(EbrModBlocks.BLOCK_PARKING_SIGN_7);
+	public static final RegistryObject<Item> BLOCK_SWITCHBOARD = block(EbrModBlocks.BLOCK_SWITCHBOARD);
+	public static final RegistryObject<Item> BLOCK_DECAL_LAY = block(EbrModBlocks.BLOCK_DECAL_LAY);
+	public static final RegistryObject<Item> BLOCK_DECAL_LAY_1 = block(EbrModBlocks.BLOCK_DECAL_LAY_1);
+	public static final RegistryObject<Item> TOOL_CONNECTOR = REGISTRY.register("tool_connector", () -> new ToolConnectorItem());
+	public static final RegistryObject<Item> BLOCK_SWITCH = block(EbrModBlocks.BLOCK_SWITCH);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));

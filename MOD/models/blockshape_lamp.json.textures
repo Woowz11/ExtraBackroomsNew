@@ -13,6 +13,20 @@
         "1": "ceiling_lamp_base"
       },
       "name": "off"
+    },
+    "smart": {
+      "map": {
+        "0": "ceiling_lamp_smart",
+        "1": "ceiling_lamp_base"
+      },
+      "name": "smart"
+    },
+    "smart_off": {
+      "map": {
+        "0": "ceiling_lamp_off_smart",
+        "1": "ceiling_lamp_base"
+      },
+      "name": "smart_off"
     }
   }
 }

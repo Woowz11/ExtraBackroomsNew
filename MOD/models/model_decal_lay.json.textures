@@ -1,0 +1,16 @@
+{
+  "mappings": {
+    "puddle": {
+      "map": {
+        "0": "decal_lay_puddle"
+      },
+      "name": "puddle"
+    },
+    "default": {
+      "map": {
+        "0": "decal_lay_trash"
+      },
+      "name": "default"
+    }
+  }
+}

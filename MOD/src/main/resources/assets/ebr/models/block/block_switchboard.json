@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_switchboard",
+  "textures": {
+    "all": "ebr:block/dashboard",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/dashboard"
+  },
+  "render_type": "solid"
+}

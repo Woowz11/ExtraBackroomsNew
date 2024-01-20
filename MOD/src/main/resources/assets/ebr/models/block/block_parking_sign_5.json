@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/model_metalsign",
+  "textures": {
+    "all": "ebr:block/metalsheet_parkinglevel5",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/metalsheet",
+    "1": "ebr:block/metalsheet_parkinglevel5"
+  },
+  "render_type": "translucent"
+}
