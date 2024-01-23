@@ -34,6 +34,13 @@
         "2": "wallpaper1"
       },
       "name": "points_bottom"
+    },
+    "placeholder": {
+      "map": {
+        "1": "placeholder",
+        "2": "placeholder"
+      },
+      "name": "placeholder"
     }
   }
 }

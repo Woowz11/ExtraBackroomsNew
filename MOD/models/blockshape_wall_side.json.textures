@@ -13,6 +13,13 @@
         "2": "wallpaper3"
       },
       "name": "smooth"
+    },
+    "placeholder": {
+      "map": {
+        "1": "placeholder",
+        "2": "placeholder"
+      },
+      "name": "placeholder"
     }
   }
 }

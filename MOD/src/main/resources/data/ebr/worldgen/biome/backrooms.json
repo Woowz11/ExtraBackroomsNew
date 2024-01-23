@@ -7,8 +7,8 @@
     "grass_color": 9470285,
     "sky_color": -16777216,
     "fog_color": -16777216,
-    "water_color": 4159204,
-    "water_fog_color": 329011
+    "water_color": -7629631,
+    "water_fog_color": -14342613
   },
   "spawners": {
     "monster": [],

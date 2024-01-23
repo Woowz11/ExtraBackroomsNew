@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ebr:block/block_concrete_10_slab"
+    },
+    "type=top": {
+      "model": "ebr:block/block_concrete_10_slab_top"
+    },
+    "type=double": {
+      "model": "ebr:block/block_concrete_10_slab_full"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_rod",
+  "textures": {
+    "0": "ebr:block/metalrod",
+    "particle": "ebr:item/metalrod"
+  }
+}

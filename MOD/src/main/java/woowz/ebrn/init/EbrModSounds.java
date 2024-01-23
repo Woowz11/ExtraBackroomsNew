@@ -29,4 +29,5 @@ public class EbrModSounds {
 	public static final RegistryObject<SoundEvent> BLOCK_NOISE = REGISTRY.register("block.noise", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "block.noise")));
 	public static final RegistryObject<SoundEvent> BLOCK_METAL_STAIRS_BROKE = REGISTRY.register("block.metal_stairs_broke", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "block.metal_stairs_broke")));
 	public static final RegistryObject<SoundEvent> BLOCK_SWITCH = REGISTRY.register("block.switch", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "block.switch")));
+	public static final RegistryObject<SoundEvent> EBR_LEVELS_MUSIC_LEVEL0 = REGISTRY.register("ebr.levels.music.level0", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "ebr.levels.music.level0")));
 }

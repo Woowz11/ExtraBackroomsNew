@@ -38,7 +38,8 @@ public class PlayerHurtProcedure {
 			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
 				if (damagesource.is(DamageTypes.FALLING_ANVIL) || damagesource.is(DamageTypes.ARROW) || damagesource.is(DamageTypes.CACTUS) || damagesource.is(DamageTypes.EXPLOSION) || damagesource.is(DamageTypes.FALL)
 						|| damagesource.is(DamageTypes.GENERIC) || damagesource.is(DamageTypes.PLAYER_ATTACK) || damagesource.is(DamageTypes.PLAYER_EXPLOSION) || damagesource.is(DamageTypes.MOB_ATTACK)
-						|| damagesource.is(DamageTypes.MOB_ATTACK_NO_AGGRO) || damagesource.is(DamageTypes.MOB_PROJECTILE) || damagesource.is(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("ebr:damage_glass")))) {
+						|| damagesource.is(DamageTypes.MOB_ATTACK_NO_AGGRO) || damagesource.is(DamageTypes.MOB_PROJECTILE) || damagesource.is(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("ebr:damage_sharpness")))
+						|| damagesource.is(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("ebr:damage_glass")))) {
 					PlayerPhysicalHurtProcedure.execute(world, x, y, z, entity, amount);
 				}
 			}

@@ -5,7 +5,10 @@ import woowz.ebrn.network.EbrModVariables;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.GameType;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.client.Minecraft;
@@ -57,7 +60,19 @@ public class PlayerForeachProcedure {
 							capability.syncPlayerVariables(entityiterator);
 						});
 					}
+					if ((entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).DarkTimer >= 300) {
+						if (!(entityiterator instanceof LivingEntity _livEnt6 && _livEnt6.hasEffect(MobEffects.NIGHT_VISION))) {
+							if (entityiterator instanceof LivingEntity _entity && !_entity.level.isClientSide())
+								_entity.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 60, 0, false, false));
+						}
+					}
 				} else {
+					if (entityiterator instanceof LivingEntity _livEnt8 && _livEnt8.hasEffect(MobEffects.NIGHT_VISION)) {
+						if (entityiterator instanceof LivingEntity _entity)
+							_entity.removeEffect(MobEffects.NIGHT_VISION);
+						if (entityiterator instanceof LivingEntity _entity && !_entity.level.isClientSide())
+							_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 40, 0, false, false));
+					}
 					{
 						double _setval = 0;
 						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {

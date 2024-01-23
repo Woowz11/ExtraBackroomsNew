@@ -24,7 +24,7 @@
     "modelLayers": [
       {
         "model": "Modelhowler",
-        "texture": "howler.png",
+        "texture": "howler_e.png",
         "glow": true
       }
     ],

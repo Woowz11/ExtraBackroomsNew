@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/modelnew_bigpipes",
+  "textures": {
+    "all": "ebr:block/bigpipes",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/bigpipes"
+  },
+  "render_type": "solid"
+}

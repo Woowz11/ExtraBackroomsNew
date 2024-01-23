@@ -24,6 +24,9 @@ public class InstallProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z, CommandContext<CommandSourceStack> arguments, Entity entity) {
 		if (entity == null)
 			return;
+		if (world instanceof ServerLevel _level)
+			_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+					"/xp @a set 0 levels");
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_DOMOBLOOT).set(false, world.getServer());
 		if (world instanceof ServerLevel _level)
 			_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
@@ -35,6 +38,7 @@ public class InstallProcedure {
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_DISABLE_RAIDS).set(true, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_DOFIRETICK).set(false, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_DOINSOMNIA).set(false, world.getServer());
+		world.getLevelData().setRaining(false);
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_WEATHER_CYCLE).set(false, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_MOBGRIEFING).set(false, world.getServer());
 		world.getLevelData().getGameRules().getRule(GameRules.RULE_MAX_ENTITY_CRAMMING).set(0, world.getServer());

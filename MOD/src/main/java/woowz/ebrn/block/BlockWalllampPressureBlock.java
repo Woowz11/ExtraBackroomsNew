@@ -20,7 +20,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
 import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.Mirror;
-import net.minecraft.world.level.block.HorizontalDirectionalBlock;
+import net.minecraft.world.level.block.DirectionalBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.BlockGetter;
@@ -35,7 +35,7 @@ import java.util.List;
 import java.util.Collections;
 
 public class BlockWalllampPressureBlock extends Block implements SimpleWaterloggedBlock {
-	public static final DirectionProperty FACING = HorizontalDirectionalBlock.FACING;
+	public static final DirectionProperty FACING = DirectionalBlock.FACING;
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 
 	public BlockWalllampPressureBlock() {
@@ -71,6 +71,8 @@ public class BlockWalllampPressureBlock extends Block implements SimpleWaterlogg
 			case NORTH -> box(6, 5, 13, 10, 11, 16);
 			case EAST -> box(0, 5, 6, 3, 11, 10);
 			case WEST -> box(13, 5, 6, 16, 11, 10);
+			case UP -> box(6, 0, 5, 10, 3, 11);
+			case DOWN -> box(6, 13, 5, 10, 16, 11);
 		};
 	}
 
@@ -82,7 +84,7 @@ public class BlockWalllampPressureBlock extends Block implements SimpleWaterlogg
 	@Override
 	public BlockState getStateForPlacement(BlockPlaceContext context) {
 		boolean flag = context.getLevel().getFluidState(context.getClickedPos()).getType() == Fluids.WATER;
-		return this.defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite()).setValue(WATERLOGGED, flag);
+		return this.defaultBlockState().setValue(FACING, context.getNearestLookingDirection().getOpposite()).setValue(WATERLOGGED, flag);
 	}
 
 	public BlockState rotate(BlockState state, Rotation rot) {

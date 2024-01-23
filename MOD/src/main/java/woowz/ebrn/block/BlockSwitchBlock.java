@@ -75,10 +75,10 @@ public class BlockSwitchBlock extends Block implements SimpleWaterloggedBlock, E
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return switch (state.getValue(FACING)) {
-			default -> box(6, 4, 0, 10, 10, 1);
-			case NORTH -> box(6, 4, 15, 10, 10, 16);
-			case EAST -> box(0, 4, 6, 1, 10, 10);
-			case WEST -> box(15, 4, 6, 16, 10, 10);
+			default -> box(6, 4, 0, 10, 10, 2);
+			case NORTH -> box(6, 4, 14, 10, 10, 16);
+			case EAST -> box(0, 4, 6, 2, 10, 10);
+			case WEST -> box(14, 4, 6, 16, 10, 10);
 		};
 	}
 

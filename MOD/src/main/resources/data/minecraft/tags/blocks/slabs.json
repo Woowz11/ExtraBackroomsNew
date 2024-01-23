@@ -9,6 +9,7 @@
     "ebr:block_dirt_slab",
     "ebr:block_wallpaper_15_slab",
     "ebr:block_concrete_2_slab",
+    "ebr:block_carpet_slab",
     "ebr:block_wallpaper_8_slab",
     "ebr:block_wallpaper_3_slab",
     "ebr:block_wallpaper_6_slab",
@@ -20,6 +21,7 @@
     "ebr:block_bricks_slab",
     "ebr:block_concrete_slab",
     "ebr:block_concrete_3_slab",
-    "ebr:block_carpet_2_mold_slab"
+    "ebr:block_carpet_2_mold_slab",
+    "ebr:block_concrete_10_slab"
   ]
 }

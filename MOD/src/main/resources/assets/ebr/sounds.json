@@ -306,5 +306,33 @@
         "stream": false
       }
     ]
+  },
+  "ebr.levels.music.level0": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.levels.music.buggy",
+        "stream": true
+      },
+      {
+        "name": "ebr:ebr.levels.music.casket",
+        "stream": true
+      },
+      {
+        "name": "ebr:ebr.levels.music.classic",
+        "stream": true
+      },
+      {
+        "name": "ebr:ebr.levels.music.pool",
+        "stream": true
+      },
+      {
+        "name": "ebr:ebr.levels.music.theend",
+        "stream": true
+      },
+      {
+        "name": "ebr:ebr.levels.music.windows",
+        "stream": true
+      }
+    ]
   }
 }

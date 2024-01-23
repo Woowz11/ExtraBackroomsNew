@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/modelnew_beam",
+  "textures": {
+    "all": "ebr:block/beam",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/beam"
+  },
+  "render_type": "solid"
+}

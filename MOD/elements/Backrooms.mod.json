@@ -16,6 +16,14 @@
       "value": -16777216,
       "falpha": 0.0
     },
+    "waterColor": {
+      "value": -7629631,
+      "falpha": 0.0
+    },
+    "waterFogColor": {
+      "value": -14342613,
+      "falpha": 0.0
+    },
     "ambientSound": {
       "value": ""
     },

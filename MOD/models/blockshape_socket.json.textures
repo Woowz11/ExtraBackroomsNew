@@ -31,6 +31,14 @@
         "2": "wallpaper7"
       },
       "name": "dark"
+    },
+    "placeholder": {
+      "map": {
+        "0": "placeholder",
+        "1": "socket",
+        "2": "placeholder"
+      },
+      "name": "placeholder"
     }
   }
 }

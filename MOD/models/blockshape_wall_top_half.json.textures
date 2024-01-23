@@ -41,6 +41,13 @@
         "2": "concrete_3"
       },
       "name": "concrete3"
+    },
+    "placeholder": {
+      "map": {
+        "1": "placeholder",
+        "2": "placeholder"
+      },
+      "name": "placeholder"
     }
   }
 }

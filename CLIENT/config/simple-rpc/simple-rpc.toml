@@ -72,7 +72,7 @@
 #The Single Player Event
 [single_player]
 	enabled = true
-	description = "Играет в одиночной"
+	description = "Играет на локалке"
 	state = "Никнейм: %player%"
 	largeImageKey = ["mclogo"]
 	largeImageText = "Проект ExtraBackrooms"

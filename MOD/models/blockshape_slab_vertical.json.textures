@@ -104,6 +104,13 @@
         "2": "wallpaper11"
       },
       "name": "yellow"
+    },
+    "placeholder": {
+      "map": {
+        "1": "placeholder",
+        "2": "placeholder"
+      },
+      "name": "placeholder"
     }
   }
 }

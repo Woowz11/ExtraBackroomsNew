@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_wires",
+  "textures": {
+    "all": "ebr:block/wires_wall",
+    "particle": "ebr:block/invisible",
+    "1": "ebr:block/wires_wall"
+  },
+  "render_type": "solid"
+}

@@ -21,7 +21,7 @@ public class HowlerRenderer extends MobRenderer<HowlerEntity, Modelhowler<Howler
 	public HowlerRenderer(EntityRendererProvider.Context context) {
 		super(context, new Modelhowler(context.bakeLayer(Modelhowler.LAYER_LOCATION)), 0f);
 		this.addLayer(new RenderLayer<HowlerEntity, Modelhowler<HowlerEntity>>(this) {
-			final ResourceLocation LAYER_TEXTURE = new ResourceLocation("ebr:textures/entities/howler.png");
+			final ResourceLocation LAYER_TEXTURE = new ResourceLocation("ebr:textures/entities/howler_e.png");
 
 			@Override
 			public void render(PoseStack poseStack, MultiBufferSource bufferSource, int light, HowlerEntity entity, float limbSwing, float limbSwingAmount, float partialTicks, float ageInTicks, float netHeadYaw, float headPitch) {

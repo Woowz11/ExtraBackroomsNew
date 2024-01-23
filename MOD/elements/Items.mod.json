@@ -180,6 +180,15 @@
       },
       {
         "value": "CUSTOM:ItemEmergencyRationHalf"
+      },
+      {
+        "value": "CUSTOM:ItemRod"
+      },
+      {
+        "value": "CUSTOM:ItemCan2"
+      },
+      {
+        "value": "CUSTOM:ItemCan2Open"
       }
     ],
     "blocks": [],

@@ -1,0 +1,11 @@
+{
+  "parent": "ebr:custom/blockshape_socket",
+  "textures": {
+    "all": "ebr:block/placeholder",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/placeholder",
+    "1": "ebr:block/socket",
+    "2": "ebr:block/placeholder"
+  },
+  "render_type": "solid"
+}

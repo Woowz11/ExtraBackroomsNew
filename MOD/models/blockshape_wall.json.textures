@@ -20,6 +20,13 @@
         "2": "wallpaper"
       },
       "name": "bottom"
+    },
+    "placeholder": {
+      "map": {
+        "1": "placeholder",
+        "2": "placeholder"
+      },
+      "name": "placeholder"
     }
   }
 }

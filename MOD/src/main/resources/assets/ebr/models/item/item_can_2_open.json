@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_can_big_open",
+  "textures": {
+    "0": "ebr:block/canbig",
+    "particle": "ebr:item/canbig_particle"
+  }
+}
