@@ -36,6 +36,8 @@ import net.minecraft.core.Direction;
 import net.minecraft.client.Minecraft;
 
 import java.util.function.Supplier;
+import java.util.List;
+import java.util.ArrayList;
 
 @Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD)
 public class EbrModVariables {
@@ -166,6 +168,7 @@ public class EbrModVariables {
 		public boolean Installed = false;
 		public boolean public_ebr = false;
 		public boolean ShowOvelayWarnings = false;
+		public List<Vec3> SpawnPointsDarkness = new ArrayList<>();
 
 		public static MapVariables load(CompoundTag tag) {
 			MapVariables data = new MapVariables();
@@ -177,6 +180,15 @@ public class EbrModVariables {
 			Installed = nbt.getBoolean("Installed");
 			public_ebr = nbt.getBoolean("public_ebr");
 			ShowOvelayWarnings = nbt.getBoolean("ShowOvelayWarnings");
+			{
+				ListTag SpawnPointsDarknessParentListTag = nbt.getList("SpawnPointsDarkness", 9);
+				List<Vec3> list = new ArrayList<>();
+				for (int i = 0; i < SpawnPointsDarknessParentListTag.size(); ++i) {
+					ListTag SpawnPointsDarknessChildListTag = SpawnPointsDarknessParentListTag.getList(i);
+					list.add(new Vec3(SpawnPointsDarknessChildListTag.getDouble(0), SpawnPointsDarknessChildListTag.getDouble(1), SpawnPointsDarknessChildListTag.getDouble(2)));
+				}
+				SpawnPointsDarkness = list;
+			}
 		}
 
 		@Override
@@ -184,6 +196,17 @@ public class EbrModVariables {
 			nbt.putBoolean("Installed", Installed);
 			nbt.putBoolean("public_ebr", public_ebr);
 			nbt.putBoolean("ShowOvelayWarnings", ShowOvelayWarnings);
+			{
+				ListTag SpawnPointsDarknessParentListTag = new ListTag();
+				for (Vec3 vec3 : SpawnPointsDarkness) {
+					ListTag SpawnPointsDarknessChildListTag = new ListTag();
+					SpawnPointsDarknessChildListTag.add(DoubleTag.valueOf(vec3.x()));
+					SpawnPointsDarknessChildListTag.add(DoubleTag.valueOf(vec3.y()));
+					SpawnPointsDarknessChildListTag.add(DoubleTag.valueOf(vec3.z()));
+					SpawnPointsDarknessParentListTag.add(SpawnPointsDarknessChildListTag);
+				}
+				nbt.put("SpawnPointsDarkness", SpawnPointsDarknessParentListTag);
+			}
 			return nbt;
 		}
 

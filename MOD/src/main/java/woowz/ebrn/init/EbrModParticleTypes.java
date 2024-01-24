@@ -18,4 +18,5 @@ public class EbrModParticleTypes {
 	public static final RegistryObject<SimpleParticleType> BLOOD = REGISTRY.register("blood", () -> new SimpleParticleType(true));
 	public static final RegistryObject<SimpleParticleType> MOLD = REGISTRY.register("mold", () -> new SimpleParticleType(true));
 	public static final RegistryObject<SimpleParticleType> DUST = REGISTRY.register("dust", () -> new SimpleParticleType(false));
+	public static final RegistryObject<SimpleParticleType> DEBUG_PARTICLE = REGISTRY.register("debug_particle", () -> new SimpleParticleType(true));
 }

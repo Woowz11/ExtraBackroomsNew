@@ -6,6 +6,7 @@ package woowz.ebrn.init;
 
 import woowz.ebrn.client.particle.MoldParticle;
 import woowz.ebrn.client.particle.DustParticle;
+import woowz.ebrn.client.particle.DebugParticleParticle;
 import woowz.ebrn.client.particle.BloodParticle;
 
 import net.minecraftforge.fml.common.Mod;
@@ -20,5 +21,6 @@ public class EbrModParticles {
 		event.registerSpriteSet(EbrModParticleTypes.BLOOD.get(), BloodParticle::provider);
 		event.registerSpriteSet(EbrModParticleTypes.MOLD.get(), MoldParticle::provider);
 		event.registerSpriteSet(EbrModParticleTypes.DUST.get(), DustParticle::provider);
+		event.registerSpriteSet(EbrModParticleTypes.DEBUG_PARTICLE.get(), DebugParticleParticle::provider);
 	}
 }

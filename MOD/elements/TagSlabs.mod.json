@@ -70,6 +70,66 @@
       },
       {
         "value": "CUSTOM:BlockConcrete10Slab"
+      },
+      {
+        "value": "CUSTOM:BlockRustSlab"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete12Slab"
+      },
+      {
+        "value": "CUSTOM:BlockBricks5Slab"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete11Slab"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete13Slab"
+      },
+      {
+        "value": "CUSTOM:BlockFloor2Slab"
+      },
+      {
+        "value": "CUSTOM:BlockTiles3Slab"
+      },
+      {
+        "value": "CUSTOM:BlockBricks1Slab"
+      },
+      {
+        "value": "CUSTOM:BlockStone1Slab"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete4Slab"
+      },
+      {
+        "value": "CUSTOM:BlockFloorSlab"
+      },
+      {
+        "value": "CUSTOM:BlockStoneSlab"
+      },
+      {
+        "value": "CUSTOM:BlockTiles1Slab"
+      },
+      {
+        "value": "CUSTOM:BlockPlanks4Slab"
+      },
+      {
+        "value": "CUSTOM:BlockGravelSlab"
+      },
+      {
+        "value": "CUSTOM:BlockVentilationSlab"
+      },
+      {
+        "value": "CUSTOM:BlockFloorMetalSlab"
+      },
+      {
+        "value": "CUSTOM:BlockMetalSlab"
+      },
+      {
+        "value": "CUSTOM:BlockPictureFakeSkySlab"
+      },
+      {
+        "value": "CUSTOM:BlockRust1Slab"
       }
     ],
     "functions": [],

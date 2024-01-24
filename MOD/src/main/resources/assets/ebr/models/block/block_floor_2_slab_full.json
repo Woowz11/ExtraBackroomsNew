@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "ebr:block/invisible",
+    "bottom": "ebr:block/floor2",
+    "top": "ebr:block/floor2",
+    "side": "ebr:block/floor2"
+  },
+  "render_type": "solid"
+}

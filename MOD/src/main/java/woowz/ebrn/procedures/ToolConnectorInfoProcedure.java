@@ -1,5 +1,7 @@
 package woowz.ebrn.procedures;
 
+import woowz.ebrn.init.EbrModParticleTypes;
+
 import net.minecraftforge.registries.ForgeRegistries;
 
 import net.minecraft.world.phys.Vec3;
@@ -12,6 +14,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.network.chat.Component;
 import net.minecraft.nbt.ListTag;
+import net.minecraft.core.particles.SimpleParticleType;
 import net.minecraft.core.BlockPos;
 
 import java.util.List;
@@ -141,6 +144,7 @@ public class ToolConnectorInfoProcedure {
 					return _vec3;
 				}
 			}).get(itemstack, "switch")).z()), "blocks"))) {
+				world.addParticle((SimpleParticleType) (EbrModParticleTypes.DEBUG_PARTICLE.get()), ((vectoriterator).x() + 0.5), ((vectoriterator).y() + 0.5), ((vectoriterator).z() + 0.5), 0, 0, 0);
 				if (entity instanceof Player _player && !_player.level.isClientSide())
 					_player.displayClientMessage(Component
 							.literal(("\u00A7e\u0411\u043B\u043E\u043A [\u00A76" + ForgeRegistries.BLOCKS.getKey((world.getBlockState(BlockPos.containing((vectoriterator).x(), (vectoriterator).y(), (vectoriterator).z()))).getBlock()).toString()

@@ -95,7 +95,7 @@ public class LayRodBlock extends Block implements SimpleWaterloggedBlock {
 
 	@Override
 	public ItemStack getCloneItemStack(BlockState state, HitResult target, BlockGetter world, BlockPos pos, Player player) {
-		return new ItemStack(EbrModItems.ITEM_EMERGENCY_RATION_HALF.get());
+		return new ItemStack(EbrModItems.ITEM_ROD.get());
 	}
 
 	@Override
@@ -103,7 +103,7 @@ public class LayRodBlock extends Block implements SimpleWaterloggedBlock {
 		List<ItemStack> dropsOriginal = super.getDrops(state, builder);
 		if (!dropsOriginal.isEmpty())
 			return dropsOriginal;
-		return Collections.singletonList(new ItemStack(EbrModItems.ITEM_EMERGENCY_RATION_HALF.get()));
+		return Collections.singletonList(new ItemStack(EbrModItems.ITEM_ROD.get()));
 	}
 
 	@Override

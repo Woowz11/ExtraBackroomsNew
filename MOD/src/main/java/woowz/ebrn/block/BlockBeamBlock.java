@@ -64,10 +64,10 @@ public class BlockBeamBlock extends Block implements SimpleWaterloggedBlock {
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return switch (state.getValue(FACING)) {
-			default -> box(0, 11.5, 6, 16, 15.5, 10);
-			case NORTH -> box(0, 11.5, 6, 16, 15.5, 10);
-			case EAST -> box(6, 11.5, 0, 10, 15.5, 16);
-			case WEST -> box(6, 11.5, 0, 10, 15.5, 16);
+			default -> box(0, 13.5, 6, 16, 15.5, 10);
+			case NORTH -> box(0, 13.5, 6, 16, 15.5, 10);
+			case EAST -> box(6, 13.5, 0, 10, 15.5, 16);
+			case WEST -> box(6, 13.5, 0, 10, 15.5, 16);
 		};
 	}
 

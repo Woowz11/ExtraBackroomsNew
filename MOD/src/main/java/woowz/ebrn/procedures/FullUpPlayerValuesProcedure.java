@@ -1,6 +1,7 @@
 package woowz.ebrn.procedures;
 
 import woowz.ebrn.network.EbrModVariables;
+import woowz.ebrn.init.EbrModMobEffects;
 
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
@@ -23,6 +24,10 @@ public class FullUpPlayerValuesProcedure {
 							("\u00A7a\u0423\u0441\u043F\u0435\u0448\u043D\u043E \u0432\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u044B \u043F\u043E\u0442\u0440\u0435\u0431\u043D\u043E\u0441\u0442\u0438 \u0438\u0433\u0440\u043E\u043A\u0430 [\u00A72"
 									+ entityiterator.getDisplayName().getString() + "\u00A7a]!")),
 							false);
+				if (entityiterator instanceof LivingEntity _livEnt2 && _livEnt2.hasEffect(EbrModMobEffects.BLEEDING.get())) {
+					if (entityiterator instanceof LivingEntity _entity)
+						_entity.removeEffect(EbrModMobEffects.BLEEDING.get());
+				}
 				{
 					double _setval = 100;
 					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
@@ -58,8 +63,8 @@ public class FullUpPlayerValuesProcedure {
 						capability.syncPlayerVariables(entityiterator);
 					});
 				}
-				if (entity instanceof LivingEntity _entity)
-					_entity.setHealth(entity instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1);
+				if (entityiterator instanceof LivingEntity _entity)
+					_entity.setHealth(entityiterator instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1);
 			}
 		} catch (CommandSyntaxException e) {
 			e.printStackTrace();

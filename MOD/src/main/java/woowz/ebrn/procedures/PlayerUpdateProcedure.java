@@ -28,12 +28,10 @@ public class PlayerUpdateProcedure {
 	private static void execute(@Nullable Event event, LevelAccessor world, Entity entity) {
 		if (entity == null)
 			return;
-		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
-			if (world.isClientSide()) {
-				if ((entity.getDisplayName().getString()).equals((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).PlayerNickname)) {
-					LookedPositionProcedure.execute(entity);
-					PlayerShadersProcedure.execute(world, entity);
-				}
+		if (world.isClientSide()) {
+			if ((entity.getDisplayName().getString()).equals((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).PlayerNickname)) {
+				LookedPositionProcedure.execute(entity);
+				PlayerShadersProcedure.execute(world, entity);
 			}
 		}
 	}

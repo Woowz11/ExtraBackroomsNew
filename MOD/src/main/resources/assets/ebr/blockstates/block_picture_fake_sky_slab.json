@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ebr:block/block_picture_fake_sky_slab"
+    },
+    "type=top": {
+      "model": "ebr:block/block_picture_fake_sky_slab_top"
+    },
+    "type=double": {
+      "model": "ebr:block/block_picture_fake_sky_slab_full"
+    }
+  }
+}

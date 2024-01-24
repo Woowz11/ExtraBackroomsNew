@@ -45,7 +45,7 @@ public class DebugOverlay1Overlay {
 					ReturnPlayerValueDebugOverlayLookedBlockNameProcedure.execute(world, entity), 15, 26, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnPlayerValueDebugOverlayLookedPositionProcedure.execute(entity), 15, 8, -3355444);
+					ReturnPlayerValueDebugOverlayLookedPositionProcedure.execute(world, entity), 15, 8, -3355444);
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
 					ReturnPlayerValueDebugOverlayCanPlaceItemProcedure.execute(world, entity), 15, 62, -3355444);

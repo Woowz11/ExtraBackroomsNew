@@ -17,8 +17,8 @@ import net.minecraft.world.level.block.Block;
 
 public class EbrModBlockEntities {
 	public static final DeferredRegister<BlockEntityType<?>> REGISTRY = DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, EbrMod.MODID);
-	public static final RegistryObject<BlockEntityType<?>> BLOCK_GENERATOR_RANDOM_BLOCK = register("block_generator_random_block", EbrModBlocks.BLOCK_GENERATOR_RANDOM_BLOCK, BlockGeneratorRandomBlockBlockEntity::new);
 	public static final RegistryObject<BlockEntityType<?>> BLOCK_SWITCH = register("block_switch", EbrModBlocks.BLOCK_SWITCH, BlockSwitchBlockEntity::new);
+	public static final RegistryObject<BlockEntityType<?>> BLOCK_GENERATOR_RANDOM_BLOCK = register("block_generator_random_block", EbrModBlocks.BLOCK_GENERATOR_RANDOM_BLOCK, BlockGeneratorRandomBlockBlockEntity::new);
 
 	private static RegistryObject<BlockEntityType<?>> register(String registryname, RegistryObject<Block> block, BlockEntityType.BlockEntitySupplier<?> supplier) {
 		return REGISTRY.register(registryname, () -> BlockEntityType.Builder.of(supplier, block.get()).build(null));

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ebr:block/block_stone_slab"
+    },
+    "type=top": {
+      "model": "ebr:block/block_stone_slab_top"
+    },
+    "type=double": {
+      "model": "ebr:block/block_stone_slab_full"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/template_glass_pane_post",
+  "textures": {
+    "particle": "ebr:block/invisible",
+    "edge": "ebr:block/placeholder",
+    "pane": "ebr:block/placeholder"
+  },
+  "render_type": "solid"
+}

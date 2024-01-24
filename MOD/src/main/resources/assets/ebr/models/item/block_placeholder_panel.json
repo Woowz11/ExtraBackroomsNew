@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ebr:block/placeholder"
+  },
+  "render_type": "solid"
+}

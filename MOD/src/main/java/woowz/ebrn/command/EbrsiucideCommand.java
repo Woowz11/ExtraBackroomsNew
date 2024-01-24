@@ -18,7 +18,7 @@ import net.minecraft.commands.Commands;
 public class EbrsiucideCommand {
 	@SubscribeEvent
 	public static void registerCommand(RegisterCommandsEvent event) {
-		event.getDispatcher().register(Commands.literal("ebr_siucide")
+		event.getDispatcher().register(Commands.literal("ebr_suicide")
 
 				.executes(arguments -> {
 					Level world = arguments.getSource().getUnsidedLevel();
