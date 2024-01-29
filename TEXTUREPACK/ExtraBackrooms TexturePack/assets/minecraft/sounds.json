@@ -414,10 +414,10 @@
   "block.glass.step": {
   "replace" : true,
     "sounds": [
-      "woowz/block/glass/step/11",
-	  "woowz/block/glass/step/21",
-	  "woowz/block/glass/step/31",
-	  "woowz/block/glass/step/41"
+      "woowz/block/glass/step/1",
+	  "woowz/block/glass/step/2",
+	  "woowz/block/glass/step/3",
+	  "woowz/block/glass/step/4"
     ],
     "subtitle": "subtitles.block.generic.footsteps"
   },

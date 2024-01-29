@@ -5,6 +5,12 @@
         "0": "model_ceiling_lamp"
       },
       "name": "default"
+    },
+    "disable": {
+      "map": {
+        "0": "model_ceiling_lamp_disable"
+      },
+      "name": "disable"
     }
   }
 }

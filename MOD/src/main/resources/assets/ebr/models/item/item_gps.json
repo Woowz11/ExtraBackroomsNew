@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_gps",
+  "textures": {
+    "0": "ebr:block/gps",
+    "particle": "ebr:item/gps"
+  }
+}

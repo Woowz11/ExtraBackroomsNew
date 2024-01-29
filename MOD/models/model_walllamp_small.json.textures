@@ -5,6 +5,12 @@
         "0": "lamp_small"
       },
       "name": "default"
+    },
+    "disable": {
+      "map": {
+        "0": "lamp_small_disable"
+      },
+      "name": "disable"
     }
   }
 }

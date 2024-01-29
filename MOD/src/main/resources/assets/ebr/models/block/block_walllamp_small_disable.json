@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_walllamp_small",
+  "textures": {
+    "all": "ebr:block/lamp_small_disable",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/lamp_small_disable"
+  },
+  "render_type": "cutout"
+}

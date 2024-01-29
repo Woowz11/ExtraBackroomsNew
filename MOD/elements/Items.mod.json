@@ -189,6 +189,21 @@
       },
       {
         "value": "CUSTOM:ItemCan2Open"
+      },
+      {
+        "value": "CUSTOM:ItemCeiling4"
+      },
+      {
+        "value": "CUSTOM:ItemGPS"
+      },
+      {
+        "value": "CUSTOM:ItemCan3"
+      },
+      {
+        "value": "CUSTOM:ItemCan3Open"
+      },
+      {
+        "value": "CUSTOM:ItemRock"
       }
     ],
     "blocks": [],

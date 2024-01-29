@@ -40,7 +40,7 @@
     "hardness": 1.0,
     "resistance": 10.0,
     "hasGravity": false,
-    "isWaterloggable": false,
+    "isWaterloggable": true,
     "creativeTab": {
       "value": "CUSTOM:EBRTestCatergory"
     },
@@ -119,6 +119,9 @@
     "isFluidTank": false,
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
+    "onRightClicked": {
+      "name": "ComputerUse"
+    },
     "generateFeature": false,
     "restrictionBiomes": [],
     "blocksToReplace": [

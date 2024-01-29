@@ -18,6 +18,8 @@ import woowz.ebrn.init.EbrModParticleTypes;
 import woowz.ebrn.init.EbrModMobEffects;
 import woowz.ebrn.init.EbrModMenus;
 import woowz.ebrn.init.EbrModItems;
+import woowz.ebrn.init.EbrModFluids;
+import woowz.ebrn.init.EbrModFluidTypes;
 import woowz.ebrn.init.EbrModEntities;
 import woowz.ebrn.init.EbrModBlocks;
 import woowz.ebrn.init.EbrModBlockEntities;
@@ -66,6 +68,8 @@ public class EbrMod {
 
 		EbrModMenus.REGISTRY.register(bus);
 
+		EbrModFluids.REGISTRY.register(bus);
+		EbrModFluidTypes.REGISTRY.register(bus);
 	}
 
 	private static final String PROTOCOL_VERSION = "1";

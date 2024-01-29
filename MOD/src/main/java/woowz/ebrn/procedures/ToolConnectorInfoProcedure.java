@@ -97,6 +97,37 @@ public class ToolConnectorInfoProcedure {
 								return _vec3;
 							}
 						}).get(itemstack, "switch")).z() + "\u00A7a)")), false);
+			world.addParticle((SimpleParticleType) (EbrModParticleTypes.DEBUG_PARTICLE.get()), (((new Object() {
+				public Vec3 get(ItemStack _itemStack, String _name) {
+					Vec3 _vec3 = Vec3.ZERO;
+					try {
+						ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+						_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+					} catch (Exception _e) {
+					}
+					return _vec3;
+				}
+			}).get(itemstack, "switch")).x() + 0.5), (((new Object() {
+				public Vec3 get(ItemStack _itemStack, String _name) {
+					Vec3 _vec3 = Vec3.ZERO;
+					try {
+						ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+						_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+					} catch (Exception _e) {
+					}
+					return _vec3;
+				}
+			}).get(itemstack, "switch")).y() + 0.5), (((new Object() {
+				public Vec3 get(ItemStack _itemStack, String _name) {
+					Vec3 _vec3 = Vec3.ZERO;
+					try {
+						ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+						_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+					} catch (Exception _e) {
+					}
+					return _vec3;
+				}
+			}).get(itemstack, "switch")).z() + 0.5), 0, 0, 0);
 			for (Vec3 vectoriterator : ((new Object() {
 				public List<Vec3> get(LevelAccessor _world, BlockPos _blockPos, String _name) {
 					List<Vec3> _list = new ArrayList<>();

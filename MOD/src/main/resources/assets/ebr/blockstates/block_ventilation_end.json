@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_ventilation_end"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_ventilation_end",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_ventilation_end",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_ventilation_end",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "ebr:block/block_ventilation_end",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "ebr:block/block_ventilation_end",
+      "x": 90
+    }
+  }
+}

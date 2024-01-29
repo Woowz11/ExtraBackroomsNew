@@ -1,6 +1,8 @@
 
 package woowz.ebrn.block;
 
+import org.checkerframework.checker.units.qual.s;
+
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.material.Material;
 import net.minecraft.world.level.block.state.BlockState;
@@ -18,7 +20,7 @@ import java.util.Collections;
 
 public class BlockSkyboxBlock extends Block {
 	public BlockSkyboxBlock() {
-		super(BlockBehaviour.Properties.of(Material.STONE).sound(SoundType.STONE).strength(-1, 3600000));
+		super(BlockBehaviour.Properties.of(Material.STONE).sound(SoundType.STONE).strength(-1, 3600000).lightLevel(s -> 15));
 	}
 
 	@Override

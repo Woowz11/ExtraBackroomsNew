@@ -10,7 +10,7 @@ import net.minecraft.core.BlockPos;
 public class PlaceItemList0Procedure {
 	public static void execute(LevelAccessor world, double x, double y, double z, ItemStack itemstackiterator) {
 		if (EbrModItems.ITEM_CEILING.get() == itemstackiterator.getItem() || EbrModItems.ITEM_CEILING_1.get() == itemstackiterator.getItem() || EbrModItems.ITEM_CEILING_2.get() == itemstackiterator.getItem()
-				|| EbrModItems.ITEM_CEILING_3.get() == itemstackiterator.getItem()) {
+				|| EbrModItems.ITEM_CEILING_3.get() == itemstackiterator.getItem() || EbrModItems.ITEM_CEILING_4.get() == itemstackiterator.getItem()) {
 			if (EbrModBlocks.BLOCK_CEILING_EMPTY.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 				if (EbrModItems.ITEM_CEILING.get() == itemstackiterator.getItem()) {
 					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING.get().defaultBlockState(), 3);
@@ -18,8 +18,10 @@ public class PlaceItemList0Procedure {
 					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_1.get().defaultBlockState(), 3);
 				} else if (EbrModItems.ITEM_CEILING_2.get() == itemstackiterator.getItem()) {
 					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_2.get().defaultBlockState(), 3);
-				} else {
+				} else if (EbrModItems.ITEM_CEILING_3.get() == itemstackiterator.getItem()) {
 					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_3.get().defaultBlockState(), 3);
+				} else {
+					world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.BLOCK_CEILING_4.get().defaultBlockState(), 3);
 				}
 			} else {
 				PlaceItemCeilingProcedure.execute(world, x, y, z, itemstackiterator);
@@ -195,6 +197,18 @@ public class PlaceItemList0Procedure {
 		}
 		if (EbrModItems.ITEM_CAN_2_OPEN.get() == itemstackiterator.getItem()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CAN_2_OPEN.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_GPS.get() == itemstackiterator.getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_GPS.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CAN_3.get() == itemstackiterator.getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CAN_3.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CAN_3_OPEN.get() == itemstackiterator.getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CAN_3_OPEN.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_ROCK.get() == itemstackiterator.getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_ROCK.get().defaultBlockState(), 3);
 		}
 	}
 }

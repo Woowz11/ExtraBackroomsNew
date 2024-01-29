@@ -39,7 +39,7 @@ import java.util.Collections;
 
 public class LayCeiling2Block extends Block implements SimpleWaterloggedBlock {
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
-	public static final IntegerProperty CEILINGTYPE = IntegerProperty.create("type", 0, 3);
+	public static final IntegerProperty CEILINGTYPE = IntegerProperty.create("type", 0, 4);
 
 	public LayCeiling2Block() {
 		super(BlockBehaviour.Properties.of(Material.STONE).sound(SoundType.CORAL_BLOCK).strength(0.3f, 0f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));

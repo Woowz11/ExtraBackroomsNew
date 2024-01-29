@@ -5,6 +5,12 @@
         "0": "model_walllamp_3"
       },
       "name": "default"
+    },
+    "disable": {
+      "map": {
+        "0": "model_walllamp_3_disable"
+      },
+      "name": "disable"
     }
   }
 }

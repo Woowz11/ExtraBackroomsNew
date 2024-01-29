@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_gps",
+  "textures": {
+    "all": "ebr:block/gps",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/gps"
+  },
+  "render_type": "translucent"
+}

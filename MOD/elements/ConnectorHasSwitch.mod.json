@@ -1,0 +1,7 @@
+{
+  "_fv": 57,
+  "_type": "procedure",
+  "definition": {
+    "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"event_trigger\" deletable=\"false\" x=\"40\" y=\"40\"><field name=\"trigger\">no_ext_trigger</field><next><block type=\"return_number\"><value name=\"return\"><block type=\"fixed_ternary\"><value name=\"cond\"><block type=\"compare_vector\" inline=\"false\"><field name=\"operator\">=</field><value name=\"left\"><block type=\"get_vector_from_item_nbt_tag\"><value name=\"name\"><block type=\"text\"><field name=\"TEXT\">switch</field></block></value><value name=\"item\"><block type=\"itemstack_to_mcitem\"></block></value></block></value><value name=\"right\"><block type=\"get_vector\"><value name=\"x\"><block type=\"math_number\"><field name=\"NUM\">0</field></block></value><value name=\"y\"><block type=\"math_number\"><field name=\"NUM\">0</field></block></value><value name=\"z\"><block type=\"math_number\"><field name=\"NUM\">0</field></block></value></block></value></block></value><value name=\"then\"><block type=\"math_number\"><field name=\"NUM\">0</field></block></value><value name=\"else\"><block type=\"math_number\"><field name=\"NUM\">1</field></block></value></block></value></block></next></block></xml>"
+  }
+}

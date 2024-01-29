@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "ventilation_slab",
+        "1": "ventilation",
+        "2": "ventilation_grid"
+      },
+      "name": "default"
+    }
+  }
+}

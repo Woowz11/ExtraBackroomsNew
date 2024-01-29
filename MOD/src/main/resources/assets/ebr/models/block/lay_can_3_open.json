@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_can_big_open",
+  "textures": {
+    "all": "ebr:block/canbig1",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/canbig1"
+  },
+  "render_type": "translucent"
+}

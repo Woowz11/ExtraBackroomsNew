@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "ebr:block/minecraft_dirt",
+    "up": "ebr:block/minecraft_grass",
+    "north": "ebr:block/minecraft_grass_side",
+    "east": "ebr:block/minecraft_grass_side",
+    "south": "ebr:block/minecraft_grass_side",
+    "west": "ebr:block/minecraft_grass_side",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

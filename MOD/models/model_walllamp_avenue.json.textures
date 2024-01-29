@@ -11,6 +11,12 @@
         "0": "model_walllamp_1_rust"
       },
       "name": "rust"
+    },
+    "disable": {
+      "map": {
+        "0": "model_walllamp_1_disable"
+      },
+      "name": "disable"
     }
   }
 }

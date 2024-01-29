@@ -5,8 +5,29 @@
     "renderType": 0,
     "texture": "connector",
     "customModelName": "Normal",
-    "customProperties": {},
-    "states": [],
+    "customProperties": {
+      "has_switch": {
+        "name": "ConnectorHasSwitch"
+      }
+    },
+    "states": [
+      {
+        "renderType": 0,
+        "texture": "connector_has_switch",
+        "customModelName": "Normal",
+        "stateMap": [
+          {
+            "property": {
+              "min": -1.7976931348623157E308,
+              "max": 1.7976931348623157E308,
+              "name": "CUSTOM:has_switch",
+              "type": "number"
+            },
+            "value": 1.0
+          }
+        ]
+      }
+    ],
     "name": "Коннектор [ИНСТРУМЕНТ]",
     "rarity": "COMMON",
     "creativeTab": {

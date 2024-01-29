@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_walllamp_rivoli",
+  "textures": {
+    "all": "ebr:block/model_walllamp_2_disable",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/model_walllamp_2_disable"
+  },
+  "render_type": "cutout"
+}

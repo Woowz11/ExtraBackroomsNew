@@ -27,6 +27,20 @@
         "1": "ceiling_lamp_base"
       },
       "name": "smart_off"
+    },
+    "red": {
+      "map": {
+        "0": "ceiling_lamp_red",
+        "1": "ceiling_lamp_base"
+      },
+      "name": "red"
+    },
+    "red_off": {
+      "map": {
+        "0": "ceiling_lamp_red_off",
+        "1": "ceiling_lamp_base"
+      },
+      "name": "red_off"
     }
   }
 }

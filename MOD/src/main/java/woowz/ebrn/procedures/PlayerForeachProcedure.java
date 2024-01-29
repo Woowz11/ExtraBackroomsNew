@@ -5,8 +5,14 @@ import woowz.ebrn.network.EbrModVariables;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.GameType;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.util.RandomSource;
+import net.minecraft.util.Mth;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.core.BlockPos;
 import net.minecraft.client.Minecraft;
 
 import java.util.ArrayList;
@@ -46,6 +52,37 @@ public class PlayerForeachProcedure {
 				if (EbrModVariables.MapVariables.get(world).public_ebr) {
 					if (Math.random() > 0.99) {
 						EntitiesSpawnProcedure.execute(world, (entityiterator.getX()), (entityiterator.getY()), (entityiterator.getZ()));
+					}
+				}
+				if (world.getMaxLocalRawBrightness(BlockPos.containing(entityiterator.getX(), entityiterator.getY() + 1, entityiterator.getZ())) <= 2) {
+					{
+						double _setval = (entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).DarkTimer + 1;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.DarkTimer = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
+					}
+					if ((entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).DarkTimer >= 300) {
+						if (!(entityiterator instanceof LivingEntity _livEnt6 && _livEnt6.hasEffect(MobEffects.NIGHT_VISION))) {
+							if (entityiterator instanceof LivingEntity _entity && !_entity.level.isClientSide())
+								_entity.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 20000000, 0, false, false));
+						}
+					}
+				} else {
+					if (entityiterator instanceof LivingEntity _livEnt8 && _livEnt8.hasEffect(MobEffects.NIGHT_VISION)) {
+						if (entityiterator instanceof LivingEntity _entity)
+							_entity.removeEffect(MobEffects.NIGHT_VISION);
+						if (entityiterator instanceof LivingEntity _entity && !_entity.level.isClientSide())
+							_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, Mth.nextInt(RandomSource.create(), 20, 80), 0, false, false));
+						if (entityiterator instanceof LivingEntity _entity && !_entity.level.isClientSide())
+							_entity.addEffect(new MobEffectInstance(MobEffects.DARKNESS, Mth.nextInt(RandomSource.create(), 20, 80), 0, false, false));
+					}
+					{
+						double _setval = 0;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.DarkTimer = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
 					}
 				}
 			}

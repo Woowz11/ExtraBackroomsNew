@@ -11,6 +11,18 @@
         "0": "model_walllamp1"
       },
       "name": "old"
+    },
+    "disable": {
+      "map": {
+        "0": "model_walllamp_disable"
+      },
+      "name": "disable"
+    },
+    "disable_old": {
+      "map": {
+        "0": "model_walllamp1_disable"
+      },
+      "name": "disable_old"
     }
   }
 }

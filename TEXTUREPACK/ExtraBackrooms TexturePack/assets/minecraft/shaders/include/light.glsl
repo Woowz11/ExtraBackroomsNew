@@ -13,8 +13,13 @@ vec4 minecraft_mix_light(vec3 lightDir0, vec3 lightDir1, vec3 normal, vec4 color
 }
 
 vec4 minecraft_sample_lightmap(sampler2D lightMap, ivec2 uv) {
-	float light = float(uv.x)/256-0.1;
-	float skylight = float(uv.y)/256-0.1;
-	float resultlight = clamp(light+skylight,0,256);
+	vec4 oldlight = texture(lightMap, vec2(0.5 / 16.0));
+	float light = float(uv.x)/200-0.1;
+	float skylight = float(uv.y)/200-0.1;
+	float resultlight = clamp(light+skylight,0,0.8);
+	if(oldlight.x > 0.8){
+		resultlight = resultlight + 0.02;
+		resultlight = resultlight * 2;
+	}
     return vec4(resultlight,resultlight,resultlight,1);
 }

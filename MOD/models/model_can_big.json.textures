@@ -5,6 +5,12 @@
         "0": "canbig"
       },
       "name": "default"
+    },
+    "sosage": {
+      "map": {
+        "0": "canbig1"
+      },
+      "name": "sosage"
     }
   }
 }

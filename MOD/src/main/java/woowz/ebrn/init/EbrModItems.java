@@ -4,16 +4,19 @@
  */
 package woowz.ebrn.init;
 
+import woowz.ebrn.procedures.ConnectorHasSwitchProcedure;
 import woowz.ebrn.item.ToolConnectorItem;
 import woowz.ebrn.item.ItemSpiderItem;
 import woowz.ebrn.item.ItemScrewdriverItem;
 import woowz.ebrn.item.ItemRodItem;
+import woowz.ebrn.item.ItemRockItem;
 import woowz.ebrn.item.ItemRatItem;
 import woowz.ebrn.item.ItemPillWhiteItem;
 import woowz.ebrn.item.ItemPillRedItem;
 import woowz.ebrn.item.ItemPillOrangeItem;
 import woowz.ebrn.item.ItemPillItem;
 import woowz.ebrn.item.ItemKnifeItem;
+import woowz.ebrn.item.ItemGPSItem;
 import woowz.ebrn.item.ItemForkItem;
 import woowz.ebrn.item.ItemFlyItem;
 import woowz.ebrn.item.ItemEmergencyRationItem;
@@ -32,6 +35,7 @@ import woowz.ebrn.item.ItemChocolade1HalfItem;
 import woowz.ebrn.item.ItemChipsItem;
 import woowz.ebrn.item.ItemCentipedeItem;
 import woowz.ebrn.item.ItemCeilingItem;
+import woowz.ebrn.item.ItemCeiling4Item;
 import woowz.ebrn.item.ItemCeiling3Item;
 import woowz.ebrn.item.ItemCeiling2Item;
 import woowz.ebrn.item.ItemCeiling1Item;
@@ -40,6 +44,8 @@ import woowz.ebrn.item.ItemCanOpenerItem;
 import woowz.ebrn.item.ItemCanOpenItem;
 import woowz.ebrn.item.ItemCanItem;
 import woowz.ebrn.item.ItemCanEmptyItem;
+import woowz.ebrn.item.ItemCan3OpenItem;
+import woowz.ebrn.item.ItemCan3Item;
 import woowz.ebrn.item.ItemCan2OpenItem;
 import woowz.ebrn.item.ItemCan2Item;
 import woowz.ebrn.item.ItemCan1OpenItem;
@@ -66,17 +72,25 @@ import woowz.ebrn.item.ItemBottleColaHalfItem;
 import woowz.ebrn.item.ItemBottleBloodItem;
 import woowz.ebrn.item.ItemBottleBloodHalfItem;
 import woowz.ebrn.item.ItemBandagesItem;
+import woowz.ebrn.item.BlockMinecraftWaterItem;
 import woowz.ebrn.EbrMod;
 
 import net.minecraftforge.registries.RegistryObject;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.common.ForgeSpawnEggItem;
+import net.minecraftforge.api.distmarker.Dist;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.client.renderer.item.ItemProperties;
 
+@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public class EbrModItems {
 	public static final DeferredRegister<Item> REGISTRY = DeferredRegister.create(ForgeRegistries.ITEMS, EbrMod.MODID);
 	public static final RegistryObject<Item> BLOCK_WHITE = block(EbrModBlocks.BLOCK_WHITE);
@@ -292,12 +306,6 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_15_BOTTOM_FRONT_WALLPAPER = block(EbrModBlocks.BLOCK_WALLPAPER_15_BOTTOM_FRONT_WALLPAPER);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_16 = block(EbrModBlocks.BLOCK_WALLPAPER_16);
 	public static final RegistryObject<Item> BLOCK_CONCRETE_1_CEILING = block(EbrModBlocks.BLOCK_CONCRETE_1_CEILING);
-	public static final RegistryObject<Item> BLOCK_CEILING_EMPTY = block(EbrModBlocks.BLOCK_CEILING_EMPTY);
-	public static final RegistryObject<Item> BLOCK_CEILING = block(EbrModBlocks.BLOCK_CEILING);
-	public static final RegistryObject<Item> BLOCK_CEILING_1 = block(EbrModBlocks.BLOCK_CEILING_1);
-	public static final RegistryObject<Item> BLOCK_CEILING_2 = block(EbrModBlocks.BLOCK_CEILING_2);
-	public static final RegistryObject<Item> BLOCK_CEILING_3 = block(EbrModBlocks.BLOCK_CEILING_3);
-	public static final RegistryObject<Item> BLOCK_CEILING_VENTILATION = block(EbrModBlocks.BLOCK_CEILING_VENTILATION);
 	public static final RegistryObject<Item> BLOCK_FLOOR = block(EbrModBlocks.BLOCK_FLOOR);
 	public static final RegistryObject<Item> BLOCK_FLOOR_SLAB = block(EbrModBlocks.BLOCK_FLOOR_SLAB);
 	public static final RegistryObject<Item> BLOCK_FLOOR_1 = block(EbrModBlocks.BLOCK_FLOOR_1);
@@ -380,9 +388,15 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_CARPET_6 = block(EbrModBlocks.BLOCK_CARPET_6);
 	public static final RegistryObject<Item> BLOCK_PICTURE_FAKE_SKY = block(EbrModBlocks.BLOCK_PICTURE_FAKE_SKY);
 	public static final RegistryObject<Item> BLOCK_PICTURE_FAKE_SKY_SLAB = block(EbrModBlocks.BLOCK_PICTURE_FAKE_SKY_SLAB);
+	public static final RegistryObject<Item> BLOCK_CEILING_EMPTY = block(EbrModBlocks.BLOCK_CEILING_EMPTY);
+	public static final RegistryObject<Item> BLOCK_CEILING = block(EbrModBlocks.BLOCK_CEILING);
+	public static final RegistryObject<Item> BLOCK_CEILING_1 = block(EbrModBlocks.BLOCK_CEILING_1);
+	public static final RegistryObject<Item> BLOCK_CEILING_2 = block(EbrModBlocks.BLOCK_CEILING_2);
+	public static final RegistryObject<Item> BLOCK_CEILING_3 = block(EbrModBlocks.BLOCK_CEILING_3);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP = block(EbrModBlocks.BLOCK_CEILING_LAMP);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_OFF = block(EbrModBlocks.BLOCK_CEILING_LAMP_OFF);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_GLITCHING = block(EbrModBlocks.BLOCK_CEILING_LAMP_GLITCHING);
+	public static final RegistryObject<Item> BLOCK_CEILING_VENTILATION = block(EbrModBlocks.BLOCK_CEILING_VENTILATION);
 	public static final RegistryObject<Item> BLOCK_WINDOW = block(EbrModBlocks.BLOCK_WINDOW);
 	public static final RegistryObject<Item> BLOCK_WINDOW_BROKEN = block(EbrModBlocks.BLOCK_WINDOW_BROKEN);
 	public static final RegistryObject<Item> BLOCK_WINDOW_TOP = block(EbrModBlocks.BLOCK_WINDOW_TOP);
@@ -424,17 +438,28 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_VENTILATION_FRONT_CONCRETE = block(EbrModBlocks.BLOCK_VENTILATION_FRONT_CONCRETE);
 	public static final RegistryObject<Item> BLOCK_VENTILATION_FRONT_WALLPAPER = block(EbrModBlocks.BLOCK_VENTILATION_FRONT_WALLPAPER);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_SMALL = block(EbrModBlocks.BLOCK_WALLLAMP_SMALL);
+	public static final RegistryObject<Item> BLOCK_WALLLAMP_SMALL_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_SMALL_DISABLE);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP = block(EbrModBlocks.BLOCK_WALLLAMP);
+	public static final RegistryObject<Item> BLOCK_WALLLAMP_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_DISABLE);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_1 = block(EbrModBlocks.BLOCK_WALLLAMP_1);
+	public static final RegistryObject<Item> BLOCK_WALLLAMP_1_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_1_DISABLE);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_AVENUE = block(EbrModBlocks.BLOCK_WALLLAMP_AVENUE);
+	public static final RegistryObject<Item> BLOCK_WALLLAMP_AVENUE_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_AVENUE_DISABLE);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_AVENUE_RUST = block(EbrModBlocks.BLOCK_WALLLAMP_AVENUE_RUST);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_RIVOLI = block(EbrModBlocks.BLOCK_WALLLAMP_RIVOLI);
+	public static final RegistryObject<Item> BLOCK_WALLLAMP_RIVOLI_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_RIVOLI_DISABLE);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_PRESSURE = block(EbrModBlocks.BLOCK_WALLLAMP_PRESSURE);
+	public static final RegistryObject<Item> BLOCK_WALLLAMP_PRESSURE_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_PRESSURE_DISABLE);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_CANDLE = block(EbrModBlocks.BLOCK_WALLLAMP_CANDLE);
+	public static final RegistryObject<Item> BLOCK_WALLLAMP_CANDLE_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_CANDLE_DISABLE);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_POOL = block(EbrModBlocks.BLOCK_WALLLAMP_POOL);
+	public static final RegistryObject<Item> BLOCK_WALLLAMP_POOL_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_POOL_DISABLE);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_FLUORESCENT = block(EbrModBlocks.BLOCK_WALLLAMP_FLUORESCENT);
+	public static final RegistryObject<Item> BLOCK_WALLLAMP_FLUORESCENT_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_FLUORESCENT_DISABLE);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_FLUORESCENT = block(EbrModBlocks.BLOCK_CEILING_LAMP_FLUORESCENT);
+	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_FLUORESCENT_DISABLE = block(EbrModBlocks.BLOCK_CEILING_LAMP_FLUORESCENT_DISABLE);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_HANGING = block(EbrModBlocks.BLOCK_CEILING_LAMP_HANGING);
+	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_HANGING_DISABLE = block(EbrModBlocks.BLOCK_CEILING_LAMP_HANGING_DISABLE);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_CHANDELIER = block(EbrModBlocks.BLOCK_CEILING_LAMP_CHANDELIER);
 	public static final RegistryObject<Item> BLOCK_BARBED_WIRE = block(EbrModBlocks.BLOCK_BARBED_WIRE);
 	public static final RegistryObject<Item> BLOCK_RADIATOR = block(EbrModBlocks.BLOCK_RADIATOR);
@@ -524,6 +549,7 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_PARKING_SIGN_5 = block(EbrModBlocks.BLOCK_PARKING_SIGN_5);
 	public static final RegistryObject<Item> BLOCK_PARKING_SIGN_6 = block(EbrModBlocks.BLOCK_PARKING_SIGN_6);
 	public static final RegistryObject<Item> BLOCK_PARKING_SIGN_7 = block(EbrModBlocks.BLOCK_PARKING_SIGN_7);
+	public static final RegistryObject<Item> BLOCK_SKYBOX = block(EbrModBlocks.BLOCK_SKYBOX);
 	public static final RegistryObject<Item> BLOCK_CEILING_GENERATOR = block(EbrModBlocks.BLOCK_CEILING_GENERATOR);
 	public static final RegistryObject<Item> BLOCK_CEILING_1_GENERATOR = block(EbrModBlocks.BLOCK_CEILING_1_GENERATOR);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_GENERATOR = block(EbrModBlocks.BLOCK_CEILING_LAMP_GENERATOR);
@@ -550,6 +576,7 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_SLAB_VERTICAL_SLIM = block(EbrModBlocks.BLOCK_PLACEHOLDER_SLAB_VERTICAL_SLIM);
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_WALL_TOP_HALF = block(EbrModBlocks.BLOCK_PLACEHOLDER_WALL_TOP_HALF);
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_SOCKET = block(EbrModBlocks.BLOCK_PLACEHOLDER_SOCKET);
+	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PANEL = block(EbrModBlocks.BLOCK_PLACEHOLDER_PANEL);
 	public static final RegistryObject<Item> ITEM_CEILING = REGISTRY.register("item_ceiling", () -> new ItemCeilingItem());
 	public static final RegistryObject<Item> ITEM_CEILING_1 = REGISTRY.register("item_ceiling_1", () -> new ItemCeiling1Item());
 	public static final RegistryObject<Item> ITEM_CEILING_2 = REGISTRY.register("item_ceiling_2", () -> new ItemCeiling2Item());
@@ -692,10 +719,52 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_DOOR_3_OPEN = block(EbrModBlocks.BLOCK_DOOR_3_OPEN);
 	public static final RegistryObject<Item> BLOCK_DOOR_3_MIRRORED_OPEN = block(EbrModBlocks.BLOCK_DOOR_3_MIRRORED_OPEN);
 	public static final RegistryObject<Item> BLOCK_TRAPDOOR_OPEN = block(EbrModBlocks.BLOCK_TRAPDOOR_OPEN);
-	public static final RegistryObject<Item> BLOCK_SKYBOX = block(EbrModBlocks.BLOCK_SKYBOX);
-	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PANEL = block(EbrModBlocks.BLOCK_PLACEHOLDER_PANEL);
+	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_RED = block(EbrModBlocks.BLOCK_CEILING_LAMP_RED);
+	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_RED_OFF = block(EbrModBlocks.BLOCK_CEILING_LAMP_RED_OFF);
+	public static final RegistryObject<Item> ITEM_CEILING_4 = REGISTRY.register("item_ceiling_4", () -> new ItemCeiling4Item());
+	public static final RegistryObject<Item> BLOCK_CEILING_4 = block(EbrModBlocks.BLOCK_CEILING_4);
+	public static final RegistryObject<Item> BLOCK_CEILING_4_GENERATOR = block(EbrModBlocks.BLOCK_CEILING_4_GENERATOR);
+	public static final RegistryObject<Item> BLOCK_TILES_5 = block(EbrModBlocks.BLOCK_TILES_5);
+	public static final RegistryObject<Item> BLOCK_TILES_6 = block(EbrModBlocks.BLOCK_TILES_6);
+	public static final RegistryObject<Item> BLOCK_TILES_5_TILES_6 = block(EbrModBlocks.BLOCK_TILES_5_TILES_6);
+	public static final RegistryObject<Item> BLOCK_TILES_6_TILES_5 = block(EbrModBlocks.BLOCK_TILES_6_TILES_5);
+	public static final RegistryObject<Item> BLOCK_WALLPAPER_FRONT_WALLPAPER_17 = block(EbrModBlocks.BLOCK_WALLPAPER_FRONT_WALLPAPER_17);
+	public static final RegistryObject<Item> ITEM_GPS = REGISTRY.register("item_gps", () -> new ItemGPSItem());
+	public static final RegistryObject<Item> LAY_GPS = block(EbrModBlocks.LAY_GPS);
+	public static final RegistryObject<Item> BLOCK_VENTILATION_END = block(EbrModBlocks.BLOCK_VENTILATION_END);
+	public static final RegistryObject<Item> BLOCK_CARPET_11 = block(EbrModBlocks.BLOCK_CARPET_11);
+	public static final RegistryObject<Item> BLOCK_METAL_1 = block(EbrModBlocks.BLOCK_METAL_1);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_STONE = block(EbrModBlocks.BLOCK_MINECRAFT_STONE);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_COBBLESTONE = block(EbrModBlocks.BLOCK_MINECRAFT_COBBLESTONE);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_SAND = block(EbrModBlocks.BLOCK_MINECRAFT_SAND);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_DIRT = block(EbrModBlocks.BLOCK_MINECRAFT_DIRT);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_OAK = block(EbrModBlocks.BLOCK_MINECRAFT_OAK);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_GLASS = block(EbrModBlocks.BLOCK_MINECRAFT_GLASS);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_GRASS = block(EbrModBlocks.BLOCK_MINECRAFT_GRASS);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_PLANKS = block(EbrModBlocks.BLOCK_MINECRAFT_PLANKS);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_GRAVEL = block(EbrModBlocks.BLOCK_MINECRAFT_GRAVEL);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_LEAVES = block(EbrModBlocks.BLOCK_MINECRAFT_LEAVES);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_BEDROCK = block(EbrModBlocks.BLOCK_MINECRAFT_BEDROCK);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_COBBLESTONE_MOSSY = block(EbrModBlocks.BLOCK_MINECRAFT_COBBLESTONE_MOSSY);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_BRICKS = block(EbrModBlocks.BLOCK_MINECRAFT_BRICKS);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_OBSIDIAN = block(EbrModBlocks.BLOCK_MINECRAFT_OBSIDIAN);
+	public static final RegistryObject<Item> BLOCK_MINECRAFT_WATER_BUCKET = REGISTRY.register("block_minecraft_water_bucket", () -> new BlockMinecraftWaterItem());
+	public static final RegistryObject<Item> ITEM_CAN_3 = REGISTRY.register("item_can_3", () -> new ItemCan3Item());
+	public static final RegistryObject<Item> ITEM_CAN_3_OPEN = REGISTRY.register("item_can_3_open", () -> new ItemCan3OpenItem());
+	public static final RegistryObject<Item> LAY_CAN_3 = block(EbrModBlocks.LAY_CAN_3);
+	public static final RegistryObject<Item> LAY_CAN_3_OPEN = block(EbrModBlocks.LAY_CAN_3_OPEN);
+	public static final RegistryObject<Item> ITEM_ROCK = REGISTRY.register("item_rock", () -> new ItemRockItem());
+	public static final RegistryObject<Item> LAY_ROCK = block(EbrModBlocks.LAY_ROCK);
+	public static final RegistryObject<Item> BLOCK_COMPUTER_ON = block(EbrModBlocks.BLOCK_COMPUTER_ON);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));
+	}
+
+	@SubscribeEvent
+	public static void clientLoad(FMLClientSetupEvent event) {
+		event.enqueueWork(() -> {
+			ItemProperties.register(TOOL_CONNECTOR.get(), new ResourceLocation("ebr:tool_connector_has_switch"), (itemStackToRender, clientWorld, entity, itemEntityId) -> (float) ConnectorHasSwitchProcedure.execute(itemStackToRender));
+		});
 	}
 }

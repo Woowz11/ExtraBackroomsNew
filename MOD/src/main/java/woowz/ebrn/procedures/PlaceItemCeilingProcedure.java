@@ -19,8 +19,10 @@ public class PlaceItemCeilingProcedure {
 		double old_c_5 = 0;
 		double old_c_6 = 0;
 		double old_c_7 = 0;
-		id = (EbrModItems.ITEM_CEILING.get() == itemstackiterator.getItem()) ? 0 : (EbrModItems.ITEM_CEILING_1.get() == itemstackiterator.getItem()) ? 1 : (EbrModItems.ITEM_CEILING_2.get() == itemstackiterator.getItem()) ? 2 : 3;
-		old_c_1 = (world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip10 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip10) : -1;
+		id = (EbrModItems.ITEM_CEILING.get() == itemstackiterator.getItem())
+				? 0
+				: (EbrModItems.ITEM_CEILING_1.get() == itemstackiterator.getItem()) ? 1 : (EbrModItems.ITEM_CEILING_2.get() == itemstackiterator.getItem()) ? 2 : (EbrModItems.ITEM_CEILING_3.get() == itemstackiterator.getItem()) ? 3 : 4;
+		old_c_1 = (world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip13 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip13) : -1;
 		if (EbrModBlocks.LAY_CEILING.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CEILING_2.get().defaultBlockState(), 3);
 			{

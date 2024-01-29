@@ -1,0 +1,11 @@
+{
+  "parent": "ebr:custom/model_ventilation_end",
+  "textures": {
+    "all": "ebr:block/ventilation",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/ventilation_slab",
+    "1": "ebr:block/ventilation",
+    "2": "ebr:block/ventilation_grid"
+  },
+  "render_type": "solid"
+}

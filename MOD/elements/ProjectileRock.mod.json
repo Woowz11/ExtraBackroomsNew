@@ -1,0 +1,25 @@
+{
+  "_fv": 57,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:ItemRock"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": ""
+    },
+    "igniteFire": false,
+    "power": 0.7000000000000001,
+    "damage": 2.0,
+    "knockback": 0,
+    "entityModel": "Modelmodel_rock",
+    "customModelTexture": "rocks.png",
+    "onHitsBlock": {
+      "name": "ProjectileRockDrop"
+    },
+    "onHitsEntity": {
+      "name": "ProjectileRockHit"
+    }
+  }
+}

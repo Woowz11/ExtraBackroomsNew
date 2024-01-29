@@ -1,6 +1,7 @@
 
 package woowz.ebrn.block;
 
+import woowz.ebrn.procedures.SwitchProcedureTickProcedure;
 import woowz.ebrn.procedures.SwitchProcedureProcedure;
 import woowz.ebrn.block.entity.BlockSwitchBlockEntity;
 
@@ -36,6 +37,8 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.util.RandomSource;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.network.chat.Component;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
@@ -120,6 +123,22 @@ public class BlockSwitchBlock extends Block implements SimpleWaterloggedBlock, E
 		if (!dropsOriginal.isEmpty())
 			return dropsOriginal;
 		return Collections.singletonList(new ItemStack(this, 1));
+	}
+
+	@Override
+	public void onPlace(BlockState blockstate, Level world, BlockPos pos, BlockState oldState, boolean moving) {
+		super.onPlace(blockstate, world, pos, oldState, moving);
+		world.scheduleTick(pos, this, 10);
+	}
+
+	@Override
+	public void tick(BlockState blockstate, ServerLevel world, BlockPos pos, RandomSource random) {
+		super.tick(blockstate, world, pos, random);
+		int x = pos.getX();
+		int y = pos.getY();
+		int z = pos.getZ();
+		SwitchProcedureTickProcedure.execute(world, x, y, z);
+		world.scheduleTick(pos, this, 10);
 	}
 
 	@Override

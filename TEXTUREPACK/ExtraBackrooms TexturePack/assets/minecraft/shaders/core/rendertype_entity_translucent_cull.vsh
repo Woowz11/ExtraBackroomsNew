@@ -31,8 +31,9 @@ void main() {
     gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
 
     vertexDistance = fog_distance(ModelViewMat, IViewRotMat * Position, FogShape);
-	float light = clamp((float(UV2.x)/350-0.1)+(float(UV2.y)/350-0.1),0,350);
-    vertexColor = minecraft_mix_light(Light0_Direction, Light1_Direction, Normal, Color) * vec4(light,light,light,1);
+	float light = clamp((float(UV2.x)/256-0.1)+(float(UV2.y)/256-0.1),0,1); vec4 oldlight = texelFetch(Sampler2, UV2 / 16, 0); if(oldlight.x > 0.8 && vertexDistance<100){ light = light + 0.02; light = light * 2; }
+	vec4 lightMapColor = vec4(light,light,light,1);
+    vertexColor = minecraft_mix_light(Light0_Direction, Light1_Direction, Normal, Color) * lightMapColor;
     texCoord0 = UV0;
     texCoord1 = UV1;
     texCoord2 = UV2;

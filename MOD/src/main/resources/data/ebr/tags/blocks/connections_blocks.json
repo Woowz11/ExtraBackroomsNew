@@ -1,7 +1,33 @@
 {
   "replace": false,
   "values": [
+    "ebr:block_walllamp_avenue",
+    "ebr:block_ceiling_lamp_hanging_disable",
+    "ebr:block_ceiling_lamp_red",
+    "ebr:block_walllamp_fluorescent_disable",
+    "ebr:block_walllamp_pressure",
+    "ebr:block_walllamp_small_disable",
     "ebr:block_ceiling_lamp_off",
-    "ebr:block_ceiling_lamp"
+    "ebr:block_walllamp_small",
+    "ebr:block_ceiling_lamp_red_off",
+    "ebr:block_walllamp_fluorescent",
+    "ebr:block_walllamp_rivoli_disable",
+    "ebr:block_walllamp_pool_disable",
+    "ebr:block_black",
+    "ebr:block_ceiling_lamp_fluorescent_disable",
+    "ebr:block_white",
+    "ebr:block_walllamp_candle",
+    "ebr:block_walllamp_pressure_disable",
+    "ebr:block_ceiling_lamp_hanging",
+    "ebr:block_walllamp",
+    "ebr:block_ceiling_lamp_fluorescent",
+    "ebr:block_walllamp_1",
+    "ebr:block_ceiling_lamp",
+    "ebr:block_walllamp_rivoli",
+    "ebr:block_walllamp_1_disable",
+    "ebr:block_walllamp_candle_disable",
+    "ebr:block_walllamp_pool",
+    "ebr:block_walllamp_disable",
+    "ebr:block_walllamp_avenue_disable"
   ]
 }

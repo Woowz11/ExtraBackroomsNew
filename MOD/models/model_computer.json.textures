@@ -5,6 +5,12 @@
         "0": "model_computer"
       },
       "name": "default"
+    },
+    "on": {
+      "map": {
+        "0": "model_computer_on"
+      },
+      "name": "on"
     }
   }
 }

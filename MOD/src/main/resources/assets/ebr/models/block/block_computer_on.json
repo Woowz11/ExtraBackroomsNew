@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_computer",
+  "textures": {
+    "all": "ebr:block/model_computer_on",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/model_computer_on"
+  },
+  "render_type": "solid"
+}

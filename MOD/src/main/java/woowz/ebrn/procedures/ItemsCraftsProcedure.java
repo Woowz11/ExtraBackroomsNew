@@ -31,7 +31,7 @@ public class ItemsCraftsProcedure {
 	}
 
 	private static void execute(@Nullable Event event, LevelAccessor world, double x, double y, double z, ItemStack itemstack) {
-		if (EbrModItems.ITEM_CAN_OPEN.get() == itemstack.getItem() || EbrModItems.ITEM_CAN_1_OPEN.get() == itemstack.getItem() || EbrModItems.ITEM_CAN_2_OPEN.get() == itemstack.getItem()) {
+		if (EbrModItems.ITEM_CAN_OPEN.get() == itemstack.getItem() || EbrModItems.ITEM_CAN_1_OPEN.get() == itemstack.getItem() || EbrModItems.ITEM_CAN_2_OPEN.get() == itemstack.getItem() || EbrModItems.ITEM_CAN_3_OPEN.get() == itemstack.getItem()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("ebr:items.cans.open")), SoundSource.PLAYERS, (float) 0.5, (float) Mth.nextDouble(RandomSource.create(), 0.9, 1.1));

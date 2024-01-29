@@ -10,6 +10,84 @@
       },
       {
         "value": "CUSTOM:BlockCeilingLampOff"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampDisable"
+      },
+      {
+        "value": "CUSTOM:BlockWalllamp1Disable"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampAvenueDisable"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampRivoliDisable"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampPressureDisable"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampFluorescentDisable"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampCandleDisable"
+      },
+      {
+        "value": "CUSTOM:BlockCeilingLampHangingDisable"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampPoolDisable"
+      },
+      {
+        "value": "CUSTOM:BlockCeilingLampFluorescentDisable"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampSmallDisable"
+      },
+      {
+        "value": "CUSTOM:BlockWalllamp"
+      },
+      {
+        "value": "CUSTOM:BlockWalllamp1"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampAvenue"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampRivoli"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampFluorescent"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampCandle"
+      },
+      {
+        "value": "CUSTOM:BlockCeilingLampHanging"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampPool"
+      },
+      {
+        "value": "CUSTOM:BlockCeilingLampFluorescent"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampSmall"
+      },
+      {
+        "value": "CUSTOM:BlockWalllampPressure"
+      },
+      {
+        "value": "CUSTOM:BlockCeilingLampRed"
+      },
+      {
+        "value": "CUSTOM:BlockCeilingLampRedOff"
+      },
+      {
+        "value": "CUSTOM:BlockBlack"
+      },
+      {
+        "value": "CUSTOM:BlockWhite"
       }
     ],
     "functions": [],

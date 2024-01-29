@@ -1,0 +1,62 @@
+{
+	"credit": "Specially for Blood Raw Texture Pack! By Woowz11",
+	"textures": {
+		"0": "gps",
+		"particle": "gps"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 4],
+			"to": [10, 2, 11],
+			"faces": {
+				"north": {"uv": [8, 11, 12, 13], "texture": "#0"},
+				"east": {"uv": [15, 10, 13, 3], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [8, 0, 12, 2], "texture": "#0"},
+				"west": {"uv": [5, 3, 7, 10], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [4, 10, 0, 3], "texture": "#0"},
+				"down": {"uv": [8, 3, 12, 10], "texture": "#0"}
+			}
+		},
+		{
+			"from": [8, 0.5, 11],
+			"to": [10, 1.5, 14],
+			"faces": {
+				"east": {"uv": [0, 3, 1, 0], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [2, 1, 0, 0], "texture": "#0"},
+				"west": {"uv": [1, 0, 2, 3], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [2, 3, 0, 0], "texture": "#0"},
+				"down": {"uv": [2, 0, 0, 3], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-99.5, -7.12, 158.26],
+			"translation": [-2.25, 3, 5.25],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-99.5, -7.12, 158.26],
+			"translation": [-2.25, 3, 5.25],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_righthand": {
+			"rotation": [-99.69, 13.36, 161.71],
+			"translation": [-0.5, 3.5, 5.25],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-99.69, 13.36, 161.71],
+			"translation": [-0.5, 3.5, 5.25],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"ground": {
+			"translation": [0, 4.5, 0]
+		},
+		"gui": {
+			"rotation": [-100.11, 14.9, 153.59],
+			"translation": [-4, 1.5, 0],
+			"scale": [1.32422, 1.32422, 1.32422]
+		}
+	}
+}

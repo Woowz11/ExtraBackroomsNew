@@ -6,6 +6,7 @@ package woowz.ebrn.init;
 
 import woowz.ebrn.entity.SpiderEntity;
 import woowz.ebrn.entity.RatEntity;
+import woowz.ebrn.entity.ProjectileRockEntity;
 import woowz.ebrn.entity.HowlerEntity;
 import woowz.ebrn.entity.FlyEntity;
 import woowz.ebrn.entity.CockroachEntity;
@@ -49,6 +50,8 @@ public class EbrModEntities {
 					.sized(0.3f, 0.3f));
 	public static final RegistryObject<EntityType<HowlerEntity>> HOWLER = register("howler",
 			EntityType.Builder.<HowlerEntity>of(HowlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(HowlerEntity::new).fireImmune().sized(0.8f, 2.4f));
+	public static final RegistryObject<EntityType<ProjectileRockEntity>> PROJECTILE_ROCK = register("projectile_projectile_rock",
+			EntityType.Builder.<ProjectileRockEntity>of(ProjectileRockEntity::new, MobCategory.MISC).setCustomClientFactory(ProjectileRockEntity::new).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 
 	private static <T extends Entity> RegistryObject<EntityType<T>> register(String registryname, EntityType.Builder<T> entityTypeBuilder) {
 		return REGISTRY.register(registryname, () -> (EntityType<T>) entityTypeBuilder.build(registryname));
