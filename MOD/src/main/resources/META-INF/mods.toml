@@ -21,10 +21,4 @@ description="Special for ExtraBackrooms Server"
 
 
 
-[[dependencies.ebr]]
-    modId="kleidersplayerrenderer"
-    mandatory=false
-    versionRange="[0,)"
-    ordering="NONE"
-    side="BOTH"
 

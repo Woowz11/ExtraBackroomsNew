@@ -175,12 +175,99 @@ public class ToolConnectorInfoProcedure {
 					return _vec3;
 				}
 			}).get(itemstack, "switch")).z()), "blocks"))) {
-				world.addParticle((SimpleParticleType) (EbrModParticleTypes.DEBUG_PARTICLE.get()), ((vectoriterator).x() + 0.5), ((vectoriterator).y() + 0.5), ((vectoriterator).z() + 0.5), 0, 0, 0);
+				world.addParticle((SimpleParticleType) (EbrModParticleTypes.DEBUG_PARTICLE.get()), (((new Object() {
+					public Vec3 get(ItemStack _itemStack, String _name) {
+						Vec3 _vec3 = Vec3.ZERO;
+						try {
+							ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+							_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+						} catch (Exception _e) {
+						}
+						return _vec3;
+					}
+				}).get(itemstack, "switch")).x() + (vectoriterator).x() + 0.5), (((new Object() {
+					public Vec3 get(ItemStack _itemStack, String _name) {
+						Vec3 _vec3 = Vec3.ZERO;
+						try {
+							ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+							_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+						} catch (Exception _e) {
+						}
+						return _vec3;
+					}
+				}).get(itemstack, "switch")).y() + (vectoriterator).y() + 0.5), (((new Object() {
+					public Vec3 get(ItemStack _itemStack, String _name) {
+						Vec3 _vec3 = Vec3.ZERO;
+						try {
+							ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+							_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+						} catch (Exception _e) {
+						}
+						return _vec3;
+					}
+				}).get(itemstack, "switch")).z() + (vectoriterator).z() + 0.5), 0, 0, 0);
 				if (entity instanceof Player _player && !_player.level.isClientSide())
-					_player.displayClientMessage(Component
-							.literal(("\u00A7e\u0411\u043B\u043E\u043A [\u00A76" + ForgeRegistries.BLOCKS.getKey((world.getBlockState(BlockPos.containing((vectoriterator).x(), (vectoriterator).y(), (vectoriterator).z()))).getBlock()).toString()
-									+ "\u00A7e] (\u00A76" + (vectoriterator).x() + ", " + (vectoriterator).y() + ", " + (vectoriterator).z() + "\u00A7e)")),
-							false);
+					_player.displayClientMessage(Component.literal(("\u00A7e\u0411\u043B\u043E\u043A [\u00A76" + ForgeRegistries.BLOCKS.getKey((world.getBlockState(BlockPos.containing(((new Object() {
+						public Vec3 get(ItemStack _itemStack, String _name) {
+							Vec3 _vec3 = Vec3.ZERO;
+							try {
+								ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+								_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+							} catch (Exception _e) {
+							}
+							return _vec3;
+						}
+					}).get(itemstack, "switch")).x() + (vectoriterator).x(), ((new Object() {
+						public Vec3 get(ItemStack _itemStack, String _name) {
+							Vec3 _vec3 = Vec3.ZERO;
+							try {
+								ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+								_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+							} catch (Exception _e) {
+							}
+							return _vec3;
+						}
+					}).get(itemstack, "switch")).y() + (vectoriterator).y(), ((new Object() {
+						public Vec3 get(ItemStack _itemStack, String _name) {
+							Vec3 _vec3 = Vec3.ZERO;
+							try {
+								ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+								_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+							} catch (Exception _e) {
+							}
+							return _vec3;
+						}
+					}).get(itemstack, "switch")).z() + (vectoriterator).z()))).getBlock()).toString() + "\u00A7e] (\u00A76" + (((new Object() {
+						public Vec3 get(ItemStack _itemStack, String _name) {
+							Vec3 _vec3 = Vec3.ZERO;
+							try {
+								ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+								_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+							} catch (Exception _e) {
+							}
+							return _vec3;
+						}
+					}).get(itemstack, "switch")).x() + (vectoriterator).x()) + ", " + (((new Object() {
+						public Vec3 get(ItemStack _itemStack, String _name) {
+							Vec3 _vec3 = Vec3.ZERO;
+							try {
+								ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+								_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+							} catch (Exception _e) {
+							}
+							return _vec3;
+						}
+					}).get(itemstack, "switch")).y() + (vectoriterator).y()) + ", " + (((new Object() {
+						public Vec3 get(ItemStack _itemStack, String _name) {
+							Vec3 _vec3 = Vec3.ZERO;
+							try {
+								ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+								_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+							} catch (Exception _e) {
+							}
+							return _vec3;
+						}
+					}).get(itemstack, "switch")).z() + (vectoriterator).z()) + "\u00A7e) " + ("{\u00A76" + (vectoriterator).x() + ", " + (vectoriterator).y() + ", " + (vectoriterator).z() + "\u00A7e}"))), false);
 			}
 			if (entity instanceof Player _player && !_player.level.isClientSide())
 				_player.displayClientMessage(Component.literal("\u00A7a[]=========================[]"), false);

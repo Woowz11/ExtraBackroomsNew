@@ -50,12 +50,14 @@ public class CockroachEntity extends PathfinderMob {
 	@Override
 	protected void registerGoals() {
 		super.registerGoals();
-		this.goalSelector.addGoal(1, new AvoidEntityGoal<>(this, Player.class, (float) 6, 0.75, 0.75));
-		this.goalSelector.addGoal(2, new AvoidEntityGoal<>(this, RatEntity.class, (float) 6, 0.75, 0.75));
-		this.goalSelector.addGoal(3, new AvoidEntityGoal<>(this, SpiderEntity.class, (float) 6, 0.75, 0.75));
-		this.goalSelector.addGoal(4, new AvoidEntityGoal<>(this, CentipedeEntity.class, (float) 6, 0.75, 0.75));
-		this.goalSelector.addGoal(5, new WaterAvoidingRandomStrollGoal(this, 0.75));
-		this.goalSelector.addGoal(6, new RandomLookAroundGoal(this));
+		this.goalSelector.addGoal(1, new AvoidEntityGoal<>(this, HowlerEntity.class, (float) 6, 0.75, 0.75));
+		this.goalSelector.addGoal(2, new AvoidEntityGoal<>(this, PhenomenEntity.class, (float) 6, 0.75, 0.75));
+		this.goalSelector.addGoal(3, new AvoidEntityGoal<>(this, Player.class, (float) 6, 0.75, 0.75));
+		this.goalSelector.addGoal(4, new AvoidEntityGoal<>(this, RatEntity.class, (float) 6, 0.75, 0.75));
+		this.goalSelector.addGoal(5, new AvoidEntityGoal<>(this, SpiderEntity.class, (float) 6, 0.75, 0.75));
+		this.goalSelector.addGoal(6, new AvoidEntityGoal<>(this, CentipedeEntity.class, (float) 6, 0.75, 0.75));
+		this.goalSelector.addGoal(7, new WaterAvoidingRandomStrollGoal(this, 0.75));
+		this.goalSelector.addGoal(8, new RandomLookAroundGoal(this));
 	}
 
 	@Override

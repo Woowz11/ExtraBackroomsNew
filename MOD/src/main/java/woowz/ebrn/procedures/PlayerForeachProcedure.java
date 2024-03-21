@@ -2,6 +2,8 @@ package woowz.ebrn.procedures;
 
 import woowz.ebrn.network.EbrModVariables;
 
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.GameType;
 import net.minecraft.world.entity.player.Player;
@@ -12,7 +14,11 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.Mth;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.network.chat.Component;
 import net.minecraft.core.BlockPos;
+import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandSource;
 import net.minecraft.client.Minecraft;
 
 import java.util.ArrayList;
@@ -64,12 +70,15 @@ public class PlayerForeachProcedure {
 					}
 					if ((entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).DarkTimer >= 300) {
 						if (!(entityiterator instanceof LivingEntity _livEnt6 && _livEnt6.hasEffect(MobEffects.NIGHT_VISION))) {
-							if (entityiterator instanceof LivingEntity _entity && !_entity.level.isClientSide())
-								_entity.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 20000000, 0, false, false));
+							if (world instanceof ServerLevel _level)
+								_level.getServer().getCommands().performPrefixedCommand(
+										new CommandSourceStack(CommandSource.NULL, new Vec3((entityiterator.getX()), (entityiterator.getY()), (entityiterator.getZ())), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null)
+												.withSuppressedOutput(),
+										"effect give @p minecraft:night_vision infinite");
 						}
 					}
 				} else {
-					if (entityiterator instanceof LivingEntity _livEnt8 && _livEnt8.hasEffect(MobEffects.NIGHT_VISION)) {
+					if (entityiterator instanceof LivingEntity _livEnt11 && _livEnt11.hasEffect(MobEffects.NIGHT_VISION)) {
 						if (entityiterator instanceof LivingEntity _entity)
 							_entity.removeEffect(MobEffects.NIGHT_VISION);
 						if (entityiterator instanceof LivingEntity _entity && !_entity.level.isClientSide())

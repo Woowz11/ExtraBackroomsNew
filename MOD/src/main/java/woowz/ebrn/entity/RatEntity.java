@@ -49,9 +49,11 @@ public class RatEntity extends PathfinderMob {
 	@Override
 	protected void registerGoals() {
 		super.registerGoals();
-		this.goalSelector.addGoal(1, new AvoidEntityGoal<>(this, Player.class, (float) 12, 1.25, 1.25));
-		this.goalSelector.addGoal(2, new WaterAvoidingRandomStrollGoal(this, 1.25));
-		this.goalSelector.addGoal(3, new RandomLookAroundGoal(this));
+		this.goalSelector.addGoal(1, new AvoidEntityGoal<>(this, HowlerEntity.class, (float) 12, 1.25, 1.25));
+		this.goalSelector.addGoal(2, new AvoidEntityGoal<>(this, PhenomenEntity.class, (float) 12, 1.25, 1.25));
+		this.goalSelector.addGoal(3, new AvoidEntityGoal<>(this, Player.class, (float) 12, 1.25, 1.25));
+		this.goalSelector.addGoal(4, new WaterAvoidingRandomStrollGoal(this, 1.25));
+		this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
 	}
 
 	@Override

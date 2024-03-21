@@ -7,6 +7,7 @@ package woowz.ebrn.init;
 import woowz.ebrn.client.renderer.SpiderRenderer;
 import woowz.ebrn.client.renderer.RatRenderer;
 import woowz.ebrn.client.renderer.ProjectileRockRenderer;
+import woowz.ebrn.client.renderer.PhenomenRenderer;
 import woowz.ebrn.client.renderer.HowlerRenderer;
 import woowz.ebrn.client.renderer.FlyRenderer;
 import woowz.ebrn.client.renderer.CockroachRenderer;
@@ -28,5 +29,6 @@ public class EbrModEntityRenderers {
 		event.registerEntityRenderer(EbrModEntities.RAT.get(), RatRenderer::new);
 		event.registerEntityRenderer(EbrModEntities.HOWLER.get(), HowlerRenderer::new);
 		event.registerEntityRenderer(EbrModEntities.PROJECTILE_ROCK.get(), ProjectileRockRenderer::new);
+		event.registerEntityRenderer(EbrModEntities.PHENOMEN.get(), PhenomenRenderer::new);
 	}
 }

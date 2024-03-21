@@ -58,7 +58,7 @@
     "material": {
       "value": "ROCK"
     },
-    "tickRate": 10,
+    "tickRate": 0,
     "tickRandomly": false,
     "isReplaceable": false,
     "canProvidePower": false,
@@ -121,9 +121,6 @@
     "fluidRestrictions": [],
     "onRightClicked": {
       "name": "SwitchProcedure"
-    },
-    "onTickUpdate": {
-      "name": "SwitchProcedureTick"
     },
     "generateFeature": false,
     "restrictionBiomes": [],

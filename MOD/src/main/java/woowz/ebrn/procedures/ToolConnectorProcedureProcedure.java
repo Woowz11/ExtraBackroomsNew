@@ -158,7 +158,37 @@ public class ToolConnectorProcedureProcedure {
 								return _vec3;
 							}
 						}).get(itemstack, "switch")).z()), "blocks"))) {
-							if ((vectoriterator).equals((new Vec3(x, y, z)))) {
+							if ((vectoriterator).equals((new Vec3((x - ((new Object() {
+								public Vec3 get(ItemStack _itemStack, String _name) {
+									Vec3 _vec3 = Vec3.ZERO;
+									try {
+										ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+										_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+									} catch (Exception _e) {
+									}
+									return _vec3;
+								}
+							}).get(itemstack, "switch")).x()), (y - ((new Object() {
+								public Vec3 get(ItemStack _itemStack, String _name) {
+									Vec3 _vec3 = Vec3.ZERO;
+									try {
+										ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+										_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+									} catch (Exception _e) {
+									}
+									return _vec3;
+								}
+							}).get(itemstack, "switch")).y()), (z - ((new Object() {
+								public Vec3 get(ItemStack _itemStack, String _name) {
+									Vec3 _vec3 = Vec3.ZERO;
+									try {
+										ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+										_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+									} catch (Exception _e) {
+									}
+									return _vec3;
+								}
+							}).get(itemstack, "switch")).z()))))) {
 								delete = true;
 							}
 						}
@@ -216,7 +246,37 @@ public class ToolConnectorProcedureProcedure {
 							}).get(itemstack, "switch")).z()), "blocks");
 							{
 								List<Vec3> _list = v;
-								Vec3 _vec3 = (new Vec3(x, y, z));
+								Vec3 _vec3 = (new Vec3((x - ((new Object() {
+									public Vec3 get(ItemStack _itemStack, String _name) {
+										Vec3 _vec3 = Vec3.ZERO;
+										try {
+											ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+											_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+										} catch (Exception _e) {
+										}
+										return _vec3;
+									}
+								}).get(itemstack, "switch")).x()), (y - ((new Object() {
+									public Vec3 get(ItemStack _itemStack, String _name) {
+										Vec3 _vec3 = Vec3.ZERO;
+										try {
+											ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+											_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+										} catch (Exception _e) {
+										}
+										return _vec3;
+									}
+								}).get(itemstack, "switch")).y()), (z - ((new Object() {
+									public Vec3 get(ItemStack _itemStack, String _name) {
+										Vec3 _vec3 = Vec3.ZERO;
+										try {
+											ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+											_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+										} catch (Exception _e) {
+										}
+										return _vec3;
+									}
+								}).get(itemstack, "switch")).z())));
 								while (_list.indexOf(_vec3) != -1) {
 									_list.remove(_vec3);
 								}
@@ -323,7 +383,37 @@ public class ToolConnectorProcedureProcedure {
 									return _vec3;
 								}
 							}).get(itemstack, "switch")).z()), "blocks");
-							v.add((new Vec3(x, y, z)));
+							v.add((new Vec3((x - ((new Object() {
+								public Vec3 get(ItemStack _itemStack, String _name) {
+									Vec3 _vec3 = Vec3.ZERO;
+									try {
+										ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+										_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+									} catch (Exception _e) {
+									}
+									return _vec3;
+								}
+							}).get(itemstack, "switch")).x()), (y - ((new Object() {
+								public Vec3 get(ItemStack _itemStack, String _name) {
+									Vec3 _vec3 = Vec3.ZERO;
+									try {
+										ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+										_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+									} catch (Exception _e) {
+									}
+									return _vec3;
+								}
+							}).get(itemstack, "switch")).y()), (z - ((new Object() {
+								public Vec3 get(ItemStack _itemStack, String _name) {
+									Vec3 _vec3 = Vec3.ZERO;
+									try {
+										ListTag _listTag = _itemStack.getOrCreateTag().getList(_name, 6);
+										_vec3 = new Vec3(_listTag.getDouble(0), _listTag.getDouble(1), _listTag.getDouble(2));
+									} catch (Exception _e) {
+									}
+									return _vec3;
+								}
+							}).get(itemstack, "switch")).z()))));
 							if (!world.isClientSide()) {
 								BlockPos _blockPos = BlockPos.containing(((new Object() {
 									public Vec3 get(ItemStack _itemStack, String _name) {

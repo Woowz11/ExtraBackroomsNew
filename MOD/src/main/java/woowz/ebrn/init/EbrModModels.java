@@ -6,6 +6,7 @@ package woowz.ebrn.init;
 
 import woowz.ebrn.client.model.Modelspider;
 import woowz.ebrn.client.model.Modelrat;
+import woowz.ebrn.client.model.Modelphenomenon;
 import woowz.ebrn.client.model.Modelmodel_rock;
 import woowz.ebrn.client.model.Modelhowler;
 import woowz.ebrn.client.model.Modelfly;
@@ -21,6 +22,7 @@ import net.minecraftforge.api.distmarker.Dist;
 public class EbrModModels {
 	@SubscribeEvent
 	public static void registerLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
+		event.registerLayerDefinition(Modelphenomenon.LAYER_LOCATION, Modelphenomenon::createBodyLayer);
 		event.registerLayerDefinition(Modelcentipede.LAYER_LOCATION, Modelcentipede::createBodyLayer);
 		event.registerLayerDefinition(Modelrat.LAYER_LOCATION, Modelrat::createBodyLayer);
 		event.registerLayerDefinition(Modelcockroach.LAYER_LOCATION, Modelcockroach::createBodyLayer);

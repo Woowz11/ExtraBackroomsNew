@@ -7,6 +7,7 @@ import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.Mth;
@@ -22,6 +23,10 @@ public class PlayerPhysicalHurtProcedure {
 		if (Math.random() > 0.95 && !(entity instanceof LivingEntity _livEnt0 && _livEnt0.hasEffect(EbrModMobEffects.BLEEDING.get()))) {
 			if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 				_entity.addEffect(new MobEffectInstance(EbrModMobEffects.BLEEDING.get(), Mth.nextInt(RandomSource.create(), 200, 600), 0, false, false));
+		}
+		if (!(entity instanceof LivingEntity _livEnt3 && _livEnt3.hasEffect(MobEffects.MOVEMENT_SLOWDOWN))) {
+			if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 20, 1, false, false));
 		}
 		for (int index0 = 0; index0 < Mth.nextInt(RandomSource.create(), 0, (int) (amount * 3)); index0++) {
 			if (world instanceof ServerLevel _level)

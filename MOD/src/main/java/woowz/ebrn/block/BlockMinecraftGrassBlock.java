@@ -18,7 +18,7 @@ import java.util.Collections;
 
 public class BlockMinecraftGrassBlock extends Block {
 	public BlockMinecraftGrassBlock() {
-		super(BlockBehaviour.Properties.of(Material.GRASS).sound(SoundType.WET_GRASS).strength(-1, 3600000));
+		super(BlockBehaviour.Properties.of(Material.GRASS).sound(SoundType.GRASS).strength(-1, 3600000));
 	}
 
 	@Override

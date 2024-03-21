@@ -7,6 +7,7 @@
 §fyou're here
 §f§kaaaaaaaaaaaaaaaaaaaaaaa
 §4§kaaaaaaaaaaaaaaaaaaaaaaa
+§fPress '§e§nRESTART§r§f' to start again.
 §6love you
 §1????? ???
 §dim sorry
@@ -17,9 +18,14 @@
 §4keep going
 §4you'll be home soon
 §4everyone is waiting for you
-§6BACKROOMS
+§eBACKROOMS
 §3POOLROOMS
 §0WEIRDCORE
+§6WOODROOMS
+§fFRONTROOMS
+§5SUB§dROOMS
+§6F§2U§6N§2L§6E§2V§6E§2L
+§0DEATH
 §4No stop!
 §4Help me
 §4please stop
@@ -36,7 +42,7 @@
 §4remember me?
 §ehow to live
 §0be not afraid
-§dyoure going to be OKAY OKAY OKAY OKAY OKAY OKAY OKAY OKAY OKAY OKAY
+§dyoure going to be §aOKAY §eOKAY §6OKAY §4OKAY §8OKAY §0OKAY
 §dnever seen myself in the inside
 §4STOP LYING TO ME
 §4i know what youre doing
@@ -47,5 +53,27 @@
 §dcrush the skull
 §fI §7see §8you §0NOW
 §4-§2live
-§1backrooms version 2.§9§oinsert wierd character
+§1backrooms version 2.§9§oinsert weird character
 §m§4kill me
+§4VHS memories of a parallel §luniverse.
+§4§mError 404: §4§oEmotions not found.
+§4Lost in the §1digital static §4of my mind.
+§4Ctrl+Alt+Del §fon my feelings: rebooting the weirdcore vibe.
+§fDigital daydreams in a retro-future haze.
+§fLost signals and found echoes in the corridors of my mind.
+§fJourneying through the uncanny valley of my own existence.
+§fUnraveling the glitchy threads of a nostalgic nightmare.
+§dNostalgia.exe §fhas encountered a weirdcore error.
+§fVirtual realities, analog emotions: a glitch in the matrix of my soul.
+§e404: §fReality not found, exploring the weirdcore dimension.
+§fPixelated tears in the rain of my distorted memories.
+§fAnalog hearts beating in a digital world of weirdcore wonders.
+§fFeeling like a VHS tape caught in the rewind of life's oddities.
+§fDrowning in the static sea of my own strange thoughts.
+§cSmiler is watching me at the back of the room...
+§0█████████████
+§dははは日本語
+§e█§9 ◗§c 🅺 §e▬ §d▚§a▚▘ §c█§9▬§a█ ▞§9▚ §d▜§e▛ §a▬ ❰ §d█§e█ §9🆁 §a█§c☰
+§8🄽🄾 🅃🄷🄴🅁🄴
+§1i̷ h̷e̷a̷r̷ y̷o̷u̷
+§b🅣🅨🅟🅘🅒🅐🅛 ❜🅦🅔🅘🅡🅓🅒🅞🅡🅔❜ 🅦🅞🅡🅓🅢

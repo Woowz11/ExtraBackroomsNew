@@ -62,7 +62,7 @@ public class SwitchProcedureProcedure {
 							return _list;
 						}
 					}).get(world, BlockPos.containing(x, y, z), "blocks"))) {
-						SwitchProcedureBlockProcedure.execute(world, ((vectoriterator).x()), ((vectoriterator).y()), ((vectoriterator).z()));
+						SwitchProcedureBlockProcedure.execute(world, (x + (vectoriterator).x()), (y + (vectoriterator).y()), (z + (vectoriterator).z()));
 					}
 					if (!world.isClientSide()) {
 						BlockPos _bp = BlockPos.containing(x, y, z);
@@ -73,6 +73,7 @@ public class SwitchProcedureProcedure {
 						if (world instanceof Level _level)
 							_level.sendBlockUpdated(_bp, _bs, _bs, 3);
 					}
+					SwitchProcedureTickProcedure.execute(world, x, y, z);
 				}
 			}
 		}
