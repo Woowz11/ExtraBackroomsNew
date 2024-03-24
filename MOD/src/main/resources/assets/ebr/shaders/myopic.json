@@ -1,6 +1,7 @@
 {
     "targets": [
-        "swap"
+        "swap",
+		"swap2"
     ],
     "passes": [
         {
@@ -14,13 +15,28 @@
                 },
                 {
                     "name": "Radius",
-                    "values": [ 50.0 ]
+                    "values": [ 25.0 ]
+                }
+            ]
+        },
+        {
+            "name": "blur",
+            "intarget": "swap",
+            "outtarget": "swap2",
+            "uniforms": [
+                {
+                    "name": "BlurDir",
+                    "values": [ 0.0, 1.0 ]
+                },
+                {
+                    "name": "Radius",
+                    "values": [ 25.0 ]
                 }
             ]
         },
         {
             "name": "blit",
-            "intarget": "swap",
+            "intarget": "swap2",
             "outtarget": "minecraft:main"
         }
     ]

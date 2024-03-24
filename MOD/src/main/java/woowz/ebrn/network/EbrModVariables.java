@@ -104,7 +104,6 @@ public class EbrModVariables {
 				clone.bandage3 = original.bandage3;
 				clone.bandage4 = original.bandage4;
 				clone.DarkTimer = original.DarkTimer;
-				clone.RandNoiseID = original.RandNoiseID;
 			}
 		}
 
@@ -170,6 +169,7 @@ public class EbrModVariables {
 		public boolean public_ebr = false;
 		public boolean ShowOvelayWarnings = false;
 		public List<Vec3> SpawnPointsDarkness = new ArrayList<>();
+		public double GPS_Random = 0;
 
 		public static MapVariables load(CompoundTag tag) {
 			MapVariables data = new MapVariables();
@@ -190,6 +190,7 @@ public class EbrModVariables {
 				}
 				SpawnPointsDarkness = list;
 			}
+			GPS_Random = nbt.getDouble("GPS_Random");
 		}
 
 		@Override
@@ -208,6 +209,7 @@ public class EbrModVariables {
 				}
 				nbt.put("SpawnPointsDarkness", SpawnPointsDarknessParentListTag);
 			}
+			nbt.putDouble("GPS_Random", GPS_Random);
 			return nbt;
 		}
 
@@ -326,7 +328,6 @@ public class EbrModVariables {
 		public boolean bandage3 = false;
 		public boolean bandage4 = false;
 		public double DarkTimer = 0;
-		public double RandNoiseID = 0;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -367,7 +368,6 @@ public class EbrModVariables {
 			nbt.putBoolean("bandage3", bandage3);
 			nbt.putBoolean("bandage4", bandage4);
 			nbt.putDouble("DarkTimer", DarkTimer);
-			nbt.putDouble("RandNoiseID", RandNoiseID);
 			return nbt;
 		}
 
@@ -402,7 +402,6 @@ public class EbrModVariables {
 			bandage3 = nbt.getBoolean("bandage3");
 			bandage4 = nbt.getBoolean("bandage4");
 			DarkTimer = nbt.getDouble("DarkTimer");
-			RandNoiseID = nbt.getDouble("RandNoiseID");
 		}
 	}
 
@@ -453,7 +452,6 @@ public class EbrModVariables {
 					variables.bandage3 = message.data.bandage3;
 					variables.bandage4 = message.data.bandage4;
 					variables.DarkTimer = message.data.DarkTimer;
-					variables.RandNoiseID = message.data.RandNoiseID;
 				}
 			});
 			context.setPacketHandled(true);

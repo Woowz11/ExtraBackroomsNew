@@ -30,4 +30,6 @@ public class EbrModSounds {
 	public static final RegistryObject<SoundEvent> BLOCK_METAL_STAIRS_BROKE = REGISTRY.register("block.metal_stairs_broke", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "block.metal_stairs_broke")));
 	public static final RegistryObject<SoundEvent> BLOCK_SWITCH = REGISTRY.register("block.switch", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "block.switch")));
 	public static final RegistryObject<SoundEvent> EBR_LEVELS_MUSIC_LEVEL0 = REGISTRY.register("ebr.levels.music.level0", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "ebr.levels.music.level0")));
+	public static final RegistryObject<SoundEvent> EBR_HIT = REGISTRY.register("ebr.hit", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "ebr.hit")));
+	public static final RegistryObject<SoundEvent> ENTITIES_PHENOMEN_LIVING = REGISTRY.register("entities.phenomen.living", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "entities.phenomen.living")));
 }

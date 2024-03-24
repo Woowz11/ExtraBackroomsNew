@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ebr:item_can_opener",
+    "ebr:item_fork",
+    "ebr:item_knife",
+    "ebr:item_screwdriver",
+    "ebr:item_rod_knife"
+  ]
+}

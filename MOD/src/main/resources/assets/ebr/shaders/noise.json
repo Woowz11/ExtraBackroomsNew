@@ -4,7 +4,7 @@
     ],
     "passes": [
         {
-            "name": "grain",
+            "name": "noise",
             "intarget": "minecraft:main",
             "outtarget": "swap"
         },

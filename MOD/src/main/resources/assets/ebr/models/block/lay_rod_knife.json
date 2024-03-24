@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/model_rod_knife",
+  "textures": {
+    "all": "ebr:block/metalrod",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/metalrod",
+    "1": "ebr:block/knife"
+  },
+  "render_type": "translucent"
+}

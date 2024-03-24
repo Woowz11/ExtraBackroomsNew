@@ -32,7 +32,7 @@ public class BlockSwitchBlockEntity extends RandomizableContainerBlockEntity imp
 	private final LazyOptional<? extends IItemHandler>[] handlers = SidedInvWrapper.create(this, Direction.values());
 
 	public BlockSwitchBlockEntity(BlockPos position, BlockState state) {
-		super(EbrModBlockEntities.BLOCK_SWITCH.get(), position, state);
+		super(EbrModBlockEntities.BLOCK_SWITCH_DEFAULT.get(), position, state);
 	}
 
 	@Override
@@ -76,7 +76,7 @@ public class BlockSwitchBlockEntity extends RandomizableContainerBlockEntity imp
 
 	@Override
 	public Component getDefaultName() {
-		return Component.literal("block_switch");
+		return Component.literal("block_switch_default");
 	}
 
 	@Override

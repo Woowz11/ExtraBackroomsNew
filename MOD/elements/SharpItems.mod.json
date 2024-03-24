@@ -1,0 +1,31 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Items",
+    "items": [
+      {
+        "value": "CUSTOM:ItemCanOpener"
+      },
+      {
+        "value": "CUSTOM:ItemFork"
+      },
+      {
+        "value": "CUSTOM:ItemKnife"
+      },
+      {
+        "value": "CUSTOM:ItemScrewdriver"
+      },
+      {
+        "value": "CUSTOM:ItemRodKnife"
+      }
+    ],
+    "blocks": [],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "sharp_items",
+    "namespace": "mod"
+  }
+}

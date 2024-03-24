@@ -103,7 +103,7 @@
       "value": ""
     },
     "livingSound": {
-      "value": ""
+      "value": "CUSTOM:entities.phenomen.living"
     },
     "hurtSound": {
       "value": ""
@@ -112,7 +112,7 @@
       "value": ""
     },
     "stepSound": {
-      "value": ""
+      "value": "CUSTOM:empty"
     },
     "entityDataEntries": [],
     "hasAI": true,

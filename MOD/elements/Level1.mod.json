@@ -37,11 +37,11 @@
       "value": ""
     },
     "moodSoundDelay": 6000,
-    "spawnParticles": false,
+    "spawnParticles": true,
     "particleToSpawn": {
-      "value": "CUSTOM:Dust"
+      "value": "WATER_DROP"
     },
-    "particlesProbability": 0.1,
+    "particlesProbability": 0.001,
     "rainingPossibility": 0.5,
     "temperature": 0.5,
     "spawnBiome": false,

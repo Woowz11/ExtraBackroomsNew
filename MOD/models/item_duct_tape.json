@@ -1,0 +1,51 @@
+{
+	"credit": "Specially for Blood Raw Texture Pack! By Woowz11",
+	"textures": {
+		"0": "duct_tape",
+		"particle": "duct_tape"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 6],
+			"to": [10, 2, 10],
+			"faces": {
+				"north": {"uv": [0, 4, 4, 6], "texture": "#0"},
+				"east": {"uv": [0, 4, 4, 6], "texture": "#0"},
+				"south": {"uv": [0, 4, 4, 6], "texture": "#0"},
+				"west": {"uv": [0, 4, 4, 6], "texture": "#0"},
+				"up": {"uv": [0, 0, 4, 4], "texture": "#0"},
+				"down": {"uv": [0, 0, 4, 4], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-34.24, -4.44, -87.86],
+			"translation": [5.5, -0.5, 0.25],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-34.24, -4.44, -87.86],
+			"translation": [5.5, -0.5, 0.25],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_righthand": {
+			"rotation": [-32.01, 13.48, -114.82],
+			"translation": [5.5, -1, 0.25],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-32.01, 13.48, -114.82],
+			"translation": [5.5, -1, 0.25],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"ground": {
+			"translation": [0, 5.75, 0]
+		},
+		"gui": {
+			"rotation": [66.52, -10.29, 22.36],
+			"translation": [-3.25, 4.5, 0],
+			"scale": [1.42578, 1.42578, 1.42578]
+		}
+	}
+}

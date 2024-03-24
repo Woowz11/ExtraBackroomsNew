@@ -28,7 +28,7 @@ public class EbrModEntityRenderers {
 		event.registerEntityRenderer(EbrModEntities.FLY.get(), FlyRenderer::new);
 		event.registerEntityRenderer(EbrModEntities.RAT.get(), RatRenderer::new);
 		event.registerEntityRenderer(EbrModEntities.HOWLER.get(), HowlerRenderer::new);
-		event.registerEntityRenderer(EbrModEntities.PROJECTILE_ROCK.get(), ProjectileRockRenderer::new);
 		event.registerEntityRenderer(EbrModEntities.PHENOMEN.get(), PhenomenRenderer::new);
+		event.registerEntityRenderer(EbrModEntities.PROJECTILE_ROCK.get(), ProjectileRockRenderer::new);
 	}
 }

@@ -16,15 +16,14 @@ public class PlayerShadersProcedure {
 			return;
 		boolean Reset = false;
 		if (world.isClientSide() && entity instanceof Player) {
-			if (!(Minecraft.getInstance().gameRenderer.currentEffect() == null)) {
+			if (Minecraft.getInstance().gameRenderer.currentEffect() != null) {
 				Minecraft.getInstance().gameRenderer.shutdownEffect();
-				Reset = false;
 			}
-			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).sick_myopic
-					|| entity instanceof LivingEntity _livEnt5 && _livEnt5.hasEffect(EbrModMobEffects.BLURRED_EYES.get())) {
-				if (!(Minecraft.getInstance().gameRenderer.currentEffect() != null)) {
+			Minecraft.getInstance().gameRenderer.loadEffect(new ResourceLocation("ebr:shaders/noise.json"));
+			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
+				if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).sick_myopic
+						|| entity instanceof LivingEntity _livEnt6 && _livEnt6.hasEffect(EbrModMobEffects.BLURRED_EYES.get())) {
 					Minecraft.getInstance().gameRenderer.loadEffect(new ResourceLocation("ebr:shaders/myopic.json"));
-					Reset = true;
 				}
 			}
 		}

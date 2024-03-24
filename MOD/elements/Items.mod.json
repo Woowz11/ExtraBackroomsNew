@@ -204,6 +204,12 @@
       },
       {
         "value": "CUSTOM:ItemRock"
+      },
+      {
+        "value": "CUSTOM:ItemRodKnife"
+      },
+      {
+        "value": "CUSTOM:ItemDuctTape"
       }
     ],
     "blocks": [],

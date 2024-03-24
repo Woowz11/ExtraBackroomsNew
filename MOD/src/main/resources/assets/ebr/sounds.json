@@ -334,5 +334,53 @@
         "stream": true
       }
     ]
+  },
+  "ebr.hit": {
+    "sounds": [
+      {
+        "name": "ebr:hit1",
+        "stream": false
+      },
+      {
+        "name": "ebr:hit2",
+        "stream": false
+      },
+      {
+        "name": "ebr:hit3",
+        "stream": false
+      }
+    ]
+  },
+  "entities.phenomen.living": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.entities.phenomen.living",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.phenomen.living1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.phenomen.living2",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.phenomen.living3",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.phenomen.living4",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.phenomen.living5",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.entities.phenomen.living6",
+        "stream": false
+      }
+    ]
   }
 }

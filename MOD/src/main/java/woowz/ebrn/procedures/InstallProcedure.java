@@ -10,6 +10,8 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.GameRules;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.util.RandomSource;
+import net.minecraft.util.Mth;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.network.chat.Component;
 import net.minecraft.commands.CommandSourceStack;
@@ -105,6 +107,8 @@ public class InstallProcedure {
 		EbrModVariables.MapVariables.get(world).Installed = true;
 		EbrModVariables.MapVariables.get(world).syncData(world);
 		EbrModVariables.MapVariables.get(world).ShowOvelayWarnings = !BoolArgumentType.getBool(arguments, "build");
+		EbrModVariables.MapVariables.get(world).syncData(world);
+		EbrModVariables.MapVariables.get(world).GPS_Random = Mth.nextInt(RandomSource.create(), -1000, 1000);
 		EbrModVariables.MapVariables.get(world).syncData(world);
 		if (entity instanceof Player _player && !_player.level.isClientSide())
 			_player.displayClientMessage(Component.literal("\u00A7aExtraBackrooms \u0443\u0441\u043F\u0435\u0448\u043D\u043E \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0432 \u043C\u0438\u0440!"), false);

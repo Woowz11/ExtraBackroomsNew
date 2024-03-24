@@ -36,7 +36,7 @@ public class GPSOverlayOverlay {
 		if (HasGPSProcedure.execute(entity)) {
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
-					ReturnGPSCordsProcedure.execute(entity), 8, 12, -1);
+					ReturnGPSCordsProcedure.execute(world, entity), 8, 12, -1);
 		}
 	}
 }

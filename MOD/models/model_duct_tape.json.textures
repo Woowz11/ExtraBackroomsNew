@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "duct_tape"
+      },
+      "name": "default"
+    }
+  }
+}

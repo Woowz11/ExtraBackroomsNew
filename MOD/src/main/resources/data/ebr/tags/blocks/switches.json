@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "ebr:block_switch"
+    "ebr:block_switch_default"
   ]
 }

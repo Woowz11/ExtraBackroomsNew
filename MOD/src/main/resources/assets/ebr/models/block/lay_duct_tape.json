@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_duct_tape",
+  "textures": {
+    "all": "ebr:block/duct_tape",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/duct_tape"
+  },
+  "render_type": "translucent"
+}

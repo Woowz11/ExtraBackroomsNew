@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "metalrod",
+        "1": "knife"
+      },
+      "name": "default"
+    }
+  }
+}

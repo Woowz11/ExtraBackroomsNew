@@ -74,7 +74,7 @@ public class PlayerForeachProcedure {
 								_level.getServer().getCommands().performPrefixedCommand(
 										new CommandSourceStack(CommandSource.NULL, new Vec3((entityiterator.getX()), (entityiterator.getY()), (entityiterator.getZ())), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null)
 												.withSuppressedOutput(),
-										"effect give @p minecraft:night_vision infinite");
+										"effect give @p minecraft:night_vision infinite 0 true");
 						}
 					}
 				} else {
