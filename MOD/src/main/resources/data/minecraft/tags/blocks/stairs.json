@@ -19,6 +19,20 @@
     "ebr:block_linoleum_stairs",
     "ebr:block_tiles_3_stairs",
     "ebr:block_planks_4_stairs",
-    "ebr:block_dirt_stairs"
+    "ebr:block_dirt_stairs",
+    "ebr:block_stone_stairs",
+    "ebr:block_gravel_stairs",
+    "ebr:block_stone_2_stairs",
+    "ebr:block_stone_1_stairs",
+    "ebr:block_concrete_14_stairs",
+    "ebr:block_rock_stairs",
+    "ebr:block_rock_1_stairs",
+    "ebr:block_rock_2_stairs",
+    "ebr:block_rust_1_stairs",
+    "ebr:block_concrete_12_stairs",
+    "ebr:block_planks_5_stairs",
+    "ebr:block_concrete_7_stairs",
+    "ebr:block_t_iles_6_stairs",
+    "ebr:block_tiles_5_stairs"
   ]
 }

@@ -54,6 +54,13 @@ public class PlayerForeachProcedure {
 				});
 			}
 			if ((entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
+				{
+					double _setval = Math.max(0, (entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).PillsEaten - 1);
+					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.PillsEaten = _setval;
+						capability.syncPlayerVariables(entityiterator);
+					});
+				}
 				PlayerSurvivalUpdateProcedure.execute(world, entityiterator.getX(), entityiterator.getY(), entityiterator.getZ(), entityiterator);
 				if (EbrModVariables.MapVariables.get(world).public_ebr) {
 					if (Math.random() > 0.99) {

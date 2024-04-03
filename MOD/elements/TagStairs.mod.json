@@ -61,6 +61,48 @@
       },
       {
         "value": "CUSTOM:BlockDirtStairs"
+      },
+      {
+        "value": "CUSTOM:BlockStoneStairs"
+      },
+      {
+        "value": "CUSTOM:BlockGravelStairs"
+      },
+      {
+        "value": "CUSTOM:BlockStone2Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockStone1Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete14Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockRockStairs"
+      },
+      {
+        "value": "CUSTOM:BlockRock1Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockRock2Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockRust1Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete12Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockPlanks5Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete7Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockTIles6Stairs"
+      },
+      {
+        "value": "CUSTOM:BlockTiles5Stairs"
       }
     ],
     "functions": [],

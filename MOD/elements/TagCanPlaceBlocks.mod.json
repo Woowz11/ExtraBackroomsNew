@@ -1,0 +1,25 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Blocks",
+    "items": [],
+    "blocks": [
+      {
+        "value": "CUSTOM:BlockTable"
+      },
+      {
+        "value": "CUSTOM:BlockGlass"
+      },
+      {
+        "value": "CUSTOM:BlockMinecraftGlass"
+      }
+    ],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "tag_can_place_blocks",
+    "namespace": "mod"
+  }
+}

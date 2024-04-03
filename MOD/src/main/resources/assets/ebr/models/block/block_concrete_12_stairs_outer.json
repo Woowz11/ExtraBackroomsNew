@@ -1,0 +1,10 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "ebr:block/invisible",
+    "bottom": "ebr:block/concrete_12",
+    "top": "ebr:block/concrete_12",
+    "side": "ebr:block/concrete_12"
+  },
+  "render_type": "solid"
+}

@@ -1,6 +1,7 @@
 
 package woowz.ebrn.entity;
 
+import woowz.ebrn.procedures.TargetNearPlayerProcedure;
 import woowz.ebrn.init.EbrModEntities;
 
 import net.minecraftforge.registries.ForgeRegistries;
@@ -92,6 +93,12 @@ public class HowlerEntity extends PathfinderMob {
 		if (damagesource.is(DamageTypes.DROWN))
 			return false;
 		return super.hurt(damagesource, amount);
+	}
+
+	@Override
+	public void baseTick() {
+		super.baseTick();
+		TargetNearPlayerProcedure.execute(this.level, this.getX(), this.getY(), this.getZ(), this);
 	}
 
 	@Override

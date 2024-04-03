@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "ebr:block/wallpaper3_bottom_tiles",
+    "up": "ebr:block/wallpaper3_top_tiles",
+    "north": "ebr:block/tiles",
+    "east": "ebr:block/wallpaper3_right_tiles",
+    "south": "ebr:block/wallpaper3",
+    "west": "ebr:block/wallpaper3_left_tiles",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

@@ -130,6 +130,21 @@
       },
       {
         "value": "CUSTOM:BlockRust1Slab"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete14Slab"
+      },
+      {
+        "value": "CUSTOM:BlockRockSlab"
+      },
+      {
+        "value": "CUSTOM:BlockRock1Slab"
+      },
+      {
+        "value": "CUSTOM:BlockRock2Slab"
+      },
+      {
+        "value": "CUSTOM:BlockConcrete7Slab"
       }
     ],
     "functions": [],

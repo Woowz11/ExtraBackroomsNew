@@ -24,6 +24,15 @@ public class PlayerProblemsProcedure {
 		if (entity == null)
 			return;
 		if (!world.isClientSide()) {
+			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).PillsEaten > 400) {
+				{
+					double _setval = (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).intoxication + 0.1;
+					entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.intoxication = _setval;
+						capability.syncPlayerVariables(entity);
+					});
+				}
+			}
 			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).sick_myopic) {
 				if (!(entity instanceof LivingEntity _livEnt1 && _livEnt1.hasEffect(EbrModMobEffects.BLURRED_EYES.get()))) {
 					if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())

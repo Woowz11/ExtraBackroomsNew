@@ -10,7 +10,7 @@ import net.minecraft.core.BlockPos;
 
 public class PlaySoundNoiseProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z) {
-		if (Math.random() > 0.6) {
+		if (Math.random() > 0.9) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("ebr:block.noise")), SoundSource.BLOCKS, (float) 0.25, 1);

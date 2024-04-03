@@ -23,5 +23,5 @@ void main(){
     
     grain *= smoothstep(0.1, 0.7, invLum*invLum);
 
-    fragColor = vec4(col + (0.21 * grain/4), 1.0);
+    fragColor = vec4(col + (0.21 * grain/3), 1.0);
 }

@@ -1,0 +1,31 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Items",
+    "items": [
+      {
+        "value": "CUSTOM:ItemCeiling"
+      },
+      {
+        "value": "CUSTOM:ItemCeiling1"
+      },
+      {
+        "value": "CUSTOM:ItemCeiling2"
+      },
+      {
+        "value": "CUSTOM:ItemCeiling3"
+      },
+      {
+        "value": "CUSTOM:ItemCeiling4"
+      }
+    ],
+    "blocks": [],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "item_no_water",
+    "namespace": "mod"
+  }
+}

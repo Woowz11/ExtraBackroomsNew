@@ -42,6 +42,11 @@
     "ebr:block_floor_metal_slab",
     "ebr:block_metal_slab",
     "ebr:block_picture_fake_sky_slab",
-    "ebr:block_rust_1_slab"
+    "ebr:block_rust_1_slab",
+    "ebr:block_concrete_14_slab",
+    "ebr:block_rock_slab",
+    "ebr:block_rock_1_slab",
+    "ebr:block_rock_2_slab",
+    "ebr:block_concrete_7_slab"
   ]
 }

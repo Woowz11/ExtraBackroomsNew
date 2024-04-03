@@ -107,7 +107,7 @@ public class BlockWallpaperTopCarpetStairsBlock extends Block implements SimpleW
 
 	@Override
 	public BlockPathTypes getBlockPathType(BlockState state, BlockGetter world, BlockPos pos, Mob entity) {
-		return BlockPathTypes.WALKABLE;
+		return BlockPathTypes.BLOCKED;
 	}
 
 	@Override

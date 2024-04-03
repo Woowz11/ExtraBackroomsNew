@@ -31,7 +31,7 @@ public class BlockMinecraftLeavesBlock extends Block {
 
 	@Override
 	public int getLightBlock(BlockState state, BlockGetter worldIn, BlockPos pos) {
-		return 10;
+		return 5;
 	}
 
 	@Override

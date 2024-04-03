@@ -66,10 +66,10 @@ public class BlockLadder1Block extends Block implements SimpleWaterloggedBlock {
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return switch (state.getValue(FACING)) {
-			default -> box(0, 0, 0, 16, 16, 2);
-			case NORTH -> box(0, 0, 14, 16, 16, 16);
-			case EAST -> box(0, 0, 0, 2, 16, 16);
-			case WEST -> box(14, 0, 0, 16, 16, 16);
+			default -> box(0, 0, 4.8, 16, 16, 5);
+			case NORTH -> box(0, 0, 11, 16, 16, 11.2);
+			case EAST -> box(4.8, 0, 0, 5, 16, 16);
+			case WEST -> box(11, 0, 0, 11.2, 16, 16);
 		};
 	}
 

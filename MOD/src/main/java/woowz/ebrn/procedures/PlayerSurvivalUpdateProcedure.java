@@ -1,6 +1,7 @@
 package woowz.ebrn.procedures;
 
 import woowz.ebrn.network.EbrModVariables;
+import woowz.ebrn.init.EbrModMobEffects;
 
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.player.Player;
@@ -21,7 +22,8 @@ public class PlayerSurvivalUpdateProcedure {
 							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).vitamine_c < 30
 							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).temperature > 60
 							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).temperature < -20
-							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).intoxication > 70 ? 4 : 10));
+							|| (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).intoxication > 70
+							|| entity instanceof LivingEntity _livEnt3 && _livEnt3.hasEffect(EbrModMobEffects.DYSPNEA.get()) ? 4 : 10));
 		PlayerTemperatureProcedure.execute(world, y, entity);
 		PlayerProblemsProcedure.execute(world, x, y, z, entity);
 		PlayerNutritionalProcedure.execute(world, x, y, z, entity);

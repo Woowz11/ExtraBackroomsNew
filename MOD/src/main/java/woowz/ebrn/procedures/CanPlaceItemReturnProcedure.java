@@ -29,7 +29,7 @@ public class CanPlaceItemReturnProcedure {
 		}.getDirection((world.getBlockState(BlockPos.containing(x, y, z))))) == Direction.UP) {
 			can = true;
 		}
-		if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == EbrModBlocks.BLOCK_TABLE.get()) {
+		if ((world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(new ResourceLocation("ebr:tag_can_place_blocks")))) {
 			can = true;
 		}
 		if ((world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(new ResourceLocation("minecraft:stairs")))

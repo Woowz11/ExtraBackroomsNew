@@ -1,11 +1,7 @@
 {
 	"LightBlock":
 	[
-		{"block": "ebr:block_ceiling_lamp_fluorescent", "r":199,"g":226,"b":122,"a":255,"radius":11},
-		{"block": "ebr:block_walllamp_fluorescent", "r":255,"g":255,"b":181,"a":255,"radius":11},
-		{"block": "ebr:block_walllamp_pressure", "r":226,"g":220,"b":201,"a":255,"radius":9},
-		{"block": "ebr:block_walllamp_rivoli", "r":255,"g":187,"b":91,"a":255,"radius":8},
-		{"block": "ebr:block_walllamp_pool", "r":178,"g":232,"b":255,"a":255,"radius":8},
+		{"block": "ebr:block_ceiling_lamp_red", "r":200,"g":0,"b":0,"a":180,"radius":11},
 		{"block": "ebr:block_white", "r":255,"g":255,"b":255,"a":255,"radius":15}
 	],
 	"Bloom":

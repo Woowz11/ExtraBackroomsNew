@@ -107,7 +107,7 @@ public class BlockConcreteTopLinoleumStairsBlock extends Block implements Simple
 
 	@Override
 	public BlockPathTypes getBlockPathType(BlockState state, BlockGetter world, BlockPos pos, Mob entity) {
-		return BlockPathTypes.WALKABLE;
+		return BlockPathTypes.BLOCKED;
 	}
 
 	@Override

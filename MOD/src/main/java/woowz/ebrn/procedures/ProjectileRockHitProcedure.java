@@ -18,7 +18,7 @@ public class ProjectileRockHitProcedure {
 		if (entity == null)
 			return;
 		if (world instanceof ServerLevel _level) {
-			ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, new ItemStack(EbrModItems.ITEM_ROCK.get()));
+			ItemEntity entityToSpawn = new ItemEntity(_level, x, (y - 0.5), z, new ItemStack(EbrModItems.ITEM_ROCK.get()));
 			entityToSpawn.setPickUpDelay(10);
 			_level.addFreshEntity(entityToSpawn);
 		}

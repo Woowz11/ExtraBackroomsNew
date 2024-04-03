@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "ebr:item_can_opener",
+    "ebr:item_knife",
+    "ebr:item_rock"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Items",
+    "items": [
+      {
+        "value": "CUSTOM:ItemCanOpener"
+      },
+      {
+        "value": "CUSTOM:ItemKnife"
+      },
+      {
+        "value": "CUSTOM:ItemRock"
+      }
+    ],
+    "blocks": [],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "can_open_cans",
+    "namespace": "mod"
+  }
+}

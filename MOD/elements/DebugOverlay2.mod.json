@@ -88,6 +88,23 @@
           "x": 15,
           "y": 80
         }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_test",
+          "text": {
+            "fixedValue": "test",
+            "name": "ReturnPlayerValueDebugOverlayPills"
+          },
+          "color": {
+            "value": -3355444,
+            "falpha": 0.0
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 15,
+          "y": 98
+        }
       }
     ],
     "baseTexture": "",

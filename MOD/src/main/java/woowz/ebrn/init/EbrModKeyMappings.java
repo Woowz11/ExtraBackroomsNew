@@ -6,6 +6,7 @@ package woowz.ebrn.init;
 
 import woowz.ebrn.network.ShiftMessage;
 import woowz.ebrn.network.OpenNutritionalWindowMessage;
+import woowz.ebrn.network.OpenCraftingWindowMessage;
 import woowz.ebrn.EbrMod;
 
 import org.lwjgl.glfw.GLFW;
@@ -52,12 +53,26 @@ public class EbrModKeyMappings {
 			isDownOld = isDown;
 		}
 	};
+	public static final KeyMapping OPEN_CRAFTING_WINDOW = new KeyMapping("key.ebr.open_crafting_window", GLFW.GLFW_KEY_R, "key.categories.gameplay") {
+		private boolean isDownOld = false;
+
+		@Override
+		public void setDown(boolean isDown) {
+			super.setDown(isDown);
+			if (isDownOld != isDown && isDown) {
+				EbrMod.PACKET_HANDLER.sendToServer(new OpenCraftingWindowMessage(0, 0));
+				OpenCraftingWindowMessage.pressAction(Minecraft.getInstance().player, 0, 0);
+			}
+			isDownOld = isDown;
+		}
+	};
 	private static long SHIFT_LASTPRESS = 0;
 
 	@SubscribeEvent
 	public static void registerKeyMappings(RegisterKeyMappingsEvent event) {
 		event.register(OPEN_NUTRITIONAL_WINDOW);
 		event.register(SHIFT);
+		event.register(OPEN_CRAFTING_WINDOW);
 	}
 
 	@Mod.EventBusSubscriber({Dist.CLIENT})
@@ -67,6 +82,7 @@ public class EbrModKeyMappings {
 			if (Minecraft.getInstance().screen == null) {
 				OPEN_NUTRITIONAL_WINDOW.consumeClick();
 				SHIFT.consumeClick();
+				OPEN_CRAFTING_WINDOW.consumeClick();
 			}
 		}
 	}

@@ -108,7 +108,7 @@ public class BlockMetalPtalform1Block extends Block implements SimpleWaterlogged
 
 	@Override
 	public BlockPathTypes getBlockPathType(BlockState state, BlockGetter world, BlockPos pos, Mob entity) {
-		return BlockPathTypes.WALKABLE;
+		return BlockPathTypes.BLOCKED;
 	}
 
 	@Override

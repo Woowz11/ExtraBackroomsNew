@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "woowz.ebrn.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "mixins.ebr.refmap.json",
+  "mixins": [],
+  "client": [],
+  "minVersion": "0.8"
+}

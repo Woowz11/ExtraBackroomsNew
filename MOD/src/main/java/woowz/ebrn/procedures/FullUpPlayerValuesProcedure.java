@@ -24,6 +24,34 @@ public class FullUpPlayerValuesProcedure {
 							("\u00A7a\u0423\u0441\u043F\u0435\u0448\u043D\u043E \u0432\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u044B \u043F\u043E\u0442\u0440\u0435\u0431\u043D\u043E\u0441\u0442\u0438 \u0438\u0433\u0440\u043E\u043A\u0430 [\u00A72"
 									+ entityiterator.getDisplayName().getString() + "\u00A7a]!")),
 							false);
+				{
+					boolean _setval = false;
+					entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.Drinked_Liquid_Pain = _setval;
+						capability.syncPlayerVariables(entity);
+					});
+				}
+				{
+					boolean _setval = false;
+					entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.Eat_Nuts = _setval;
+						capability.syncPlayerVariables(entity);
+					});
+				}
+				{
+					double _setval = 0;
+					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.Liquid_Pain_Timer = _setval;
+						capability.syncPlayerVariables(entityiterator);
+					});
+				}
+				{
+					double _setval = 0;
+					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.PillsEaten = _setval;
+						capability.syncPlayerVariables(entityiterator);
+					});
+				}
 				if (entityiterator instanceof LivingEntity _livEnt2 && _livEnt2.hasEffect(EbrModMobEffects.BLEEDING.get())) {
 					if (entityiterator instanceof LivingEntity _entity)
 						_entity.removeEffect(EbrModMobEffects.BLEEDING.get());

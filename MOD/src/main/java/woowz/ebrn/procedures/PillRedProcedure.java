@@ -10,8 +10,17 @@ public class PillRedProcedure {
 		if (entity == null)
 			return;
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).survival) {
-			if (entity instanceof LivingEntity _entity)
-				_entity.setHealth((float) Math.min((entity instanceof LivingEntity _livEnt ? _livEnt.getHealth() : -1) + 2, entity instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1));
+			{
+				double _setval = (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).PillsEaten + 200;
+				entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+					capability.PillsEaten = _setval;
+					capability.syncPlayerVariables(entity);
+				});
+			}
+			if (400 < (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).PillsEaten) {
+				if (entity instanceof LivingEntity _entity)
+					_entity.setHealth((float) Math.min((entity instanceof LivingEntity _livEnt ? _livEnt.getHealth() : -1) + 2, entity instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1));
+			}
 		}
 	}
 }

@@ -255,14 +255,6 @@
       }
     ]
   },
-  "levels.ambients.level0": {
-    "sounds": [
-      {
-        "name": "ebr:ebr.levels.ambients.level0",
-        "stream": false
-      }
-    ]
-  },
   "block.noise": {
     "sounds": [
       {
@@ -379,6 +371,14 @@
       },
       {
         "name": "ebr:ebr.entities.phenomen.living6",
+        "stream": false
+      }
+    ]
+  },
+  "levels.ambients.level0": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.levels.ambients.level0",
         "stream": false
       }
     ]

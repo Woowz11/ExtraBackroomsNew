@@ -81,6 +81,7 @@ public class EbrModVariables {
 			clone.survival = original.survival;
 			clone.PlayerNickname = original.PlayerNickname;
 			clone.FirstLogged = original.FirstLogged;
+			clone.PlayerDied = original.PlayerDied;
 			if (!event.isWasDeath()) {
 				clone.food = original.food;
 				clone.water = original.water;
@@ -104,6 +105,7 @@ public class EbrModVariables {
 				clone.bandage3 = original.bandage3;
 				clone.bandage4 = original.bandage4;
 				clone.DarkTimer = original.DarkTimer;
+				clone.PillsEaten = original.PillsEaten;
 			}
 		}
 
@@ -170,6 +172,7 @@ public class EbrModVariables {
 		public boolean ShowOvelayWarnings = false;
 		public List<Vec3> SpawnPointsDarkness = new ArrayList<>();
 		public double GPS_Random = 0;
+		public double HurtSoundTimer = 1.0;
 
 		public static MapVariables load(CompoundTag tag) {
 			MapVariables data = new MapVariables();
@@ -191,6 +194,7 @@ public class EbrModVariables {
 				SpawnPointsDarkness = list;
 			}
 			GPS_Random = nbt.getDouble("GPS_Random");
+			HurtSoundTimer = nbt.getDouble("HurtSoundTimer");
 		}
 
 		@Override
@@ -210,6 +214,7 @@ public class EbrModVariables {
 				nbt.put("SpawnPointsDarkness", SpawnPointsDarknessParentListTag);
 			}
 			nbt.putDouble("GPS_Random", GPS_Random);
+			nbt.putDouble("HurtSoundTimer", HurtSoundTimer);
 			return nbt;
 		}
 
@@ -328,6 +333,8 @@ public class EbrModVariables {
 		public boolean bandage3 = false;
 		public boolean bandage4 = false;
 		public double DarkTimer = 0;
+		public boolean PlayerDied = false;
+		public double PillsEaten = 0;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -368,6 +375,8 @@ public class EbrModVariables {
 			nbt.putBoolean("bandage3", bandage3);
 			nbt.putBoolean("bandage4", bandage4);
 			nbt.putDouble("DarkTimer", DarkTimer);
+			nbt.putBoolean("PlayerDied", PlayerDied);
+			nbt.putDouble("PillsEaten", PillsEaten);
 			return nbt;
 		}
 
@@ -402,6 +411,8 @@ public class EbrModVariables {
 			bandage3 = nbt.getBoolean("bandage3");
 			bandage4 = nbt.getBoolean("bandage4");
 			DarkTimer = nbt.getDouble("DarkTimer");
+			PlayerDied = nbt.getBoolean("PlayerDied");
+			PillsEaten = nbt.getDouble("PillsEaten");
 		}
 	}
 
@@ -452,6 +463,8 @@ public class EbrModVariables {
 					variables.bandage3 = message.data.bandage3;
 					variables.bandage4 = message.data.bandage4;
 					variables.DarkTimer = message.data.DarkTimer;
+					variables.PlayerDied = message.data.PlayerDied;
+					variables.PillsEaten = message.data.PillsEaten;
 				}
 			});
 			context.setPacketHandled(true);

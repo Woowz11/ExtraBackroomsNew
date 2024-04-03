@@ -25,11 +25,11 @@ public class EbrModSounds {
 	public static final RegistryObject<SoundEvent> ITEMS_CANS_OPEN = REGISTRY.register("items.cans.open", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "items.cans.open")));
 	public static final RegistryObject<SoundEvent> ENTITIES_FLY = REGISTRY.register("entities.fly", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "entities.fly")));
 	public static final RegistryObject<SoundEvent> BLOCK_CEILING_LAMP_GLITCHING = REGISTRY.register("block.ceiling_lamp_glitching", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "block.ceiling_lamp_glitching")));
-	public static final RegistryObject<SoundEvent> LEVELS_AMBIENTS_LEVEL0 = REGISTRY.register("levels.ambients.level0", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "levels.ambients.level0")));
 	public static final RegistryObject<SoundEvent> BLOCK_NOISE = REGISTRY.register("block.noise", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "block.noise")));
 	public static final RegistryObject<SoundEvent> BLOCK_METAL_STAIRS_BROKE = REGISTRY.register("block.metal_stairs_broke", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "block.metal_stairs_broke")));
 	public static final RegistryObject<SoundEvent> BLOCK_SWITCH = REGISTRY.register("block.switch", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "block.switch")));
 	public static final RegistryObject<SoundEvent> EBR_LEVELS_MUSIC_LEVEL0 = REGISTRY.register("ebr.levels.music.level0", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "ebr.levels.music.level0")));
 	public static final RegistryObject<SoundEvent> EBR_HIT = REGISTRY.register("ebr.hit", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "ebr.hit")));
 	public static final RegistryObject<SoundEvent> ENTITIES_PHENOMEN_LIVING = REGISTRY.register("entities.phenomen.living", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "entities.phenomen.living")));
+	public static final RegistryObject<SoundEvent> LEVELS_AMBIENTS_LEVEL0 = REGISTRY.register("levels.ambients.level0", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("ebr", "levels.ambients.level0")));
 }

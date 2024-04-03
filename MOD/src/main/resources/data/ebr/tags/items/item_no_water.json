@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ebr:item_ceiling",
+    "ebr:item_ceiling_1",
+    "ebr:item_ceiling_2",
+    "ebr:item_ceiling_3",
+    "ebr:item_ceiling_4"
+  ]
+}

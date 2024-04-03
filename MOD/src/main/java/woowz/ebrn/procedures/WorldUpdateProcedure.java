@@ -1,5 +1,7 @@
 package woowz.ebrn.procedures;
 
+import woowz.ebrn.network.EbrModVariables;
+
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.eventbus.api.Event;
@@ -23,6 +25,8 @@ public class WorldUpdateProcedure {
 	}
 
 	private static void execute(@Nullable Event event, LevelAccessor world) {
+		EbrModVariables.MapVariables.get(world).HurtSoundTimer = Math.min(EbrModVariables.MapVariables.get(world).HurtSoundTimer + 0.05, 1);
+		EbrModVariables.MapVariables.get(world).syncData(world);
 		PlayerForeachProcedure.execute(world);
 	}
 }
