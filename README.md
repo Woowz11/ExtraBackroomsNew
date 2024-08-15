@@ -1,9 +1,9 @@
-Special for EBR Server!
+Специально для ExtraBackrooms сервера в Minecraft!
 
 Создатель мода - Woowz11
 
-Организатор - _BrinQ_
+Организатор - Brigadir (под вопросом)
 
-Помошник создателя мода - 32141ツ
+Главные тестеры и помощники - 32141ツ, your local russian
 
 Discord: [Link](https://discord.gg/GjWpq4qSnN)

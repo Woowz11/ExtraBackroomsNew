@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "strafingRollFactor": 2,
+  "getStrafingRollFactorWhenFlying": 0,
+  "getGetStrafingRollFactorWhenSwimming": 4,
+  "yawDeltaRollFactor": 2,
+  "verticalVelocityPitchFactor": 2,
+  "forwardVelocityPitchFactor": 2,
+  "horizontalVelocitySmoothingFactor": 0.8,
+  "verticalVelocitySmoothingFactor": 0.8,
+  "yawDeltaSmoothingFactor": 0.8,
+  "yawDeltaDecayFactor": 0.5,
+  "configVersion": 1
+}

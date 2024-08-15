@@ -15,6 +15,14 @@
         "2": "concrete_top_linoleum_stairs"
       },
       "name": "concrete_linoleum"
+    },
+    "placeholder": {
+      "map": {
+        "0": "placeholder",
+        "1": "placeholder2",
+        "2": "placeholder3"
+      },
+      "name": "placeholder"
     }
   }
 }

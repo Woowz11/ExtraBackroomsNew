@@ -6,17 +6,23 @@
       },
       "name": "default"
     },
+    "beef": {
+      "map": {
+        "0": "can1"
+      },
+      "name": "beef"
+    },
     "empty": {
       "map": {
         "0": "can_empty"
       },
       "name": "empty"
     },
-    "beef": {
+    "rust": {
       "map": {
-        "0": "can1"
+        "0": "can_rust"
       },
-      "name": "beef"
+      "name": "rust"
     }
   }
 }

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "ebr:block/placeholder2",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

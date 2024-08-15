@@ -1,7 +1,7 @@
-package woowz.ebrn;
+//package woowz.ebrn;
 /* EbrMod.LOGGER.info(""); */
 
-import net.minecraft.client.Minecraft;
+/*import net.minecraft.client.Minecraft;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -58,4 +58,4 @@ public class RemoveMainMenuDetails {
 			}
 		}
 	}
-}
+}*/

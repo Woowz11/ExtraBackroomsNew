@@ -7,6 +7,7 @@ package woowz.ebrn.init;
 import woowz.ebrn.network.ShiftMessage;
 import woowz.ebrn.network.OpenNutritionalWindowMessage;
 import woowz.ebrn.network.OpenCraftingWindowMessage;
+import woowz.ebrn.network.LayMessage;
 import woowz.ebrn.EbrMod;
 
 import org.lwjgl.glfw.GLFW;
@@ -66,6 +67,19 @@ public class EbrModKeyMappings {
 			isDownOld = isDown;
 		}
 	};
+	public static final KeyMapping LAY = new KeyMapping("key.ebr.lay", GLFW.GLFW_KEY_C, "key.categories.movement") {
+		private boolean isDownOld = false;
+
+		@Override
+		public void setDown(boolean isDown) {
+			super.setDown(isDown);
+			if (isDownOld != isDown && isDown) {
+				EbrMod.PACKET_HANDLER.sendToServer(new LayMessage(0, 0));
+				LayMessage.pressAction(Minecraft.getInstance().player, 0, 0);
+			}
+			isDownOld = isDown;
+		}
+	};
 	private static long SHIFT_LASTPRESS = 0;
 
 	@SubscribeEvent
@@ -73,6 +87,7 @@ public class EbrModKeyMappings {
 		event.register(OPEN_NUTRITIONAL_WINDOW);
 		event.register(SHIFT);
 		event.register(OPEN_CRAFTING_WINDOW);
+		event.register(LAY);
 	}
 
 	@Mod.EventBusSubscriber({Dist.CLIENT})
@@ -83,6 +98,7 @@ public class EbrModKeyMappings {
 				OPEN_NUTRITIONAL_WINDOW.consumeClick();
 				SHIFT.consumeClick();
 				OPEN_CRAFTING_WINDOW.consumeClick();
+				LAY.consumeClick();
 			}
 		}
 	}

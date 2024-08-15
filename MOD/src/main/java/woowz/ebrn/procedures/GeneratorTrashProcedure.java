@@ -16,7 +16,7 @@ import java.util.Map;
 public class GeneratorTrashProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z) {
 		double rand = 0;
-		rand = Mth.nextInt(RandomSource.create(), 0, 4);
+		rand = Mth.nextInt(RandomSource.create(), 0, 7);
 		if (rand == 0) {
 			{
 				BlockPos _bp = BlockPos.containing(x, y, z);
@@ -77,8 +77,53 @@ public class GeneratorTrashProcedure {
 				}
 				world.setBlock(_bp, _bs, 3);
 			}
+		} else if (rand == 4) {
+			{
+				BlockPos _bp = BlockPos.containing(x, y, z);
+				BlockState _bs = EbrModBlocks.LAY_CAN_4.get().defaultBlockState();
+				BlockState _bso = world.getBlockState(_bp);
+				for (Map.Entry<Property<?>, Comparable<?>> entry : _bso.getValues().entrySet()) {
+					Property _property = _bs.getBlock().getStateDefinition().getProperty(entry.getKey().getName());
+					if (_property != null && _bs.getValue(_property) != null)
+						try {
+							_bs = _bs.setValue(_property, (Comparable) entry.getValue());
+						} catch (Exception e) {
+						}
+				}
+				world.setBlock(_bp, _bs, 3);
+			}
+		} else if (rand == 5) {
+			{
+				BlockPos _bp = BlockPos.containing(x, y, z);
+				BlockState _bs = EbrModBlocks.LAY_ROD.get().defaultBlockState();
+				BlockState _bso = world.getBlockState(_bp);
+				for (Map.Entry<Property<?>, Comparable<?>> entry : _bso.getValues().entrySet()) {
+					Property _property = _bs.getBlock().getStateDefinition().getProperty(entry.getKey().getName());
+					if (_property != null && _bs.getValue(_property) != null)
+						try {
+							_bs = _bs.setValue(_property, (Comparable) entry.getValue());
+						} catch (Exception e) {
+						}
+				}
+				world.setBlock(_bp, _bs, 3);
+			}
+		} else if (rand == 6) {
+			{
+				BlockPos _bp = BlockPos.containing(x, y, z);
+				BlockState _bs = EbrModBlocks.LAY_CAN_EMPTY.get().defaultBlockState();
+				BlockState _bso = world.getBlockState(_bp);
+				for (Map.Entry<Property<?>, Comparable<?>> entry : _bso.getValues().entrySet()) {
+					Property _property = _bs.getBlock().getStateDefinition().getProperty(entry.getKey().getName());
+					if (_property != null && _bs.getValue(_property) != null)
+						try {
+							_bs = _bs.setValue(_property, (Comparable) entry.getValue());
+						} catch (Exception e) {
+						}
+				}
+				world.setBlock(_bp, _bs, 3);
+			}
 		} else {
-			if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("waterlogged") instanceof BooleanProperty _getbp6 && (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getbp6)) {
+			if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("waterlogged") instanceof BooleanProperty _getbp9 && (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getbp9)) {
 				world.setBlock(BlockPos.containing(x, y, z), Blocks.WATER.defaultBlockState(), 3);
 			} else {
 				world.setBlock(BlockPos.containing(x, y, z), Blocks.AIR.defaultBlockState(), 3);

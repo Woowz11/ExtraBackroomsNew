@@ -5,6 +5,12 @@
         "0": "woodwall"
       },
       "name": "default"
+    },
+    "placeholder": {
+      "map": {
+        "0": "placeholder"
+      },
+      "name": "placeholder"
     }
   }
 }

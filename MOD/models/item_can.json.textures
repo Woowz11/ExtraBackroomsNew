@@ -11,6 +11,12 @@
         "0": "can1"
       },
       "name": "beef"
+    },
+    "rust": {
+      "map": {
+        "0": "can_rust"
+      },
+      "name": "rust"
     }
   }
 }

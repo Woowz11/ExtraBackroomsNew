@@ -1,0 +1,11 @@
+{
+  "parent": "ebr:custom/blockshape_stairs",
+  "textures": {
+    "all": "ebr:block/placeholder",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/placeholder",
+    "1": "ebr:block/placeholder2",
+    "2": "ebr:block/placeholder3"
+  },
+  "render_type": "solid"
+}

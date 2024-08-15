@@ -1,7 +1,7 @@
 {
   "parent": "block/cube_all",
   "textures": {
-    "all": "ebr:block/white",
+    "all": "ebr:block/white_new",
     "particle": "ebr:block/invisible"
   },
   "render_type": "solid"

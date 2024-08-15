@@ -1,4 +1,4 @@
-package woowz.ebrn;
+/*package woowz.ebrn;
 
 import net.minecraft.client.Minecraft;
 import net.minecraftforge.common.MinecraftForge;
@@ -59,16 +59,6 @@ public class RemoveInventoryDetails {
 						//try {
 							List<GuiEventListener> childrenList = (List<GuiEventListener>) inventoryScreen.children();
 							if (childrenList != null) {
-								/*NonNullList<Slot> slots = inventoryMenu.slots;
-								List<Slot> slotsToRemove = new ArrayList<>(slots);
-								Field f_y = Slot.class.getDeclaredField("y");
-								f_y.setAccessible(true);
-								for (int i = 0; i < slotsToRemove.size(); i++) {
-									if (i == 1 || i == 2 || i == 3 || i == 4 || i == 0) {
-										Slot slot = slotsToRemove.get(i);
-										f_y.set(slot, -1000);
-									}
-								}*/
 								for (int i = 0; i < childrenList.size(); i++) {
 									if (childrenList.get(i) instanceof AbstractWidget) {
 										AbstractWidget aw = (AbstractWidget) childrenList.get(i);
@@ -80,8 +70,8 @@ public class RemoveInventoryDetails {
 						/*} catch (NoSuchFieldException | IllegalAccessException e) {
 							e.printStackTrace();
 						}*/
-					}
+					/*}
 			}
 		}
 	}
-}
+}*/

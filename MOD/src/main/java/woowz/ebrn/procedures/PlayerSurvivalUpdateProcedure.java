@@ -29,5 +29,6 @@ public class PlayerSurvivalUpdateProcedure {
 		PlayerNutritionalProcedure.execute(world, x, y, z, entity);
 		NutritionalDebaffsProcedure.execute(world, entity);
 		UpdateInventoryProcedure.execute(world, x, y, z, entity);
+		PlayerPosesProcedure.execute(entity);
 	}
 }

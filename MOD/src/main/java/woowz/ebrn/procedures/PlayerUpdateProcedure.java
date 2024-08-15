@@ -34,5 +34,6 @@ public class PlayerUpdateProcedure {
 				PlayerShadersProcedure.execute(world, entity);
 			}
 		}
+		PlayerPosesProcedure.execute(entity);
 	}
 }

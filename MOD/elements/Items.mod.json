@@ -210,6 +210,15 @@
       },
       {
         "value": "CUSTOM:ItemDuctTape"
+      },
+      {
+        "value": "CUSTOM:ItemPaper"
+      },
+      {
+        "value": "CUSTOM:ItemCan4"
+      },
+      {
+        "value": "CUSTOM:ItemCan4Open"
       }
     ],
     "blocks": [],

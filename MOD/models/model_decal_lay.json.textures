@@ -11,6 +11,12 @@
         "0": "decal_lay_trash"
       },
       "name": "default"
+    },
+    "puddle_small": {
+      "map": {
+        "0": "decal_lay_puddle_small"
+      },
+      "name": "puddle_small"
     }
   }
 }

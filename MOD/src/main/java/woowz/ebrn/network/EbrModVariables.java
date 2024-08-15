@@ -106,6 +106,7 @@ public class EbrModVariables {
 				clone.bandage4 = original.bandage4;
 				clone.DarkTimer = original.DarkTimer;
 				clone.PillsEaten = original.PillsEaten;
+				clone.pose_lay = original.pose_lay;
 			}
 		}
 
@@ -335,6 +336,7 @@ public class EbrModVariables {
 		public double DarkTimer = 0;
 		public boolean PlayerDied = false;
 		public double PillsEaten = 0;
+		public boolean pose_lay = false;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -377,6 +379,7 @@ public class EbrModVariables {
 			nbt.putDouble("DarkTimer", DarkTimer);
 			nbt.putBoolean("PlayerDied", PlayerDied);
 			nbt.putDouble("PillsEaten", PillsEaten);
+			nbt.putBoolean("pose_lay", pose_lay);
 			return nbt;
 		}
 
@@ -413,6 +416,7 @@ public class EbrModVariables {
 			DarkTimer = nbt.getDouble("DarkTimer");
 			PlayerDied = nbt.getBoolean("PlayerDied");
 			PillsEaten = nbt.getDouble("PillsEaten");
+			pose_lay = nbt.getBoolean("pose_lay");
 		}
 	}
 
@@ -465,6 +469,7 @@ public class EbrModVariables {
 					variables.DarkTimer = message.data.DarkTimer;
 					variables.PlayerDied = message.data.PlayerDied;
 					variables.PillsEaten = message.data.PillsEaten;
+					variables.pose_lay = message.data.pose_lay;
 				}
 			});
 			context.setPacketHandled(true);

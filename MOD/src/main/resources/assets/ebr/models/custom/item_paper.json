@@ -1,0 +1,131 @@
+{
+  "credit": "Specially for Blood Raw Texture Pack! By Woowz11",
+  "elements": [
+    {
+      "from": [
+        4,
+        0.1,
+        2.5
+      ],
+      "to": [
+        12,
+        0.1,
+        13.5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            8,
+            11,
+            0,
+            0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            16,
+            0,
+            8,
+            11
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -93.78,
+        -7.11,
+        87.22
+      ],
+      "translation": [
+        -6,
+        -2,
+        -1
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -93.78,
+        -7.11,
+        87.22
+      ],
+      "translation": [
+        -6,
+        -2,
+        -1
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -101.78,
+        20.13,
+        110.05
+      ],
+      "translation": [
+        -2.75,
+        1.75,
+        -1
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -101.78,
+        20.13,
+        110.05
+      ],
+      "translation": [
+        -2.75,
+        1.75,
+        -1
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        4,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -104.39,
+        19.01,
+        158.28
+      ],
+      "translation": [
+        -3.5,
+        3.75,
+        0
+      ],
+      "scale": [
+        1.3457,
+        1.3457,
+        1.3457
+      ]
+    }
+  }
+}

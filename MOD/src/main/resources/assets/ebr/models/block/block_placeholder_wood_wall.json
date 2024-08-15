@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/blockshape_woodwall",
+  "textures": {
+    "all": "ebr:block/placeholder",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/placeholder"
+  },
+  "render_type": "solid"
+}

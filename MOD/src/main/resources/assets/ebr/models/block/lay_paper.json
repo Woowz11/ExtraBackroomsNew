@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_paper",
+  "textures": {
+    "all": "ebr:block/paper",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/paper"
+  },
+  "render_type": "translucent"
+}

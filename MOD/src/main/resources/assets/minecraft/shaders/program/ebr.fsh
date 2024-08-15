@@ -26,5 +26,9 @@ void main()
         color = vec3(random(2),random(3),random(4));
     }
 	
+	if(r==209&&g==225&&b==209){
+        color = vec3(1,1,1);
+    }
+	
     fragColor = vec4(color,texture(DiffuseSampler, texCoord).a);
 }

@@ -216,5 +216,14 @@ public class PlaceItemList0Procedure {
 		if (EbrModItems.ITEM_DUCT_TAPE.get() == itemstackiterator.getItem()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_DUCT_TAPE.get().defaultBlockState(), 3);
 		}
+		if (EbrModItems.ITEM_PAPER.get() == itemstackiterator.getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_PAPER.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CAN_4.get() == itemstackiterator.getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CAN_4.get().defaultBlockState(), 3);
+		}
+		if (EbrModItems.ITEM_CAN_4_OPEN.get() == itemstackiterator.getItem()) {
+			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CAN_4_OPEN.get().defaultBlockState(), 3);
+		}
 	}
 }

@@ -70,6 +70,11 @@ public class CraftProcedureProcedure {
 											thatcan = true;
 											save1 = item2;
 										}
+										if (EbrModItems.ITEM_CAN_4.get() == item1.getItem() && item2.is(ItemTags.create(new ResourceLocation("ebr:can_open_cans"))) && Blocks.AIR.asItem() == item3.getItem() && Blocks.AIR.asItem() == item4.getItem()) {
+											result = new ItemStack(EbrModItems.ITEM_CAN_4_OPEN.get());
+											thatcan = true;
+											save1 = item2;
+										}
 									}
 								}
 							}

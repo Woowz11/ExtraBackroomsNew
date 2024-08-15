@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/blockshape_cave_tall",
+  "textures": {
+    "all": "ebr:block/stone",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/stone"
+  },
+  "render_type": "solid"
+}

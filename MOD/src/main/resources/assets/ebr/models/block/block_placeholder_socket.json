@@ -5,7 +5,7 @@
     "particle": "ebr:block/invisible",
     "0": "ebr:block/placeholder",
     "1": "ebr:block/socket",
-    "2": "ebr:block/placeholder"
+    "2": "ebr:block/placeholder2"
   },
   "render_type": "solid"
 }

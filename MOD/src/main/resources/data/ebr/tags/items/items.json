@@ -69,6 +69,9 @@
     "ebr:item_can_3_open",
     "ebr:item_rock",
     "ebr:item_rod_knife",
-    "ebr:item_duct_tape"
+    "ebr:item_duct_tape",
+    "ebr:item_paper",
+    "ebr:item_can_4",
+    "ebr:item_can_4_open"
   ]
 }

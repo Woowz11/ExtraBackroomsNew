@@ -1,0 +1,7 @@
+{
+  "parent": "ebr:custom/item_paper",
+  "textures": {
+    "0": "ebr:block/paper",
+    "particle": "ebr:item/paper"
+  }
+}
