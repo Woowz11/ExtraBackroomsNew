@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/block_wallpaper" },{ "model": "ebr:block/block_wallpaper_alt2" },{ "model": "ebr:block/block_wallpaper_alt3" },{ "model": "ebr:block/block_wallpaper_alt4" }]
+  }
+}

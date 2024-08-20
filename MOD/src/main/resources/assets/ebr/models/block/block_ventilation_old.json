@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "ebr:block/ventilation_old",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

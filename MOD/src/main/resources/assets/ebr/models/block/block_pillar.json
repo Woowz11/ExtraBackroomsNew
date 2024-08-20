@@ -1,7 +1,12 @@
 {
-  "parent": "block/cube_all",
+  "parent": "block/cube",
   "textures": {
-    "all": "ebr:block/pillar",
+    "down": "ebr:block/pillar_top",
+    "up": "ebr:block/pillar_top",
+    "north": "ebr:block/pillar",
+    "east": "ebr:block/pillar",
+    "south": "ebr:block/pillar",
+    "west": "ebr:block/pillar",
     "particle": "ebr:block/invisible"
   },
   "render_type": "solid"

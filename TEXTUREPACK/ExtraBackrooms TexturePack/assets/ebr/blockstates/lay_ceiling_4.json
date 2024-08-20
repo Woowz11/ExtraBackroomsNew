@@ -11,6 +11,9 @@
     },
     "type=3": {
       "model": "ebr:block/lay_ceiling_4-3"
+    },
+	"type=4": {
+      "model": "ebr:block/lay_ceiling_4-4"
     }
   }
 }

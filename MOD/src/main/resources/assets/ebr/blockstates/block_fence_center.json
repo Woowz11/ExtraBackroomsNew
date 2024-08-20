@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_fence_center"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_fence_center",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_fence_center",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_fence_center",
+      "y": 270
+    }
+  }
+}

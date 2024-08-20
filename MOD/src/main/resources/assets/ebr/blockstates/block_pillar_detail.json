@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "ebr:block/block_pillar_detail",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "ebr:block/block_pillar_detail"
+    },
+    "axis=z": {
+      "model": "ebr:block/block_pillar_detail",
+      "x": 90
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model2_fence",
+  "textures": {
+    "all": "ebr:block/grid",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/grid"
+  },
+  "render_type": "cutout"
+}

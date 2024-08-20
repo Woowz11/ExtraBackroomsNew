@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/block_asphalt" },{ "model": "ebr:block/block_asphalt", "y":90 },{ "model": "ebr:block/block_asphalt", "y":180 },{ "model": "ebr:block/block_asphalt", "y":270 },
+	{ "model": "ebr:block/block_asphalt2" },{ "model": "ebr:block/block_asphalt2", "y":90 },{ "model": "ebr:block/block_asphalt2", "y":180 },{ "model": "ebr:block/block_asphalt2", "y":270 },
+	{ "model": "ebr:block/block_asphalt3" },{ "model": "ebr:block/block_asphalt3", "y":90 },{ "model": "ebr:block/block_asphalt3", "y":180 },{ "model": "ebr:block/block_asphalt3", "y":270 },
+	{ "model": "ebr:block/block_asphalt4" },{ "model": "ebr:block/block_asphalt4", "y":90 },{ "model": "ebr:block/block_asphalt4", "y":180 },{ "model": "ebr:block/block_asphalt4", "y":270 }]
+  }
+}

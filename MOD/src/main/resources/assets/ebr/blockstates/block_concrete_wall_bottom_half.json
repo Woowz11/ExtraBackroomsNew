@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_concrete_wall_bottom_half"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_concrete_wall_bottom_half",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_concrete_wall_bottom_half",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_concrete_wall_bottom_half",
+      "y": 270
+    }
+  }
+}

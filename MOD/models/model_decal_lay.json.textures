@@ -17,6 +17,18 @@
         "0": "decal_lay_puddle_small"
       },
       "name": "puddle_small"
+    },
+    "rocks": {
+      "map": {
+        "0": "decal_lay_rocks"
+      },
+      "name": "rocks"
+    },
+    "crack": {
+      "map": {
+        "0": "decal_lay_cracks"
+      },
+      "name": "crack"
     }
   }
 }

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model2_crate",
+  "textures": {
+    "all": "ebr:block/box",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/box"
+  },
+  "render_type": "solid"
+}

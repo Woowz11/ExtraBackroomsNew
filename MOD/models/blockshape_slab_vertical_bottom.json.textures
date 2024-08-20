@@ -6,6 +6,13 @@
         "2": "placeholder2"
       },
       "name": "default"
+    },
+    "concrete": {
+      "map": {
+        "1": "concrete",
+        "2": "concrete"
+      },
+      "name": "concrete"
     }
   }
 }

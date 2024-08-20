@@ -2,6 +2,8 @@ package woowz.ebrn.procedures;
 
 import woowz.ebrn.network.EbrModVariables;
 
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.player.Player;
@@ -19,12 +21,13 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.core.BlockPos;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandSource;
 
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.arguments.StringArgumentType;
 
 public class CommandSwitchDimensionProcedure {
-	public static void execute(LevelAccessor world, CommandContext<CommandSourceStack> arguments, Entity entity) {
+	public static void execute(LevelAccessor world, double x, double y, double z, CommandContext<CommandSourceStack> arguments, Entity entity) {
 		if (entity == null)
 			return;
 		String d = "";
@@ -91,6 +94,9 @@ public class CommandSwitchDimensionProcedure {
 							("\u00A7a\u0412\u044B \u0443\u0441\u043F\u0435\u0448\u043D\u043E \u0442\u0435\u043B\u0435\u043F\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u044B \u0432 \u0438\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u0435 [\u00A72"
 									+ d + "\u00A7a]")),
 							false);
+				if (world instanceof ServerLevel _level)
+					_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+							"ebr_fullup @p");
 			}
 		} else {
 			if (entity instanceof Player _player && !_player.level.isClientSide())

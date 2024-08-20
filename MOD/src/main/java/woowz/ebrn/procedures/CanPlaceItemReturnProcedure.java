@@ -42,6 +42,9 @@ public class CanPlaceItemReturnProcedure {
 						.equals("top"))) {
 			can = false;
 		}
+		if ((world.getBlockState(BlockPos.containing(x, y + 2, z))).is(BlockTags.create(new ResourceLocation("ebr:tag_doors")))) {
+			can = false;
+		}
 		return can;
 	}
 }

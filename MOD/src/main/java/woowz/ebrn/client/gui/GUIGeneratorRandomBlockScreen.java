@@ -66,7 +66,7 @@ public class GUIGeneratorRandomBlockScreen extends AbstractContainerScreen<GUIGe
 
 	@Override
 	protected void renderLabels(PoseStack poseStack, int mouseX, int mouseY) {
-		this.font.draw(poseStack, Component.translatable("gui.ebr.gui_generator_random_block.label_gienierator_sluchainogho_bloka"), 26, 7, -12829636);
+		this.font.draw(poseStack, Component.translatable("gui.ebr.gui_generator_random_block.label_gienierator_sluchainogho_bloka"), 35, 7, -12829636);
 	}
 
 	@Override

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model2_ventilation_small_corner",
+  "textures": {
+    "all": "ebr:block/ventilation_small",
+    "particle": "ebr:block/invisible",
+    "1": "ebr:block/ventilation_small"
+  },
+  "render_type": "solid"
+}

@@ -19,10 +19,7 @@ public class PlaceItemCeilingProcedure {
 		double old_c_5 = 0;
 		double old_c_6 = 0;
 		double old_c_7 = 0;
-		id = (EbrModItems.ITEM_CEILING.get() == itemstackiterator.getItem())
-				? 0
-				: (EbrModItems.ITEM_CEILING_1.get() == itemstackiterator.getItem()) ? 1 : (EbrModItems.ITEM_CEILING_2.get() == itemstackiterator.getItem()) ? 2 : (EbrModItems.ITEM_CEILING_3.get() == itemstackiterator.getItem()) ? 3 : 4;
-		old_c_1 = (world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip13 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip13) : -1;
+		id = (world.getBlockState(BlockPos.containing(x, y, z))).getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _getip1 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip1) : -1;
 		if (EbrModBlocks.LAY_CEILING.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CEILING_2.get().defaultBlockState(), 3);
 			{
@@ -53,7 +50,7 @@ public class PlaceItemCeilingProcedure {
 		} else if (EbrModBlocks.LAY_CEILING_4.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CEILING_5.get().defaultBlockState(), 3);
 			{
-				int _value = (int) old_c_1;
+				int _value = (int) id;
 				BlockPos _pos = BlockPos.containing(x, y, z);
 				BlockState _bs = world.getBlockState(_pos);
 				if (_bs.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
@@ -62,7 +59,7 @@ public class PlaceItemCeilingProcedure {
 		} else if (EbrModBlocks.LAY_CEILING_5.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CEILING_6.get().defaultBlockState(), 3);
 			{
-				int _value = (int) old_c_1;
+				int _value = (int) id;
 				BlockPos _pos = BlockPos.containing(x, y, z);
 				BlockState _bs = world.getBlockState(_pos);
 				if (_bs.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
@@ -71,7 +68,7 @@ public class PlaceItemCeilingProcedure {
 		} else if (EbrModBlocks.LAY_CEILING_6.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CEILING_7.get().defaultBlockState(), 3);
 			{
-				int _value = (int) old_c_1;
+				int _value = (int) id;
 				BlockPos _pos = BlockPos.containing(x, y, z);
 				BlockState _bs = world.getBlockState(_pos);
 				if (_bs.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
@@ -80,7 +77,7 @@ public class PlaceItemCeilingProcedure {
 		} else if (EbrModBlocks.LAY_CEILING_7.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CEILING_8.get().defaultBlockState(), 3);
 			{
-				int _value = (int) old_c_1;
+				int _value = (int) id;
 				BlockPos _pos = BlockPos.containing(x, y, z);
 				BlockState _bs = world.getBlockState(_pos);
 				if (_bs.getBlock().getStateDefinition().getProperty("type") instanceof IntegerProperty _integerProp && _integerProp.getPossibleValues().contains(_value))
@@ -88,6 +85,9 @@ public class PlaceItemCeilingProcedure {
 			}
 		} else {
 			world.setBlock(BlockPos.containing(x, y, z), EbrModBlocks.LAY_CEILING.get().defaultBlockState(), 3);
+			id = (EbrModItems.ITEM_CEILING.get() == itemstackiterator.getItem())
+					? 0
+					: (EbrModItems.ITEM_CEILING_1.get() == itemstackiterator.getItem()) ? 1 : (EbrModItems.ITEM_CEILING_2.get() == itemstackiterator.getItem()) ? 2 : (EbrModItems.ITEM_CEILING_3.get() == itemstackiterator.getItem()) ? 3 : 4;
 			{
 				int _value = (int) id;
 				BlockPos _pos = BlockPos.containing(x, y, z);

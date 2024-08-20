@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": [{ "model": "ebr:block/block_bricks" },{ "model": "ebr:block/block_bricks2" },{ "model": "ebr:block/block_bricks3" },{ "model": "ebr:block/block_bricks4" }]
+  }
+}

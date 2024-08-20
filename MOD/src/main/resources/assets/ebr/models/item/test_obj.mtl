@@ -1,0 +1,9 @@
+newmtl m_f85bb055-f354-c0e9-8d8b-214d0e49ba69.001
+illum 1
+Ns 0.0
+Ni 1.5
+d 1.0
+Ka 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+map_Kd ebr:block/
+Ke 0.0 0.0 0.0

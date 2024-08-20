@@ -5,6 +5,12 @@
         "0": "bigpipes"
       },
       "name": "default"
+    },
+    "rust": {
+      "map": {
+        "0": "bigpipes2"
+      },
+      "name": "rust"
     }
   }
 }

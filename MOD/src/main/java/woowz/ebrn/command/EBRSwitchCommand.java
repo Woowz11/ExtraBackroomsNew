@@ -34,7 +34,7 @@ public class EBRSwitchCommand {
 			if (entity != null)
 				direction = entity.getDirection();
 
-			CommandSwitchDimensionProcedure.execute(world, arguments, entity);
+			CommandSwitchDimensionProcedure.execute(world, x, y, z, arguments, entity);
 			return 0;
 		})));
 	}

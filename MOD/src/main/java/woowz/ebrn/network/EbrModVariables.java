@@ -174,6 +174,7 @@ public class EbrModVariables {
 		public List<Vec3> SpawnPointsDarkness = new ArrayList<>();
 		public double GPS_Random = 0;
 		public double HurtSoundTimer = 1.0;
+		public boolean GAMERULE_ACCESSITEMS = false;
 
 		public static MapVariables load(CompoundTag tag) {
 			MapVariables data = new MapVariables();
@@ -196,6 +197,7 @@ public class EbrModVariables {
 			}
 			GPS_Random = nbt.getDouble("GPS_Random");
 			HurtSoundTimer = nbt.getDouble("HurtSoundTimer");
+			GAMERULE_ACCESSITEMS = nbt.getBoolean("GAMERULE_ACCESSITEMS");
 		}
 
 		@Override
@@ -216,6 +218,7 @@ public class EbrModVariables {
 			}
 			nbt.putDouble("GPS_Random", GPS_Random);
 			nbt.putDouble("HurtSoundTimer", HurtSoundTimer);
+			nbt.putBoolean("GAMERULE_ACCESSITEMS", GAMERULE_ACCESSITEMS);
 			return nbt;
 		}
 

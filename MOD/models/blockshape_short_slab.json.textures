@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "placeholder",
+        "1": "placeholder2"
+      },
+      "name": "default"
+    }
+  }
+}

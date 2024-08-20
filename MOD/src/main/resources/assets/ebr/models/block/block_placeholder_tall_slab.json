@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/blockshape_tall_slab",
+  "textures": {
+    "all": "ebr:block/placeholder",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/placeholder",
+    "1": "ebr:block/placeholder2"
+  },
+  "render_type": "solid"
+}

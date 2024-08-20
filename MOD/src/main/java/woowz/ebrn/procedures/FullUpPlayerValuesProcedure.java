@@ -19,80 +19,88 @@ public class FullUpPlayerValuesProcedure {
 			return;
 		try {
 			for (Entity entityiterator : EntityArgument.getEntities(arguments, "plr")) {
-				if (entity instanceof Player _player && !_player.level.isClientSide())
-					_player.displayClientMessage(Component.literal(
-							("\u00A7a\u0423\u0441\u043F\u0435\u0448\u043D\u043E \u0432\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u044B \u043F\u043E\u0442\u0440\u0435\u0431\u043D\u043E\u0441\u0442\u0438 \u0438\u0433\u0440\u043E\u043A\u0430 [\u00A72"
-									+ entityiterator.getDisplayName().getString() + "\u00A7a]!")),
-							false);
-				{
-					boolean _setval = false;
-					entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-						capability.Drinked_Liquid_Pain = _setval;
-						capability.syncPlayerVariables(entity);
-					});
-				}
-				{
-					boolean _setval = false;
-					entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-						capability.Eat_Nuts = _setval;
-						capability.syncPlayerVariables(entity);
-					});
-				}
-				{
-					double _setval = 0;
-					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-						capability.Liquid_Pain_Timer = _setval;
-						capability.syncPlayerVariables(entityiterator);
-					});
-				}
-				{
-					double _setval = 0;
-					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-						capability.PillsEaten = _setval;
-						capability.syncPlayerVariables(entityiterator);
-					});
-				}
-				if (entityiterator instanceof LivingEntity _livEnt2 && _livEnt2.hasEffect(EbrModMobEffects.BLEEDING.get())) {
+				if ((entity instanceof LivingEntity _livEnt ? _livEnt.getHealth() : -1) > 0) {
+					if (entity instanceof Player _player && !_player.level.isClientSide())
+						_player.displayClientMessage(Component.literal(
+								("\u00A7a\u0423\u0441\u043F\u0435\u0448\u043D\u043E \u0432\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u044B \u043F\u043E\u0442\u0440\u0435\u0431\u043D\u043E\u0441\u0442\u0438 \u0438\u0433\u0440\u043E\u043A\u0430 [\u00A72"
+										+ entityiterator.getDisplayName().getString() + "\u00A7a]!")),
+								false);
+					{
+						boolean _setval = false;
+						entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.Drinked_Liquid_Pain = _setval;
+							capability.syncPlayerVariables(entity);
+						});
+					}
+					{
+						boolean _setval = false;
+						entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.Eat_Nuts = _setval;
+							capability.syncPlayerVariables(entity);
+						});
+					}
+					{
+						double _setval = 0;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.Liquid_Pain_Timer = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
+					}
+					{
+						double _setval = 0;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.PillsEaten = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
+					}
+					if (entityiterator instanceof LivingEntity _livEnt3 && _livEnt3.hasEffect(EbrModMobEffects.BLEEDING.get())) {
+						if (entityiterator instanceof LivingEntity _entity)
+							_entity.removeEffect(EbrModMobEffects.BLEEDING.get());
+					}
+					{
+						double _setval = 100;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.food = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
+					}
+					{
+						double _setval = 100;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.water = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
+					}
+					{
+						double _setval = 100;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.mental = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
+					}
+					{
+						double _setval = 100;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.vitamine_c = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
+					}
+					{
+						double _setval = 0;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.intoxication = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
+					}
 					if (entityiterator instanceof LivingEntity _entity)
-						_entity.removeEffect(EbrModMobEffects.BLEEDING.get());
+						_entity.setHealth(entityiterator instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1);
+				} else {
+					if (entity instanceof Player _player && !_player.level.isClientSide())
+						_player.displayClientMessage(Component.literal(
+								("\u00A7c\u041D\u0435\u043F\u043E\u043B\u0443\u0447\u0438\u043B\u043E\u0441\u044C \u0432\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C \u043F\u043E\u0442\u0440\u0435\u0431\u043D\u043E\u0441\u0442\u0438 \u0438\u0433\u0440\u043E\u043A\u0430 [\u00A74"
+										+ entityiterator.getDisplayName().getString() + "\u00A7c], \u043F\u043E\u0442\u043E\u043C\u0443-\u0447\u0442\u043E \u043E\u043D \u043C\u0451\u0440\u0442\u0432!")),
+								false);
 				}
-				{
-					double _setval = 100;
-					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-						capability.food = _setval;
-						capability.syncPlayerVariables(entityiterator);
-					});
-				}
-				{
-					double _setval = 100;
-					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-						capability.water = _setval;
-						capability.syncPlayerVariables(entityiterator);
-					});
-				}
-				{
-					double _setval = 100;
-					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-						capability.mental = _setval;
-						capability.syncPlayerVariables(entityiterator);
-					});
-				}
-				{
-					double _setval = 100;
-					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-						capability.vitamine_c = _setval;
-						capability.syncPlayerVariables(entityiterator);
-					});
-				}
-				{
-					double _setval = 0;
-					entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-						capability.intoxication = _setval;
-						capability.syncPlayerVariables(entityiterator);
-					});
-				}
-				if (entityiterator instanceof LivingEntity _entity)
-					_entity.setHealth(entityiterator instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1);
 			}
 		} catch (CommandSyntaxException e) {
 			e.printStackTrace();

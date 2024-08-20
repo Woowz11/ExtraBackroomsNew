@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_concrete_10_curb_grid"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_concrete_10_curb_grid",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_concrete_10_curb_grid",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_concrete_10_curb_grid",
+      "y": 270
+    }
+  }
+}

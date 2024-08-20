@@ -1,0 +1,64 @@
+{
+  "_fv": 57,
+  "_type": "tag",
+  "definition": {
+    "type": "Blocks",
+    "items": [],
+    "blocks": [
+      {
+        "value": "CUSTOM:BlockDoor"
+      },
+      {
+        "value": "CUSTOM:BlockDoorOpen"
+      },
+      {
+        "value": "CUSTOM:BlockDoorMirrored"
+      },
+      {
+        "value": "CUSTOM:BlockDoorMirroredOpen"
+      },
+      {
+        "value": "CUSTOM:BlockDoor1"
+      },
+      {
+        "value": "CUSTOM:BlockDoor1Open"
+      },
+      {
+        "value": "CUSTOM:BlockDoor1Mirrored"
+      },
+      {
+        "value": "CUSTOM:BlockDoor1MirroredOpen"
+      },
+      {
+        "value": "CUSTOM:BlockDoor2"
+      },
+      {
+        "value": "CUSTOM:BlockDoor2Open"
+      },
+      {
+        "value": "CUSTOM:BlockDoor2Mirrored"
+      },
+      {
+        "value": "CUSTOM:BlockDoor2MirroredOpen"
+      },
+      {
+        "value": "CUSTOM:BlockDoor3"
+      },
+      {
+        "value": "CUSTOM:BlockDoor3Open"
+      },
+      {
+        "value": "CUSTOM:BlockDoor3Mirrored"
+      },
+      {
+        "value": "CUSTOM:BlockDoor3MirroredOpen"
+      }
+    ],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "damageTypes": [],
+    "name": "tag_doors",
+    "namespace": "mod"
+  }
+}

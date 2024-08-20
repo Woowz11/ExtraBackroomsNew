@@ -22,13 +22,13 @@ import net.minecraftforge.api.distmarker.Dist;
 public class EbrModModels {
 	@SubscribeEvent
 	public static void registerLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
-		event.registerLayerDefinition(Modelphenomenon.LAYER_LOCATION, Modelphenomenon::createBodyLayer);
 		event.registerLayerDefinition(Modelcentipede.LAYER_LOCATION, Modelcentipede::createBodyLayer);
 		event.registerLayerDefinition(Modelrat.LAYER_LOCATION, Modelrat::createBodyLayer);
-		event.registerLayerDefinition(Modelcockroach.LAYER_LOCATION, Modelcockroach::createBodyLayer);
-		event.registerLayerDefinition(Modelspider.LAYER_LOCATION, Modelspider::createBodyLayer);
 		event.registerLayerDefinition(Modelhowler.LAYER_LOCATION, Modelhowler::createBodyLayer);
 		event.registerLayerDefinition(Modelmodel_rock.LAYER_LOCATION, Modelmodel_rock::createBodyLayer);
 		event.registerLayerDefinition(Modelfly.LAYER_LOCATION, Modelfly::createBodyLayer);
+		event.registerLayerDefinition(Modelphenomenon.LAYER_LOCATION, Modelphenomenon::createBodyLayer);
+		event.registerLayerDefinition(Modelcockroach.LAYER_LOCATION, Modelcockroach::createBodyLayer);
+		event.registerLayerDefinition(Modelspider.LAYER_LOCATION, Modelspider::createBodyLayer);
 	}
 }

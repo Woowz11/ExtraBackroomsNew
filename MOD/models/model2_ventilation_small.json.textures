@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "ventilation_small"
+      },
+      "name": "default"
+    }
+  }
+}

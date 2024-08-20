@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "ebr:block/ventilation_grid2",
+    "up": "ebr:block/ventilation",
+    "north": "ebr:block/ventilation",
+    "east": "ebr:block/ventilation",
+    "south": "ebr:block/ventilation",
+    "west": "ebr:block/ventilation",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model_decal_lay",
+  "textures": {
+    "all": "ebr:block/decal_lay_rocks",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/decal_lay_rocks"
+  },
+  "render_type": "translucent"
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_big_pipes_rust"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_big_pipes_rust",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_big_pipes_rust",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_big_pipes_rust",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "ebr:block/block_big_pipes_rust",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "ebr:block/block_big_pipes_rust",
+      "x": 90
+    }
+  }
+}

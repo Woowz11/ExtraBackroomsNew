@@ -98,7 +98,7 @@
     "stepSound": {
       "value": ""
     },
-    "luminance": 4,
+    "luminance": 8,
     "unbreakable": true,
     "breakHarvestLevel": 1,
     "isBonemealable": false,

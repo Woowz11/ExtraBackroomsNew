@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "ebr:block_door",
+    "ebr:block_door_open",
+    "ebr:block_door_mirrored",
+    "ebr:block_door_mirrored_open",
+    "ebr:block_door_1",
+    "ebr:block_door_1_open",
+    "ebr:block_door_1_mirrored",
+    "ebr:block_door_1_mirrored_open",
+    "ebr:block_door_2",
+    "ebr:block_door_2_open",
+    "ebr:block_door_2_mirrored",
+    "ebr:block_door_2_mirrored_open",
+    "ebr:block_door_3",
+    "ebr:block_door_3_open",
+    "ebr:block_door_3_mirrored",
+    "ebr:block_door_3_mirrored_open"
+  ]
+}
