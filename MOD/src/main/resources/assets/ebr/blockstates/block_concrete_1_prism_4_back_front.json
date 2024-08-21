@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_concrete_1_prism_4_back_front"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_concrete_1_prism_4_back_front",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_concrete_1_prism_4_back_front",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_concrete_1_prism_4_back_front",
+      "y": 270
+    }
+  }
+}

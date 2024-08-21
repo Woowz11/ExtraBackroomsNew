@@ -1,9 +1,0 @@
-newmtl m_17eebe93-02eb-1fe0-945e-0034b3a33e9d
-illum 1
-Ns 0.0
-Ni 1.5
-d 1.0
-Ka 1.0 1.0 1.0
-Ks 0.0 0.0 0.0
-map_Kd ebr:block/
-Ke 0.0 0.0 0.0

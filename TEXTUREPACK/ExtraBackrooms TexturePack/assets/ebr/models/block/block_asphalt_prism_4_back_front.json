@@ -1,0 +1,23 @@
+{
+  "parent": "forge:item/default",
+  "loader": "forge:composite",
+  "children": {
+    "part1": {
+      "loader": "forge:obj",
+      "model": "ebr:models/item/obj_prism4_2_asphalt.obj",
+      "emissive_ambient": false,
+	  "shade_quads": true,
+	  "automatic_culling": true,
+	  "flip_v": true,
+      "textures": {
+        "#Side": "ebr:block/asphalt",
+        "#Top": "ebr:block/asphalt",
+        "#Bottom": "ebr:block/asphalt"
+      }
+    }
+  },
+  "textures": {
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

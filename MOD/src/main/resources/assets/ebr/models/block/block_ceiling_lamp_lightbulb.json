@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model2_light_lightbulb",
+  "textures": {
+    "all": "ebr:block/lightbulb",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/lightbulb"
+  },
+  "render_type": "cutout"
+}

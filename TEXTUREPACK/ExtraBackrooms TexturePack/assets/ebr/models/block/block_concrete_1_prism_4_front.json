@@ -1,0 +1,23 @@
+{
+  "parent": "forge:item/default",
+  "loader": "forge:composite",
+  "children": {
+    "part1": {
+      "loader": "forge:obj",
+      "model": "ebr:models/item/obj_prism4_4_concrete_1.obj",
+      "emissive_ambient": false,
+	  "shade_quads": true,
+	  "automatic_culling": true,
+	  "flip_v": true,
+      "textures": {
+        "#Side": "ebr:block/concrete_1",
+        "#Top": "ebr:block/concrete_1",
+        "#Bottom": "ebr:block/concrete_1"
+      }
+    }
+  },
+  "textures": {
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

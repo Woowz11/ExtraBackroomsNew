@@ -1,0 +1,21 @@
+{
+  "parent": "forge:item/default",
+  "loader": "forge:composite",
+  "children": {
+    "part1": {
+      "loader": "forge:obj",
+      "model": "ebr:models/item/obj_prism.obj",
+      "emissive_ambient": true,
+      "textures": {
+        "#Side": "ebr:block/placeholder",
+        "#Top": "ebr:block/placeholder2",
+        "#Front": "ebr:block/placeholder3",
+        "#Bottom": "ebr:block/placeholder4"
+      }
+    }
+  },
+  "textures": {
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

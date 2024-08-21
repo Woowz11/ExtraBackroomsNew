@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "Side": "placeholder",
+        "Top": "placeholder2",
+        "Bottom": "placeholder3"
+      },
+      "name": "default"
+    }
+  }
+}
