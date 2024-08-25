@@ -1,16 +1,16 @@
 modLoader="javafml"
 loaderVersion="[45,)"
-license="Custom license"
+license="CC BY-NC-ND 4.0"
 
 [[mods]]
 modId="ebr"
-version="6.9.2"
-displayName="ExtraBackroomsNew"
+version="6.9.3"
+displayName="Extra Backrooms"
 displayURL="https://discord.gg/GjWpq4qSnN"
 logoFile="logo.png"
-credits="Special for ExtraBackrooms Server"
-authors="Woowz11"
-description="Special for ExtraBackrooms Server"
+credits="Read on discord server"
+authors="Woowz11 (ExtraBackrooms Project)"
+description="Special for ExtraBackrooms Project"
 
 [[dependencies.ebr]]
     modId="minecraft"

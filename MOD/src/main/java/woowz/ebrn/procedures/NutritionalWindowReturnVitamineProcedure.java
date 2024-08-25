@@ -17,7 +17,7 @@ public class NutritionalWindowReturnVitamineProcedure {
 			result = ": \u042F \u043A\u0430\u043A\u043E\u0439-\u0442\u043E \u0431\u043B\u0435\u0434\u043D\u044B\u0439";
 		}
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).vitamine_c < 40) {
-			result = ": \u0413\u043E\u043B\u043E\u0432\u0430 \u043A\u0440\u0443\u0436\u0438\u0442\u044C\u0441\u044F...";
+			result = ": \u0427\u0443\u0432\u0441\u0442\u0432\u0443\u044E \u0441\u0435\u0431\u044F \u043F\u043B\u043E\u0445\u043E...";
 		}
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).vitamine_c < 20) {
 			result = ": \u041F\u041E\u0427\u0415\u041C\u0423 \u0423 \u041C\u0415\u041D\u042F \u041A\u041E\u0416\u0410 \u0416\u0401\u041B\u0422\u0410\u042F?!";

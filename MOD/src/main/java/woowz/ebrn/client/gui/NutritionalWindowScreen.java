@@ -9,6 +9,7 @@ import woowz.ebrn.procedures.NutritionalWindowReturnMentalProcedure;
 import woowz.ebrn.procedures.NutritionalWindowReturnHealthProcedure;
 import woowz.ebrn.procedures.NutritionalWindowReturnFoodProcedure;
 import woowz.ebrn.procedures.NurtitionalWindowReturnWaterProcedure;
+import woowz.ebrn.procedures.NurtitionalWindowReturnPainProcedure;
 
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.player.Player;
@@ -36,7 +37,7 @@ public class NutritionalWindowScreen extends AbstractContainerScreen<Nutritional
 		this.z = container.z;
 		this.entity = container.entity;
 		this.imageWidth = 217;
-		this.imageHeight = 200;
+		this.imageHeight = 220;
 	}
 
 	private static final ResourceLocation texture = new ResourceLocation("ebr:textures/screens/nutritional_window.png");
@@ -46,20 +47,22 @@ public class NutritionalWindowScreen extends AbstractContainerScreen<Nutritional
 		this.renderBackground(ms);
 		super.render(ms, mouseX, mouseY, partialTicks);
 		this.renderTooltip(ms, mouseX, mouseY);
-		if (mouseX > leftPos + 7 && mouseX < leftPos + 31 && mouseY > topPos + 22 && mouseY < topPos + 46)
+		if (mouseX > leftPos + 5 && mouseX < leftPos + 29 && mouseY > topPos + 12 && mouseY < topPos + 36)
 			this.renderTooltip(ms, Component.translatable("gui.ebr.nutritional_window.tooltip_pokazatiel_zhazhdy"), mouseX, mouseY);
-		if (mouseX > leftPos + 7 && mouseX < leftPos + 31 && mouseY > topPos + 46 && mouseY < topPos + 70)
+		if (mouseX > leftPos + 5 && mouseX < leftPos + 29 && mouseY > topPos + 39 && mouseY < topPos + 63)
 			this.renderTooltip(ms, Component.translatable("gui.ebr.nutritional_window.tooltip_pokazatiel_gholoda"), mouseX, mouseY);
-		if (mouseX > leftPos + 7 && mouseX < leftPos + 31 && mouseY > topPos + 70 && mouseY < topPos + 94)
+		if (mouseX > leftPos + 5 && mouseX < leftPos + 29 && mouseY > topPos + 66 && mouseY < topPos + 90)
 			this.renderTooltip(ms, Component.translatable("gui.ebr.nutritional_window.tooltip_pokazatiel_rassudka"), mouseX, mouseY);
-		if (mouseX > leftPos + 7 && mouseX < leftPos + 31 && mouseY > topPos + 94 && mouseY < topPos + 118)
+		if (mouseX > leftPos + 5 && mouseX < leftPos + 29 && mouseY > topPos + 93 && mouseY < topPos + 117)
 			this.renderTooltip(ms, Component.translatable("gui.ebr.nutritional_window.tooltip_pokazatiel_otravlieniia"), mouseX, mouseY);
-		if (mouseX > leftPos + 7 && mouseX < leftPos + 31 && mouseY > topPos + 118 && mouseY < topPos + 142)
+		if (mouseX > leftPos + 5 && mouseX < leftPos + 29 && mouseY > topPos + 118 && mouseY < topPos + 142)
 			this.renderTooltip(ms, Component.translatable("gui.ebr.nutritional_window.tooltip_pokazatiel_tiempieratury"), mouseX, mouseY);
-		if (mouseX > leftPos + 7 && mouseX < leftPos + 31 && mouseY > topPos + 142 && mouseY < topPos + 166)
+		if (mouseX > leftPos + 5 && mouseX < leftPos + 29 && mouseY > topPos + 142 && mouseY < topPos + 166)
 			this.renderTooltip(ms, Component.translatable("gui.ebr.nutritional_window.tooltip_pokazatiel_vitamina_s"), mouseX, mouseY);
-		if (mouseX > leftPos + 7 && mouseX < leftPos + 31 && mouseY > topPos + 166 && mouseY < topPos + 190)
+		if (mouseX > leftPos + 5 && mouseX < leftPos + 29 && mouseY > topPos + 192 && mouseY < topPos + 216)
 			this.renderTooltip(ms, Component.translatable("gui.ebr.nutritional_window.tooltip_pokazatiel_zdorovia"), mouseX, mouseY);
+		if (mouseX > leftPos + 5 && mouseX < leftPos + 29 && mouseY > topPos + 167 && mouseY < topPos + 191)
+			this.renderTooltip(ms, Component.translatable("gui.ebr.nutritional_window.tooltip_pokazatiel_boli"), mouseX, mouseY);
 	}
 
 	@Override
@@ -71,25 +74,28 @@ public class NutritionalWindowScreen extends AbstractContainerScreen<Nutritional
 		this.blit(ms, this.leftPos, this.topPos, 0, 0, this.imageWidth, this.imageHeight, this.imageWidth, this.imageHeight);
 
 		RenderSystem.setShaderTexture(0, new ResourceLocation("ebr:textures/screens/nutritional_window_icon_water.png"));
-		this.blit(ms, this.leftPos + 11, this.topPos + 28, 0, 0, 16, 16, 16, 16);
+		this.blit(ms, this.leftPos + 9, this.topPos + 16, 0, 0, 16, 16, 16, 16);
 
 		RenderSystem.setShaderTexture(0, new ResourceLocation("ebr:textures/screens/nutritional_window_icon_food.png"));
-		this.blit(ms, this.leftPos + 11, this.topPos + 53, 0, 0, 16, 16, 16, 16);
+		this.blit(ms, this.leftPos + 9, this.topPos + 43, 0, 0, 16, 16, 16, 16);
 
 		RenderSystem.setShaderTexture(0, new ResourceLocation("ebr:textures/screens/nutritional_window_icon_mental.png"));
-		this.blit(ms, this.leftPos + 11, this.topPos + 78, 0, 0, 16, 16, 16, 16);
+		this.blit(ms, this.leftPos + 9, this.topPos + 70, 0, 0, 16, 16, 16, 16);
 
 		RenderSystem.setShaderTexture(0, new ResourceLocation("ebr:textures/screens/nutritional_window_icon_toxic.png"));
-		this.blit(ms, this.leftPos + 11, this.topPos + 101, 0, 0, 16, 16, 16, 16);
+		this.blit(ms, this.leftPos + 9, this.topPos + 97, 0, 0, 16, 16, 16, 16);
 
 		RenderSystem.setShaderTexture(0, new ResourceLocation("ebr:textures/screens/nutritional_window_icon_vitamine.png"));
-		this.blit(ms, this.leftPos + 11, this.topPos + 151, 0, 0, 16, 16, 16, 16);
+		this.blit(ms, this.leftPos + 9, this.topPos + 151, 0, 0, 16, 16, 16, 16);
 
 		RenderSystem.setShaderTexture(0, new ResourceLocation("ebr:textures/screens/nutritional_window_icon_temperature.png"));
-		this.blit(ms, this.leftPos + 12, this.topPos + 126, 0, 0, 16, 16, 16, 16);
+		this.blit(ms, this.leftPos + 9, this.topPos + 124, 0, 0, 16, 16, 16, 16);
 
 		RenderSystem.setShaderTexture(0, new ResourceLocation("ebr:textures/screens/nutritional_window_icon_health.png"));
-		this.blit(ms, this.leftPos + 11, this.topPos + 173, 0, 0, 16, 16, 16, 16);
+		this.blit(ms, this.leftPos + 9, this.topPos + 196, 0, 0, 16, 16, 16, 16);
+
+		RenderSystem.setShaderTexture(0, new ResourceLocation("ebr:textures/screens/nutritional_window_icon_pain.png"));
+		this.blit(ms, this.leftPos + 9, this.topPos + 174, 0, 0, 16, 16, 16, 16);
 
 		RenderSystem.disableBlend();
 	}
@@ -112,28 +118,31 @@ public class NutritionalWindowScreen extends AbstractContainerScreen<Nutritional
 	protected void renderLabels(PoseStack poseStack, int mouseX, int mouseY) {
 		this.font.draw(poseStack,
 
-				NurtitionalWindowReturnWaterProcedure.execute(entity), 37, 32, -12829636);
+				NurtitionalWindowReturnWaterProcedure.execute(entity), 32, 21, -1);
 		this.font.draw(poseStack,
 
-				NutritionalWindowReturnFoodProcedure.execute(entity), 38, 56, -12829636);
+				NutritionalWindowReturnFoodProcedure.execute(entity), 32, 48, -1);
 		this.font.draw(poseStack,
 
-				NutritionalWindowReturnMentalProcedure.execute(entity), 37, 81, -12829636);
+				NutritionalWindowReturnMentalProcedure.execute(entity), 32, 75, -1);
 		this.font.draw(poseStack,
 
-				NutritionalWindowReturnToxicProcedure.execute(entity), 37, 106, -12829636);
+				NutritionalWindowReturnToxicProcedure.execute(entity), 32, 102, -1);
 		this.font.draw(poseStack,
 
-				NutritionalWindowReturnTemperatureProcedure.execute(entity), 37, 128, -12829636);
+				NutritionalWindowReturnTemperatureProcedure.execute(entity), 32, 129, -1);
 		this.font.draw(poseStack,
 
-				NutritionalWindowReturnVitamineProcedure.execute(entity), 37, 153, -12829636);
+				NutritionalWindowReturnVitamineProcedure.execute(entity), 32, 156, -1);
 		this.font.draw(poseStack,
 
-				NutritionalWindowReturnHealthProcedure.execute(entity), 36, 175, -12829636);
+				NutritionalWindowReturnHealthProcedure.execute(entity), 32, 201, -1);
 		this.font.draw(poseStack,
 
-				NutritionalWindowReturnSickProcedure.execute(entity), 7, 7, -12829636);
+				NutritionalWindowReturnSickProcedure.execute(entity), 9, 3, -1);
+		this.font.draw(poseStack,
+
+				NurtitionalWindowReturnPainProcedure.execute(entity), 32, 178, -1);
 	}
 
 	@Override

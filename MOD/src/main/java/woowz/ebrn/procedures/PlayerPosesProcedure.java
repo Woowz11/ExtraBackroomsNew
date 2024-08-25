@@ -25,6 +25,15 @@ public class PlayerPosesProcedure {
 		}.checkGamemode(entity))) {
 			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).pose_lay) {
 				entity.setPose(Pose.SWIMMING);
+				if ((entity.getDeltaMovement()).y() > 0.1) {
+					{
+						boolean _setval = false;
+						entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.pose_lay = _setval;
+							capability.syncPlayerVariables(entity);
+						});
+					}
+				}
 			}
 		}
 	}

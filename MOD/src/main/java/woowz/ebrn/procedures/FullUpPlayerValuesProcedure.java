@@ -57,6 +57,17 @@ public class FullUpPlayerValuesProcedure {
 						if (entityiterator instanceof LivingEntity _entity)
 							_entity.removeEffect(EbrModMobEffects.BLEEDING.get());
 					}
+					if (entityiterator instanceof LivingEntity _livEnt5 && _livEnt5.hasEffect(EbrModMobEffects.BROKEN_LEG.get())) {
+						if (entityiterator instanceof LivingEntity _entity)
+							_entity.removeEffect(EbrModMobEffects.BROKEN_LEG.get());
+					}
+					{
+						boolean _setval = false;
+						entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.broken_leg = _setval;
+							capability.syncPlayerVariables(entity);
+						});
+					}
 					{
 						double _setval = 100;
 						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {

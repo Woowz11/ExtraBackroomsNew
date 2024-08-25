@@ -39,7 +39,7 @@ public class BlockLadder1Block extends Block implements SimpleWaterloggedBlock {
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 
 	public BlockLadder1Block() {
-		super(BlockBehaviour.Properties.of(Material.METAL).sound(SoundType.METAL).strength(-1, 3600000).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
+		super(BlockBehaviour.Properties.of(Material.METAL).sound(SoundType.ANVIL).strength(-1, 3600000).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(WATERLOGGED, false));
 	}
 
@@ -66,10 +66,10 @@ public class BlockLadder1Block extends Block implements SimpleWaterloggedBlock {
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return switch (state.getValue(FACING)) {
-			default -> box(0, 0, 4.8, 16, 16, 5);
-			case NORTH -> box(0, 0, 11, 16, 16, 11.2);
-			case EAST -> box(4.8, 0, 0, 5, 16, 16);
-			case WEST -> box(11, 0, 0, 11.2, 16, 16);
+			default -> box(0, 0, 5.5, 16, 16, 6);
+			case NORTH -> box(0, 0, 10, 16, 16, 10.5);
+			case EAST -> box(5.5, 0, 0, 6, 16, 16);
+			case WEST -> box(10, 0, 0, 10.5, 16, 16);
 		};
 	}
 

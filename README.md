@@ -2,8 +2,12 @@
 
 Создатель мода - Woowz11
 
-Организатор - Brigadir (под вопросом)
+Организатор - Brigadir
 
-Главные тестеры и помощники - 32141ツ, your local russian
+Помощники организатора - Lisstons
 
-Discord: [Link](https://discord.gg/GjWpq4qSnN)
+Помощники создателя мода, главные строители - 32141ツ, Your local russian
+
+Discord проекта: [Link](https://discord.gg/GjWpq4qSnN)
+
+Лицензия: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ru)

@@ -1,0 +1,232 @@
+{
+  "_fv": 57,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 250,
+    "height": 200,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_okno_dieistvii",
+          "text": {
+            "fixedValue": "Окно действий"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 173,
+          "y": 22
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_svistnut",
+          "text": "Свистнуть",
+          "isUndecorated": false,
+          "width": 72,
+          "height": 20,
+          "x": 96,
+          "y": 58
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_vyzvat_rvotu",
+          "text": "Вызвать рвоту",
+          "isUndecorated": false,
+          "width": 93,
+          "height": 20,
+          "x": 96,
+          "y": 193
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_siest",
+          "text": "Сесть",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "PressSitKey"
+          },
+          "width": 51,
+          "height": 20,
+          "x": 155,
+          "y": 35
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_liech",
+          "text": "Лечь",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "PressLayKey"
+          },
+          "width": 46,
+          "height": 20,
+          "x": 209,
+          "y": 35
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_mieditsirovat",
+          "text": "Медитировать",
+          "isUndecorated": false,
+          "width": 88,
+          "height": 20,
+          "x": 96,
+          "y": 148
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_kriknut",
+          "text": "Крикнуть",
+          "isUndecorated": false,
+          "width": 67,
+          "height": 20,
+          "x": 173,
+          "y": 58
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_pomolitsia",
+          "text": "Помолиться",
+          "isUndecorated": false,
+          "width": 77,
+          "height": 20,
+          "x": 96,
+          "y": 170
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_vstat",
+          "text": "Встать",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "StandUp"
+          },
+          "width": 56,
+          "height": 20,
+          "x": 96,
+          "y": 35
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ia_nie_moghu_eto_sdielat",
+          "text": {
+            "fixedValue": "Я не могу это сделать"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 195,
+          "y": 197
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_u_mienia_otdyshka",
+          "text": {
+            "fixedValue": "У меня отдышка"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 245,
+          "y": 62
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ia_nie_khochu_eto_dielat",
+          "text": {
+            "fixedValue": "Я не хочу это делать"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 182,
+          "y": 175
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ia_nie_khochu_eto_dielat1",
+          "text": {
+            "fixedValue": "Я не хочу это делать"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 191,
+          "y": 152
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_kraftit",
+          "text": "Крафтить",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "OpenCraftingWindowProcedure"
+          },
+          "width": 67,
+          "height": 20,
+          "x": 128,
+          "y": 103
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_sostoianiie",
+          "text": "Состояние",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "OpenNutritionalWindowProcedure"
+          },
+          "width": 72,
+          "height": 20,
+          "x": 218,
+          "y": 103
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 9,
+      "sy": 9,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": true
+    }
+  }
+}

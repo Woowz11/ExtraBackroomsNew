@@ -107,6 +107,9 @@ public class EbrModVariables {
 				clone.DarkTimer = original.DarkTimer;
 				clone.PillsEaten = original.PillsEaten;
 				clone.pose_lay = original.pose_lay;
+				clone.pose_sit = original.pose_sit;
+				clone.broken_leg = original.broken_leg;
+				clone.pain_level = original.pain_level;
 			}
 		}
 
@@ -340,6 +343,9 @@ public class EbrModVariables {
 		public boolean PlayerDied = false;
 		public double PillsEaten = 0;
 		public boolean pose_lay = false;
+		public boolean pose_sit = false;
+		public boolean broken_leg = false;
+		public double pain_level = 0;
 
 		public void syncPlayerVariables(Entity entity) {
 			if (entity instanceof ServerPlayer serverPlayer)
@@ -383,6 +389,9 @@ public class EbrModVariables {
 			nbt.putBoolean("PlayerDied", PlayerDied);
 			nbt.putDouble("PillsEaten", PillsEaten);
 			nbt.putBoolean("pose_lay", pose_lay);
+			nbt.putBoolean("pose_sit", pose_sit);
+			nbt.putBoolean("broken_leg", broken_leg);
+			nbt.putDouble("pain_level", pain_level);
 			return nbt;
 		}
 
@@ -420,6 +429,9 @@ public class EbrModVariables {
 			PlayerDied = nbt.getBoolean("PlayerDied");
 			PillsEaten = nbt.getDouble("PillsEaten");
 			pose_lay = nbt.getBoolean("pose_lay");
+			pose_sit = nbt.getBoolean("pose_sit");
+			broken_leg = nbt.getBoolean("broken_leg");
+			pain_level = nbt.getDouble("pain_level");
 		}
 	}
 
@@ -473,6 +485,9 @@ public class EbrModVariables {
 					variables.PlayerDied = message.data.PlayerDied;
 					variables.PillsEaten = message.data.PillsEaten;
 					variables.pose_lay = message.data.pose_lay;
+					variables.pose_sit = message.data.pose_sit;
+					variables.broken_leg = message.data.broken_leg;
+					variables.pain_level = message.data.pain_level;
 				}
 			});
 			context.setPacketHandled(true);

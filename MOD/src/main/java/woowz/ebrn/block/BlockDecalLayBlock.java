@@ -46,6 +46,7 @@ public class BlockDecalLayBlock extends Block implements SimpleWaterloggedBlock 
 	@Override
 	public void appendHoverText(ItemStack itemstack, BlockGetter world, List<Component> list, TooltipFlag flag) {
 		super.appendHoverText(itemstack, world, list, flag);
+		list.add(Component.literal("\u00A77\u041D\u0435 \u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0440\u044F\u0434\u043E\u043C \u0441 \u0434\u0440\u0443\u0433\u043E\u0439 \u0434\u0435\u043A\u0430\u043B\u044C\u044E!"));
 	}
 
 	@Override

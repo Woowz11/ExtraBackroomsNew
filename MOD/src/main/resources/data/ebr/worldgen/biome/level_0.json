@@ -14,7 +14,7 @@
       "options": {
         "type": "ebr:dust"
       },
-      "probability": 0.001
+      "probability": 0.01
     },
     "foliage_color": 10387789,
     "grass_color": 9470285,

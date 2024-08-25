@@ -26,6 +26,10 @@ void main()
         color = vec3(random(2),random(3),random(4));
     }
 	
+	if(r==210&&g==224&&b==205){
+        color = vec3(random(3),0,0);
+    }
+	
 	if(r==209&&g==225&&b==209){
         color = vec3(1,1,1);
     }

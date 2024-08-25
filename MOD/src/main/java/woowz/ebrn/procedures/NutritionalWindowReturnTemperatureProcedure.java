@@ -29,7 +29,7 @@ public class NutritionalWindowReturnTemperatureProcedure {
 			result = ": \u041E\u0447\u0435\u043D\u044C \u0436\u0430\u0440\u043A\u043E \u0442\u0443\u0442!";
 		}
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).temperature >= 60) {
-			result = ": \u041A\u0430\u043A \u0432 \u0431\u0430\u043D\u0435!!";
+			result = ": \u041A\u0430\u043A \u0432 \u0441\u0430\u0443\u043D\u0435!!";
 		}
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).temperature >= 100) {
 			result = ": \u041C\u041D\u0415 \u041A\u041E\u0416\u0423 \u041E\u0411\u0416\u0418\u0413\u0410\u0415\u0422!!!";

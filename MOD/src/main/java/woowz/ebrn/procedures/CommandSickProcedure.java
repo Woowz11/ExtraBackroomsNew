@@ -1,9 +1,12 @@
 package woowz.ebrn.procedures;
 
 import woowz.ebrn.network.EbrModVariables;
+import woowz.ebrn.init.EbrModMobEffects;
 
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.network.chat.Component;
 import net.minecraft.commands.arguments.EntityArgument;
 import net.minecraft.commands.CommandSourceStack;
@@ -68,6 +71,8 @@ public class CommandSickProcedure {
 							if (entity instanceof Player _player && !_player.level.isClientSide())
 								_player.displayClientMessage(Component.literal(("\u00A7a\u0422\u0435\u043F\u0435\u0440\u044C \u0443 \u0438\u0433\u0440\u043E\u043A\u0430 [\u00A72" + entityiterator.getDisplayName().getString()
 										+ "\u00A7a] \u043D\u0435\u0442 \u0431\u043B\u0438\u0437\u043E\u0440\u0443\u043A\u043E\u0441\u0442\u0438!")), false);
+							if (entity instanceof LivingEntity _entity)
+								_entity.removeEffect(EbrModMobEffects.BLURRED_EYES.get());
 						}
 					}
 				} catch (CommandSyntaxException e) {
@@ -123,6 +128,8 @@ public class CommandSickProcedure {
 							if (entity instanceof Player _player && !_player.level.isClientSide())
 								_player.displayClientMessage(Component.literal(("\u00A7a\u0422\u0435\u043F\u0435\u0440\u044C \u0443 \u0438\u0433\u0440\u043E\u043A\u0430 [\u00A72" + entityiterator.getDisplayName().getString()
 										+ "\u00A7a] \u043D\u0435\u0442 \u043B\u0438\u0448\u043D\u0435\u0433\u043E \u0432\u0435\u0441\u0430!")), false);
+							if (entity instanceof LivingEntity _entity)
+								_entity.removeEffect(MobEffects.MOVEMENT_SLOWDOWN);
 						}
 					}
 				} catch (CommandSyntaxException e) {

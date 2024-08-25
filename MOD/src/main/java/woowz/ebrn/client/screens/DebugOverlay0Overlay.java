@@ -4,6 +4,7 @@ package woowz.ebrn.client.screens;
 import woowz.ebrn.procedures.ShowDebugOverlay0Procedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayWaterProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayVitaminecProcedure;
+import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayTruePainProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayTemperatureProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlaySurvivalProcedure;
 import woowz.ebrn.procedures.ReturnPlayerValueDebugOverlayPressShiftProcedure;
@@ -76,6 +77,9 @@ public class DebugOverlay0Overlay {
 			Minecraft.getInstance().font.draw(event.getPoseStack(),
 
 					ReturnPlayerValueDebugOverlayOxygenProcedure.execute(entity), 15, 179, -3355444);
+			Minecraft.getInstance().font.draw(event.getPoseStack(),
+
+					ReturnPlayerValueDebugOverlayTruePainProcedure.execute(entity), 15, 197, -3355444);
 			if (ReturnPlayerProcedure.execute(entity) instanceof LivingEntity livingEntity) {
 				InventoryScreen.renderEntityInInventoryFollowsAngle(event.getPoseStack(), w - 33, 82, 30, 0.75f, 0, livingEntity);
 			}

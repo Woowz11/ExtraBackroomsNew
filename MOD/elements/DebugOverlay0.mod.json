@@ -187,6 +187,23 @@
           "x": 15,
           "y": 179
         }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_pain",
+          "text": {
+            "fixedValue": "pain",
+            "name": "ReturnPlayerValueDebugOverlayTruePain"
+          },
+          "color": {
+            "value": -3355444,
+            "falpha": 0.0
+          },
+          "anchorPoint": "TOP_LEFT",
+          "x": 15,
+          "y": 197
+        }
       }
     ],
     "baseTexture": "",

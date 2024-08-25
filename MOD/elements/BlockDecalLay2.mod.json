@@ -35,7 +35,9 @@
     ],
     "name": "Декаль (маленькая лужа)",
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "§7Не ставить рядом с другой декалью!"
+      ]
     },
     "hardness": 1.0,
     "resistance": 10.0,

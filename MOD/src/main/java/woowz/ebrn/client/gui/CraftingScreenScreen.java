@@ -73,7 +73,7 @@ public class CraftingScreenScreen extends AbstractContainerScreen<CraftingScreen
 
 	@Override
 	protected void renderLabels(PoseStack poseStack, int mouseX, int mouseY) {
-		this.font.draw(poseStack, Component.translatable("gui.ebr.crafting_screen.label_crafting_result"), 60, 7, -12829636);
+		this.font.draw(poseStack, Component.translatable("gui.ebr.crafting_screen.label_crafting_result"), 15, 7, -1);
 	}
 
 	@Override

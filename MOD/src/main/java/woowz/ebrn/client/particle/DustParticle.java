@@ -1,9 +1,12 @@
 
 package woowz.ebrn.client.particle;
 
+import woowz.ebrn.procedures.ShowBloodParticleProcedure;
+
 import net.minecraftforge.api.distmarker.OnlyIn;
 import net.minecraftforge.api.distmarker.Dist;
 
+import net.minecraft.world.level.Level;
 import net.minecraft.core.particles.SimpleParticleType;
 import net.minecraft.client.particle.TextureSheetParticle;
 import net.minecraft.client.particle.SpriteSet;
@@ -54,5 +57,8 @@ public class DustParticle extends TextureSheetParticle {
 	@Override
 	public void tick() {
 		super.tick();
+		Level world = this.level;
+		if (ShowBloodParticleProcedure.execute(world, x, y, z))
+			this.remove();
 	}
 }

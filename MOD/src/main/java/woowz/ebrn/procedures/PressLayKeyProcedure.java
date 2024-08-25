@@ -22,6 +22,15 @@ public class PressLayKeyProcedure {
 				return false;
 			}
 		}.checkGamemode(entity))) {
+			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).pose_sit) {
+				{
+					boolean _setval = false;
+					entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.pose_sit = _setval;
+						capability.syncPlayerVariables(entity);
+					});
+				}
+			}
 			{
 				boolean _setval = !(entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).pose_lay;
 				entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {

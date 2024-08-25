@@ -7,6 +7,7 @@
 §fyou're here
 §f§kaaaaaaaaaaaaaaaaaaaaaaa
 §4§kaaaaaaaaaaaaaaaaaaaaaaa
+§1§kaaaaaaaaaaaaaaaaaaaaaaa
 §fPress '§e§nRESTART§r§f' to start again.
 §6love you
 §1????? ???
@@ -77,3 +78,4 @@
 §8🄽🄾 🅃🄷🄴🅁🄴
 §1i̷ h̷e̷a̷r̷ y̷o̷u̷
 §b🅣🅨🅟🅘🅒🅐🅛 ❜🅦🅔🅘🅡🅓🅒🅞🅡🅔❜ 🅦🅞🅡🅓🅢
+§1██-█-██████-███

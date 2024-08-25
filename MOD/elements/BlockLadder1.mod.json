@@ -26,10 +26,10 @@
       {
         "mx": 0.0,
         "my": 0.0,
-        "mz": 11.0,
+        "mz": 10.0,
         "Mx": 16.0,
         "My": 16.0,
-        "Mz": 11.2,
+        "Mz": 10.5,
         "subtract": false
       }
     ],
@@ -81,7 +81,7 @@
     "isNotColidable": false,
     "isCustomSoundType": false,
     "soundOnStep": {
-      "value": "METAL"
+      "value": "ANVIL"
     },
     "breakSound": {
       "value": ""

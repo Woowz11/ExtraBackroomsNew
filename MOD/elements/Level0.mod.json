@@ -41,7 +41,7 @@
     "particleToSpawn": {
       "value": "CUSTOM:Dust"
     },
-    "particlesProbability": 0.1,
+    "particlesProbability": 1.0,
     "rainingPossibility": 0.5,
     "temperature": 0.5,
     "spawnBiome": false,

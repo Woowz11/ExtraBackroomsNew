@@ -77,19 +77,19 @@ public class CraftingScreenMenu extends AbstractContainerMenu implements Supplie
 					});
 			}
 		}
-		this.customSlots.put(0, this.addSlot(new SlotItemHandler(internal, 0, 25, 53) {
+		this.customSlots.put(0, this.addSlot(new SlotItemHandler(internal, 0, 16, 49) {
 			private final int slot = 0;
 		}));
-		this.customSlots.put(1, this.addSlot(new SlotItemHandler(internal, 1, 25, 35) {
+		this.customSlots.put(1, this.addSlot(new SlotItemHandler(internal, 1, 16, 31) {
 			private final int slot = 1;
 		}));
-		this.customSlots.put(2, this.addSlot(new SlotItemHandler(internal, 2, 43, 53) {
+		this.customSlots.put(2, this.addSlot(new SlotItemHandler(internal, 2, 34, 49) {
 			private final int slot = 2;
 		}));
-		this.customSlots.put(3, this.addSlot(new SlotItemHandler(internal, 3, 43, 35) {
+		this.customSlots.put(3, this.addSlot(new SlotItemHandler(internal, 3, 34, 31) {
 			private final int slot = 3;
 		}));
-		this.customSlots.put(4, this.addSlot(new SlotItemHandler(internal, 4, 79, 44) {
+		this.customSlots.put(4, this.addSlot(new SlotItemHandler(internal, 4, 70, 40) {
 			private final int slot = 4;
 		}));
 		for (int si = 0; si < 3; ++si)

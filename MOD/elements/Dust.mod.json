@@ -16,6 +16,9 @@
     "angularAcceleration": 0.0,
     "canCollide": false,
     "alwaysShow": false,
-    "renderType": "TRANSLUCENT"
+    "renderType": "TRANSLUCENT",
+    "additionalExpiryCondition": {
+      "name": "ShowBloodParticle"
+    }
   }
 }

@@ -4,9 +4,11 @@
  */
 package woowz.ebrn.init;
 
+import woowz.ebrn.network.SitMessage;
 import woowz.ebrn.network.ShiftMessage;
 import woowz.ebrn.network.OpenNutritionalWindowMessage;
 import woowz.ebrn.network.OpenCraftingWindowMessage;
+import woowz.ebrn.network.OpenActionsWindowMessage;
 import woowz.ebrn.network.LayMessage;
 import woowz.ebrn.EbrMod;
 
@@ -23,7 +25,7 @@ import net.minecraft.client.KeyMapping;
 
 @Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = {Dist.CLIENT})
 public class EbrModKeyMappings {
-	public static final KeyMapping OPEN_NUTRITIONAL_WINDOW = new KeyMapping("key.ebr.open_nutritional_window", GLFW.GLFW_KEY_N, "key.categories.gameplay") {
+	public static final KeyMapping OPEN_NUTRITIONAL_WINDOW = new KeyMapping("key.ebr.open_nutritional_window", GLFW.GLFW_KEY_N, "key.categories.ui") {
 		private boolean isDownOld = false;
 
 		@Override
@@ -54,7 +56,7 @@ public class EbrModKeyMappings {
 			isDownOld = isDown;
 		}
 	};
-	public static final KeyMapping OPEN_CRAFTING_WINDOW = new KeyMapping("key.ebr.open_crafting_window", GLFW.GLFW_KEY_R, "key.categories.gameplay") {
+	public static final KeyMapping OPEN_CRAFTING_WINDOW = new KeyMapping("key.ebr.open_crafting_window", GLFW.GLFW_KEY_R, "key.categories.ui") {
 		private boolean isDownOld = false;
 
 		@Override
@@ -80,6 +82,32 @@ public class EbrModKeyMappings {
 			isDownOld = isDown;
 		}
 	};
+	public static final KeyMapping SIT = new KeyMapping("key.ebr.sit", GLFW.GLFW_KEY_Z, "key.categories.movement") {
+		private boolean isDownOld = false;
+
+		@Override
+		public void setDown(boolean isDown) {
+			super.setDown(isDown);
+			if (isDownOld != isDown && isDown) {
+				EbrMod.PACKET_HANDLER.sendToServer(new SitMessage(0, 0));
+				SitMessage.pressAction(Minecraft.getInstance().player, 0, 0);
+			}
+			isDownOld = isDown;
+		}
+	};
+	public static final KeyMapping OPEN_ACTIONS_WINDOW = new KeyMapping("key.ebr.open_actions_window", GLFW.GLFW_KEY_X, "key.categories.ui") {
+		private boolean isDownOld = false;
+
+		@Override
+		public void setDown(boolean isDown) {
+			super.setDown(isDown);
+			if (isDownOld != isDown && isDown) {
+				EbrMod.PACKET_HANDLER.sendToServer(new OpenActionsWindowMessage(0, 0));
+				OpenActionsWindowMessage.pressAction(Minecraft.getInstance().player, 0, 0);
+			}
+			isDownOld = isDown;
+		}
+	};
 	private static long SHIFT_LASTPRESS = 0;
 
 	@SubscribeEvent
@@ -88,6 +116,8 @@ public class EbrModKeyMappings {
 		event.register(SHIFT);
 		event.register(OPEN_CRAFTING_WINDOW);
 		event.register(LAY);
+		event.register(SIT);
+		event.register(OPEN_ACTIONS_WINDOW);
 	}
 
 	@Mod.EventBusSubscriber({Dist.CLIENT})
@@ -99,6 +129,8 @@ public class EbrModKeyMappings {
 				SHIFT.consumeClick();
 				OPEN_CRAFTING_WINDOW.consumeClick();
 				LAY.consumeClick();
+				SIT.consumeClick();
+				OPEN_ACTIONS_WINDOW.consumeClick();
 			}
 		}
 	}

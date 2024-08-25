@@ -1,0 +1,8 @@
+{
+  "parent": "ebr:block/cube_all_glow",
+  "textures": {
+    "all": "ebr:block/wip",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

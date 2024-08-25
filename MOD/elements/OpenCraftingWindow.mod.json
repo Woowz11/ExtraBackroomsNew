@@ -4,7 +4,7 @@
   "definition": {
     "triggerKey": "R",
     "keyBindingName": "Открыть окно крафта",
-    "keyBindingCategoryKey": "gameplay",
+    "keyBindingCategoryKey": "ui",
     "onKeyPressed": {
       "name": "OpenCraftingWindowProcedure"
     }

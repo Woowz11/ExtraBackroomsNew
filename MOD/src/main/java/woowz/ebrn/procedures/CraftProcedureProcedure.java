@@ -16,6 +16,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.network.chat.Component;
 import net.minecraft.core.BlockPos;
 
 import java.util.function.Supplier;
@@ -125,5 +126,7 @@ public class CraftProcedureProcedure {
 				}
 			}
 		}
+		if (!world.isClientSide() && world.getServer() != null)
+			world.getServer().getPlayerList().broadcastSystemMessage(Component.literal((world.isClientSide() ? "CLIENT" : "SERVER")), false);
 	}
 }

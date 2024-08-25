@@ -42,6 +42,10 @@ public class SetPlayerValueFWMVIProcedure {
 			found = true;
 			type = "i";
 		}
+		if (("pain").equals((StringArgumentType.getString(arguments, "type")).toLowerCase()) || ("p").equals((StringArgumentType.getString(arguments, "type")).toLowerCase())) {
+			found = true;
+			type = "p";
+		}
 		if (found) {
 			try {
 				for (Entity entityiterator : EntityArgument.getEntities(arguments, "plr")) {
@@ -93,7 +97,7 @@ public class SetPlayerValueFWMVIProcedure {
 								capability.syncPlayerVariables(entityiterator);
 							});
 						}
-					} else {
+					} else if (("i").equals(type)) {
 						if (entity instanceof Player _player && !_player.level.isClientSide())
 							_player.displayClientMessage(Component.literal(("\u00A7a\u0418\u0433\u0440\u043E\u043A\u0443 [\u00A72" + entityiterator.getDisplayName().getString()
 									+ "\u00A7a] \u043F\u0435\u0440\u0435\u043C\u0435\u043D\u043D\u0430\u044F [\u00A72\u0422\u043E\u043A\u0441\u0438\u043D\u044B\u00A7a] \u043F\u043E\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0430 \u043D\u0430 [\u00A72"
@@ -102,6 +106,18 @@ public class SetPlayerValueFWMVIProcedure {
 							double _setval = DoubleArgumentType.getDouble(arguments, "value");
 							entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
 								capability.intoxication = _setval;
+								capability.syncPlayerVariables(entityiterator);
+							});
+						}
+					} else {
+						if (entity instanceof Player _player && !_player.level.isClientSide())
+							_player.displayClientMessage(Component.literal(("\u00A7a\u0418\u0433\u0440\u043E\u043A\u0443 [\u00A72" + entityiterator.getDisplayName().getString()
+									+ "\u00A7a] \u043F\u0435\u0440\u0435\u043C\u0435\u043D\u043D\u0430\u044F [\u00A72\u0411\u043E\u043B\u044C\u00A7a] \u043F\u043E\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0430 \u043D\u0430 [\u00A72"
+									+ DoubleArgumentType.getDouble(arguments, "value") + "\u00A7a]!")), false);
+						{
+							double _setval = DoubleArgumentType.getDouble(arguments, "value");
+							entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+								capability.pain_level = _setval;
 								capability.syncPlayerVariables(entityiterator);
 							});
 						}

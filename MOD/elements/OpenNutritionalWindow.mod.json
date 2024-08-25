@@ -4,7 +4,7 @@
   "definition": {
     "triggerKey": "N",
     "keyBindingName": "Открыть окно потребностей",
-    "keyBindingCategoryKey": "gameplay",
+    "keyBindingCategoryKey": "ui",
     "onKeyPressed": {
       "name": "OpenNutritionalWindowProcedure"
     }

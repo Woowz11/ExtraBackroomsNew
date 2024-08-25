@@ -6,6 +6,7 @@ package woowz.ebrn.init;
 
 import woowz.ebrn.potion.ShakingMobEffect;
 import woowz.ebrn.potion.DyspneaMobEffect;
+import woowz.ebrn.potion.BrokenLegMobEffect;
 import woowz.ebrn.potion.BlurredEyesMobEffect;
 import woowz.ebrn.potion.BleedingMobEffect;
 import woowz.ebrn.EbrMod;
@@ -22,4 +23,5 @@ public class EbrModMobEffects {
 	public static final RegistryObject<MobEffect> BLEEDING = REGISTRY.register("bleeding", () -> new BleedingMobEffect());
 	public static final RegistryObject<MobEffect> SHAKING = REGISTRY.register("shaking", () -> new ShakingMobEffect());
 	public static final RegistryObject<MobEffect> DYSPNEA = REGISTRY.register("dyspnea", () -> new DyspneaMobEffect());
+	public static final RegistryObject<MobEffect> BROKEN_LEG = REGISTRY.register("broken_leg", () -> new BrokenLegMobEffect());
 }

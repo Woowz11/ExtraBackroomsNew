@@ -13,7 +13,6 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.util.Mth;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.network.chat.Component;
-import net.minecraft.core.BlockPos;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.CommandSource;
 
@@ -25,12 +24,12 @@ public class PlayerNutritionalProcedure {
 		double water_trata = 0;
 		double vitaminec_trata = 0;
 		if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).sick_fat) {
-			food_trata = entity.isSprinting() ? 0.006 : 0.001;
-		} else {
 			food_trata = entity.isSprinting() ? 0.004 : 0.001;
+		} else {
+			food_trata = entity.isSprinting() ? 0.002 : 0.0005;
 		}
 		water_trata = entity.isSprinting() ? 0.004 : 0.001;
-		vitaminec_trata = world.canSeeSkyFromBelowWater(BlockPos.containing(x, y + 1, z)) ? -0.001 : 0.001;
+		vitaminec_trata = 0.0005;
 		{
 			double _setval = (entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).food - food_trata <= 0
 					? 0
@@ -84,11 +83,11 @@ public class PlayerNutritionalProcedure {
 					capability.syncPlayerVariables(entity);
 				});
 			}
-			if (!(entity instanceof LivingEntity _livEnt4 && _livEnt4.hasEffect(MobEffects.CONFUSION))) {
+			if (!(entity instanceof LivingEntity _livEnt3 && _livEnt3.hasEffect(MobEffects.CONFUSION))) {
 				if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 					_entity.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 200, 2, false, false));
 			}
-			if (!(entity instanceof LivingEntity _livEnt6 && _livEnt6.hasEffect(MobEffects.MOVEMENT_SLOWDOWN))) {
+			if (!(entity instanceof LivingEntity _livEnt5 && _livEnt5.hasEffect(MobEffects.MOVEMENT_SLOWDOWN))) {
 				if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 					_entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 1, false, false));
 			}
@@ -111,11 +110,11 @@ public class PlayerNutritionalProcedure {
 					capability.syncPlayerVariables(entity);
 				});
 			}
-			if (!(entity instanceof LivingEntity _livEnt10 && _livEnt10.hasEffect(MobEffects.CONFUSION))) {
+			if (!(entity instanceof LivingEntity _livEnt9 && _livEnt9.hasEffect(MobEffects.CONFUSION))) {
 				if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 					_entity.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 200, 2, false, false));
 			}
-			if (!(entity instanceof LivingEntity _livEnt12 && _livEnt12.hasEffect(MobEffects.MOVEMENT_SLOWDOWN))) {
+			if (!(entity instanceof LivingEntity _livEnt11 && _livEnt11.hasEffect(MobEffects.MOVEMENT_SLOWDOWN))) {
 				if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 					_entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 600, 1, false, false));
 			}

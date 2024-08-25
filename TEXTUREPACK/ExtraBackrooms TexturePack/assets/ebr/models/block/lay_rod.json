@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/model_rod",
+  "ambientocclusion": false,
+  "textures": {
+    "all": "ebr:block/metalrod",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/metalrod"
+  },
+  "render_type": "translucent"
+}
