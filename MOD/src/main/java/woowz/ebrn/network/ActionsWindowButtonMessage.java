@@ -72,7 +72,7 @@ public class ActionsWindowButtonMessage {
 		}
 		if (buttonID == 3) {
 
-			PressLayKeyProcedure.execute(entity);
+			PressLayKeyProcedure.execute(world, x, y, z, entity);
 		}
 		if (buttonID == 7) {
 

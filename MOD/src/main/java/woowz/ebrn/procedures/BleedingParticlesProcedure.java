@@ -27,7 +27,7 @@ public class BleedingParticlesProcedure {
 							if (world instanceof ServerLevel _level)
 								_level.getServer().getCommands().performPrefixedCommand(
 										new CommandSourceStack(CommandSource.NULL,
-												new Vec3((entity.getX() + Mth.nextDouble(RandomSource.create(), -0.1, 0.1)), (entity.getY() + 1 + Mth.nextDouble(RandomSource.create(), -0.25, 0.25)),
+												new Vec3((entity.getX() + Mth.nextDouble(RandomSource.create(), -0.1, 0.1)), (entity.getY() + (entity.isVisuallySwimming() ? 0.25 : 1) + Mth.nextDouble(RandomSource.create(), -0.25, 0.25)),
 														(entity.getZ() + Mth.nextDouble(RandomSource.create(), -0.1, 0.1))),
 												Vec2.ZERO, _level, 4, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
 										"particle ebr:blood ~ ~ ~ 0 0 0 0.025 1");

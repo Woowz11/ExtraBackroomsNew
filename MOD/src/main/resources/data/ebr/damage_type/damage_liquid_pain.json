@@ -1,0 +1,6 @@
+{
+  "exhaustion": 0.1,
+  "message_id": "damage_liquid_pain",
+  "scaling": "never",
+  "effects": "burning"
+}

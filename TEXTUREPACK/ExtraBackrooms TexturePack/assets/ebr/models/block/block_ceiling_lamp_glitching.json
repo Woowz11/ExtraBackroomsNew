@@ -1,5 +1,5 @@
 {
-  "parent": "ebr:custom/blockshape_lamp",
+  "parent": "ebr:custom/blockshape_lamp_glow",
   "textures": {
     "all": "ebr:block/ceiling_lamp",
     "particle": "ebr:block/invisible",

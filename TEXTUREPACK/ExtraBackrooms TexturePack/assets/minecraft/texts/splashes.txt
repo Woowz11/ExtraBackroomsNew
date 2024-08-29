@@ -24,7 +24,7 @@
 §0WEIRDCORE
 §6WOODROOMS
 §fFRONTROOMS
-§5SUB§dROOMS
+§1SUB§dROOMS
 §6F§2U§6N§2L§6E§2V§6E§2L
 §0DEATH
 §4No stop!
@@ -75,7 +75,5 @@
 §0█████████████
 §dははは日本語
 §e█§9 ◗§c 🅺 §e▬ §d▚§a▚▘ §c█§9▬§a█ ▞§9▚ §d▜§e▛ §a▬ ❰ §d█§e█ §9🆁 §a█§c☰
-§8🄽🄾 🅃🄷🄴🅁🄴
 §1i̷ h̷e̷a̷r̷ y̷o̷u̷
-§b🅣🅨🅟🅘🅒🅐🅛 ❜🅦🅔🅘🅡🅓🅒🅞🅡🅔❜ 🅦🅞🅡🅓🅢
 §1██-█-██████-███

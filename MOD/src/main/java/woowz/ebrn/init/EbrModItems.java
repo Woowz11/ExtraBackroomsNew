@@ -130,13 +130,19 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_SLAB_VERTICAL = block(EbrModBlocks.BLOCK_PLACEHOLDER_SLAB_VERTICAL);
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_SLAB_VERTICAL_SLIM = block(EbrModBlocks.BLOCK_PLACEHOLDER_SLAB_VERTICAL_SLIM);
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_WALL_TOP_HALF = block(EbrModBlocks.BLOCK_PLACEHOLDER_WALL_TOP_HALF);
-	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_SOCKET = block(EbrModBlocks.BLOCK_PLACEHOLDER_SOCKET);
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PANEL = block(EbrModBlocks.BLOCK_PLACEHOLDER_PANEL);
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_WALL_BOTTOM_HALF = block(EbrModBlocks.BLOCK_PLACEHOLDER_WALL_BOTTOM_HALF);
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_WOOD_WALL = block(EbrModBlocks.BLOCK_PLACEHOLDER_WOOD_WALL);
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_STAIRS_SMART = block(EbrModBlocks.BLOCK_PLACEHOLDER_STAIRS_SMART);
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_SHORT_SLAB = block(EbrModBlocks.BLOCK_PLACEHOLDER_SHORT_SLAB);
 	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_TALL_SLAB = block(EbrModBlocks.BLOCK_PLACEHOLDER_TALL_SLAB);
+	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM);
+	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_2_BACK = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_2_BACK);
+	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_2_FRONT = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_2_FRONT);
+	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_4_BACK = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_4_BACK);
+	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_4_BACK_FRONT = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_4_BACK_FRONT);
+	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_4_FRONT_BACK = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_4_FRONT_BACK);
+	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_4_FRONT = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_4_FRONT);
 	public static final RegistryObject<Item> BLOCK_WHITE = block(EbrModBlocks.BLOCK_WHITE);
 	public static final RegistryObject<Item> BLOCK_BLACK = block(EbrModBlocks.BLOCK_BLACK);
 	public static final RegistryObject<Item> BLOCK_NOISE = block(EbrModBlocks.BLOCK_NOISE);
@@ -216,6 +222,11 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_CONCRETE_1_SLAB_VERTICAL = block(EbrModBlocks.BLOCK_CONCRETE_1_SLAB_VERTICAL);
 	public static final RegistryObject<Item> BLOCK_CONCRETE_1_WALL_TOP_HALF = block(EbrModBlocks.BLOCK_CONCRETE_1_WALL_TOP_HALF);
 	public static final RegistryObject<Item> BLOCK_CONCRETE_1_STAIRS_VERTICAL = block(EbrModBlocks.BLOCK_CONCRETE_1_STAIRS_VERTICAL);
+	public static final RegistryObject<Item> BLOCK_CONCRETE_1_PRISM = block(EbrModBlocks.BLOCK_CONCRETE_1_PRISM);
+	public static final RegistryObject<Item> BLOCK_CONCRETE_1_PRISM_4_BACK = block(EbrModBlocks.BLOCK_CONCRETE_1_PRISM_4_BACK);
+	public static final RegistryObject<Item> BLOCK_CONCRETE_1_PRISM_4_FRONT_BACK = block(EbrModBlocks.BLOCK_CONCRETE_1_PRISM_4_FRONT_BACK);
+	public static final RegistryObject<Item> BLOCK_CONCRETE_1_PRISM_4_BACK_FRONT = block(EbrModBlocks.BLOCK_CONCRETE_1_PRISM_4_BACK_FRONT);
+	public static final RegistryObject<Item> BLOCK_CONCRETE_1_PRISM_4_FRONT = block(EbrModBlocks.BLOCK_CONCRETE_1_PRISM_4_FRONT);
 	public static final RegistryObject<Item> BLOCK_CONCRETE_7 = block(EbrModBlocks.BLOCK_CONCRETE_7);
 	public static final RegistryObject<Item> BLOCK_CONCRETE_7_STAIRS = block(EbrModBlocks.BLOCK_CONCRETE_7_STAIRS);
 	public static final RegistryObject<Item> BLOCK_CONCRETE_7_SLAB = block(EbrModBlocks.BLOCK_CONCRETE_7_SLAB);
@@ -249,6 +260,10 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_CONCRETE_13_SLAB = block(EbrModBlocks.BLOCK_CONCRETE_13_SLAB);
 	public static final RegistryObject<Item> BLOCK_ASPHALT = block(EbrModBlocks.BLOCK_ASPHALT);
 	public static final RegistryObject<Item> BLOCK_ASPHALT_SLAB = block(EbrModBlocks.BLOCK_ASPHALT_SLAB);
+	public static final RegistryObject<Item> BLOCK_ASPHALT_PRISM_4_BACK = block(EbrModBlocks.BLOCK_ASPHALT_PRISM_4_BACK);
+	public static final RegistryObject<Item> BLOCK_ASPHALT_PRISM_4_BACK_FRONT = block(EbrModBlocks.BLOCK_ASPHALT_PRISM_4_BACK_FRONT);
+	public static final RegistryObject<Item> BLOCK_ASPHALT_PRISM_4_FRONT_BACK = block(EbrModBlocks.BLOCK_ASPHALT_PRISM_4_FRONT_BACK);
+	public static final RegistryObject<Item> BLOCK_ASPHALT_PRISM_4_FRONT = block(EbrModBlocks.BLOCK_ASPHALT_PRISM_4_FRONT);
 	public static final RegistryObject<Item> BLOCK_ASPHALT_MARKUP = block(EbrModBlocks.BLOCK_ASPHALT_MARKUP);
 	public static final RegistryObject<Item> BLOCK_ASPHALT_MARKUP_CORNER = block(EbrModBlocks.BLOCK_ASPHALT_MARKUP_CORNER);
 	public static final RegistryObject<Item> BLOCK_ASPHALT_MARKUP_HANDICAPPED = block(EbrModBlocks.BLOCK_ASPHALT_MARKUP_HANDICAPPED);
@@ -268,7 +283,6 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_SLAB_VERTICAL_SLIM = block(EbrModBlocks.BLOCK_WALLPAPER_SLAB_VERTICAL_SLIM);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_WALL_TOP_HALF = block(EbrModBlocks.BLOCK_WALLPAPER_WALL_TOP_HALF);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_PANEL = block(EbrModBlocks.BLOCK_WALLPAPER_PANEL);
-	public static final RegistryObject<Item> BLOCK_WALLPAPER_SOCKET = block(EbrModBlocks.BLOCK_WALLPAPER_SOCKET);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_WALL = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_WALL);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_1 = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_1);
@@ -276,7 +290,6 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_3_SLAB_VERTICAL = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_3_SLAB_VERTICAL);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_3_SLAB_VERTICAL_SLIM = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_3_SLAB_VERTICAL_SLIM);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_2_PANEL = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_2_PANEL);
-	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_2_SOCKET = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_2_SOCKET);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_3 = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_3);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_4 = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_4);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_TOP = block(EbrModBlocks.BLOCK_WALLPAPER_TOP);
@@ -300,6 +313,7 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_BOTTOM_TILES = block(EbrModBlocks.BLOCK_WALLPAPER_BOTTOM_TILES);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_2 = block(EbrModBlocks.BLOCK_WALLPAPER_2);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_1 = block(EbrModBlocks.BLOCK_WALLPAPER_1);
+	public static final RegistryObject<Item> BLOCK_WALLPAPER_1_SLAB = block(EbrModBlocks.BLOCK_WALLPAPER_1_SLAB);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_1_SLAB_VERTICAL = block(EbrModBlocks.BLOCK_WALLPAPER_1_SLAB_VERTICAL);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_1_SLAB_VERTICAL_SLIM = block(EbrModBlocks.BLOCK_WALLPAPER_1_SLAB_VERTICAL_SLIM);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_1_BOTTOM = block(EbrModBlocks.BLOCK_WALLPAPER_1_BOTTOM);
@@ -321,7 +335,6 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_3_SLAB_VERTICAL_SLIM = block(EbrModBlocks.BLOCK_WALLPAPER_3_SLAB_VERTICAL_SLIM);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_3_WALL_TOP_HALF = block(EbrModBlocks.BLOCK_WALLPAPER_3_WALL_TOP_HALF);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_3_PANEL = block(EbrModBlocks.BLOCK_WALLPAPER_3_PANEL);
-	public static final RegistryObject<Item> BLOCK_WALLPAPER_3_SOCKET = block(EbrModBlocks.BLOCK_WALLPAPER_3_SOCKET);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_3_FRONT_CONCRETE_4 = block(EbrModBlocks.BLOCK_WALLPAPER_3_FRONT_CONCRETE_4);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_3_FRONT_TILES = block(EbrModBlocks.BLOCK_WALLPAPER_3_FRONT_TILES);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_3_FRONT_TILES_TOP = block(EbrModBlocks.BLOCK_WALLPAPER_3_FRONT_TILES_TOP);
@@ -364,7 +377,6 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_7_BOTTOM_CEILING = block(EbrModBlocks.BLOCK_WALLPAPER_7_BOTTOM_CEILING);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_7_BOTTOM_CEILING_1 = block(EbrModBlocks.BLOCK_WALLPAPER_7_BOTTOM_CEILING_1);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_7_FRONT_WALLPAPER_14 = block(EbrModBlocks.BLOCK_WALLPAPER_7_FRONT_WALLPAPER_14);
-	public static final RegistryObject<Item> BLOCK_WALLPAPER_7_SOCKET = block(EbrModBlocks.BLOCK_WALLPAPER_7_SOCKET);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_10 = block(EbrModBlocks.BLOCK_WALLPAPER_10);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_10_SLAB = block(EbrModBlocks.BLOCK_WALLPAPER_10_SLAB);
 	public static final RegistryObject<Item> BLOCK_WALLPAPER_10_STAIRS_VERTICAL = block(EbrModBlocks.BLOCK_WALLPAPER_10_STAIRS_VERTICAL);
@@ -459,6 +471,7 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_BRICKS_5_SLAB = block(EbrModBlocks.BLOCK_BRICKS_5_SLAB);
 	public static final RegistryObject<Item> BLOCK_BRICKS_6 = block(EbrModBlocks.BLOCK_BRICKS_6);
 	public static final RegistryObject<Item> BLOCK_BRICKS_6_BLUE = block(EbrModBlocks.BLOCK_BRICKS_6_BLUE);
+	public static final RegistryObject<Item> BLOCK_BRICKS_7 = block(EbrModBlocks.BLOCK_BRICKS_7);
 	public static final RegistryObject<Item> BLOCK_PILLAR = block(EbrModBlocks.BLOCK_PILLAR);
 	public static final RegistryObject<Item> BLOCK_PILLAR_WARN = block(EbrModBlocks.BLOCK_PILLAR_WARN);
 	public static final RegistryObject<Item> BLOCK_PILLAR_DETAIL = block(EbrModBlocks.BLOCK_PILLAR_DETAIL);
@@ -545,6 +558,7 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_FENCE_CENTER = block(EbrModBlocks.BLOCK_FENCE_CENTER);
 	public static final RegistryObject<Item> BLOCK_FENCE_RIGHT = block(EbrModBlocks.BLOCK_FENCE_RIGHT);
 	public static final RegistryObject<Item> BLOCK_LADDER_2 = block(EbrModBlocks.BLOCK_LADDER_2);
+	public static final RegistryObject<Item> BLOCK_SCAFFOLDING = block(EbrModBlocks.BLOCK_SCAFFOLDING);
 	public static final RegistryObject<Item> BLOCK_VENTILATION = block(EbrModBlocks.BLOCK_VENTILATION);
 	public static final RegistryObject<Item> BLOCK_VENTILATION_SLAB = block(EbrModBlocks.BLOCK_VENTILATION_SLAB);
 	public static final RegistryObject<Item> BLOCK_VENTILATION_END = block(EbrModBlocks.BLOCK_VENTILATION_END);
@@ -556,6 +570,7 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_VENTILATION_TUBE_CORNER = block(EbrModBlocks.BLOCK_VENTILATION_TUBE_CORNER);
 	public static final RegistryObject<Item> BLOCK_VENTILATION_OLD = block(EbrModBlocks.BLOCK_VENTILATION_OLD);
 	public static final RegistryObject<Item> BLOCK_VENTILATION_RUST = block(EbrModBlocks.BLOCK_VENTILATION_RUST);
+	public static final RegistryObject<Item> BLOCK_LAMP = block(EbrModBlocks.BLOCK_LAMP);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_SMALL = block(EbrModBlocks.BLOCK_WALLLAMP_SMALL);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_SMALL_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_SMALL_DISABLE);
 	public static final RegistryObject<Item> BLOCK_WALLLAMP = block(EbrModBlocks.BLOCK_WALLLAMP);
@@ -577,6 +592,7 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_WALLLAMP_FLUORESCENT_DISABLE = block(EbrModBlocks.BLOCK_WALLLAMP_FLUORESCENT_DISABLE);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_FLUORESCENT = block(EbrModBlocks.BLOCK_CEILING_LAMP_FLUORESCENT);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_FLUORESCENT_DISABLE = block(EbrModBlocks.BLOCK_CEILING_LAMP_FLUORESCENT_DISABLE);
+	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_LIGHTBULB = block(EbrModBlocks.BLOCK_CEILING_LAMP_LIGHTBULB);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_HANGING = block(EbrModBlocks.BLOCK_CEILING_LAMP_HANGING);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_HANGING_DISABLE = block(EbrModBlocks.BLOCK_CEILING_LAMP_HANGING_DISABLE);
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_CHANDELIER = block(EbrModBlocks.BLOCK_CEILING_LAMP_CHANDELIER);
@@ -645,6 +661,7 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_DECAL_LAY_2 = block(EbrModBlocks.BLOCK_DECAL_LAY_2);
 	public static final RegistryObject<Item> BLOCK_DECAL_LAY_3 = block(EbrModBlocks.BLOCK_DECAL_LAY_3);
 	public static final RegistryObject<Item> BLOCK_DECAL_LAY_4 = block(EbrModBlocks.BLOCK_DECAL_LAY_4);
+	public static final RegistryObject<Item> BLOCK_SOCKET = block(EbrModBlocks.BLOCK_SOCKET);
 	public static final RegistryObject<Item> BLOCK_SWITCHBOARD = block(EbrModBlocks.BLOCK_SWITCHBOARD);
 	public static final RegistryObject<Item> BLOCK_COMPUTER = block(EbrModBlocks.BLOCK_COMPUTER);
 	public static final RegistryObject<Item> BLOCK_COMPUTER_ON = block(EbrModBlocks.BLOCK_COMPUTER_ON);
@@ -852,24 +869,6 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_DOOR_3_OPEN = block(EbrModBlocks.BLOCK_DOOR_3_OPEN);
 	public static final RegistryObject<Item> BLOCK_DOOR_3_MIRRORED_OPEN = block(EbrModBlocks.BLOCK_DOOR_3_MIRRORED_OPEN);
 	public static final RegistryObject<Item> BLOCK_TRAPDOOR_OPEN = block(EbrModBlocks.BLOCK_TRAPDOOR_OPEN);
-	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM);
-	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_2_BACK = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_2_BACK);
-	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_2_FRONT = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_2_FRONT);
-	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_4_BACK = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_4_BACK);
-	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_4_BACK_FRONT = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_4_BACK_FRONT);
-	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_4_FRONT_BACK = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_4_FRONT_BACK);
-	public static final RegistryObject<Item> BLOCK_PLACEHOLDER_PRISM_4_FRONT = block(EbrModBlocks.BLOCK_PLACEHOLDER_PRISM_4_FRONT);
-	public static final RegistryObject<Item> BLOCK_CONCRETE_1_PRISM_4_BACK = block(EbrModBlocks.BLOCK_CONCRETE_1_PRISM_4_BACK);
-	public static final RegistryObject<Item> BLOCK_CONCRETE_1_PRISM_4_FRONT_BACK = block(EbrModBlocks.BLOCK_CONCRETE_1_PRISM_4_FRONT_BACK);
-	public static final RegistryObject<Item> BLOCK_CONCRETE_1_PRISM_4_BACK_FRONT = block(EbrModBlocks.BLOCK_CONCRETE_1_PRISM_4_BACK_FRONT);
-	public static final RegistryObject<Item> BLOCK_CONCRETE_1_PRISM_4_FRONT = block(EbrModBlocks.BLOCK_CONCRETE_1_PRISM_4_FRONT);
-	public static final RegistryObject<Item> BLOCK_ASPHALT_PRISM_4_BACK = block(EbrModBlocks.BLOCK_ASPHALT_PRISM_4_BACK);
-	public static final RegistryObject<Item> BLOCK_ASPHALT_PRISM_4_BACK_FRONT = block(EbrModBlocks.BLOCK_ASPHALT_PRISM_4_BACK_FRONT);
-	public static final RegistryObject<Item> BLOCK_ASPHALT_PRISM_4_FRONT_BACK = block(EbrModBlocks.BLOCK_ASPHALT_PRISM_4_FRONT_BACK);
-	public static final RegistryObject<Item> BLOCK_ASPHALT_PRISM_4_FRONT = block(EbrModBlocks.BLOCK_ASPHALT_PRISM_4_FRONT);
-	public static final RegistryObject<Item> BLOCK_WALLPAPER_1_SLAB = block(EbrModBlocks.BLOCK_WALLPAPER_1_SLAB);
-	public static final RegistryObject<Item> BLOCK_CONCRETE_1_PRISM = block(EbrModBlocks.BLOCK_CONCRETE_1_PRISM);
-	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_LIGHTBULB = block(EbrModBlocks.BLOCK_CEILING_LAMP_LIGHTBULB);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));

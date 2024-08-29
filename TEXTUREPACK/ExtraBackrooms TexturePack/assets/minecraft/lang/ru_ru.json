@@ -4483,7 +4483,7 @@
     "mirror.front_back": "↑ ↓",
     "mirror.left_right": "← →",
     "mirror.none": "|",
-    "mount.onboard": "Нажмите %1$s, чтобы спешиться",
+    "mount.onboard": "Я сел",
     "multiplayer.applyingPack": "Применение набора ресурсов",
     "multiplayer.disconnect.authservers_down": "Службы аутентификации отключены. Повторите попытку позже.",
     "multiplayer.disconnect.banned": "Вы заблокированы на этом сервере",

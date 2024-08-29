@@ -382,5 +382,85 @@
         "stream": false
       }
     ]
+  },
+  "player.hurt.small": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.player.hurt.small",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.small1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.small2",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.small3",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.small4",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.small5",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.small6",
+        "stream": false
+      }
+    ]
+  },
+  "player.hurt.large": {
+    "sounds": [
+      {
+        "name": "ebr:ebr.player.hurt.large",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.large1",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.large2",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.large3",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.large4",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.large5",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.large7",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.large8",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.large9",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.large10",
+        "stream": false
+      },
+      {
+        "name": "ebr:ebr.player.hurt.large11",
+        "stream": false
+      }
+    ]
   }
 }

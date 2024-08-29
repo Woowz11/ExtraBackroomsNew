@@ -1,0 +1,8 @@
+{
+  "parent": "ebr:block/cube_all_glow",
+  "textures": {
+    "all": "ebr:block/ceiling_lamp_generator",
+    "particle": "ebr:block/invisible"
+  },
+  "render_type": "solid"
+}

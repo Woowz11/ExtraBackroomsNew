@@ -33,8 +33,7 @@ void main() {
 
     vertexDistance = fog_distance(ModelViewMat, IViewRotMat * Position, FogShape);
     vertexColor = minecraft_mix_light(Light0_Direction, Light1_Direction, Normal, Color);
-	float light = clamp((float(UV2.x)/256-0.1)+(float(UV2.y)/256-0.1),0,1); vec4 oldlight = texelFetch(Sampler2, UV2 / 16, 0);
-    lightMapColor = vec4(light,light,light,1);
+    lightMapColor = minecraft_sample_lightmap_entity(Sampler2,UV2);
     overlayColor = texelFetch(Sampler1, UV1, 0);
     texCoord0 = UV0;
     normal = ProjMat * ModelViewMat * vec4(Normal, 0.0);

@@ -31,12 +31,24 @@ public class PressSitKeyProcedure {
 					});
 				}
 			}
-			{
-				boolean _setval = !(entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).pose_sit;
-				entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
-					capability.pose_sit = _setval;
-					capability.syncPlayerVariables(entity);
-				});
+			if ((entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new EbrModVariables.PlayerVariables())).pose_sit) {
+				{
+					boolean _setval = false;
+					entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+						capability.pose_sit = _setval;
+						capability.syncPlayerVariables(entity);
+					});
+				}
+			} else {
+				if (entity.isOnGround() && !entity.isInWater()) {
+					{
+						boolean _setval = true;
+						entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.pose_sit = _setval;
+							capability.syncPlayerVariables(entity);
+						});
+					}
+				}
 			}
 		}
 	}

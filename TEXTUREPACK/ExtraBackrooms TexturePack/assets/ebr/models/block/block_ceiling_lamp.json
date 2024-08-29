@@ -1,0 +1,10 @@
+{
+  "parent": "ebr:custom/blockshape_lamp_glow",
+  "textures": {
+    "all": "ebr:block/ceiling_lamp",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/ceiling_lamp",
+    "1": "ebr:block/ceiling_lamp_base"
+  },
+  "render_type": "solid"
+}

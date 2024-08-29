@@ -6,6 +6,7 @@ import woowz.ebrn.init.EbrModMobEffects;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.network.chat.Component;
 import net.minecraft.commands.arguments.EntityArgument;
 import net.minecraft.commands.CommandSourceStack;
@@ -61,6 +62,18 @@ public class FullUpPlayerValuesProcedure {
 						if (entityiterator instanceof LivingEntity _entity)
 							_entity.removeEffect(EbrModMobEffects.BROKEN_LEG.get());
 					}
+					if (entityiterator instanceof LivingEntity _livEnt7 && _livEnt7.hasEffect(MobEffects.MOVEMENT_SLOWDOWN)) {
+						if (entityiterator instanceof LivingEntity _entity)
+							_entity.removeEffect(MobEffects.MOVEMENT_SLOWDOWN);
+					}
+					if (entityiterator instanceof LivingEntity _livEnt9 && _livEnt9.hasEffect(EbrModMobEffects.BLURRED_EYES.get())) {
+						if (entityiterator instanceof LivingEntity _entity)
+							_entity.removeEffect(EbrModMobEffects.BLURRED_EYES.get());
+					}
+					if (entityiterator instanceof LivingEntity _livEnt11 && _livEnt11.hasEffect(EbrModMobEffects.SHAKING.get())) {
+						if (entityiterator instanceof LivingEntity _entity)
+							_entity.removeEffect(EbrModMobEffects.SHAKING.get());
+					}
 					{
 						boolean _setval = false;
 						entity.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
@@ -103,6 +116,14 @@ public class FullUpPlayerValuesProcedure {
 							capability.syncPlayerVariables(entityiterator);
 						});
 					}
+					{
+						double _setval = 0;
+						entityiterator.getCapability(EbrModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+							capability.pain_level = _setval;
+							capability.syncPlayerVariables(entityiterator);
+						});
+					}
+					entity.setSecondsOnFire(0);
 					if (entityiterator instanceof LivingEntity _entity)
 						_entity.setHealth(entityiterator instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1);
 				} else {

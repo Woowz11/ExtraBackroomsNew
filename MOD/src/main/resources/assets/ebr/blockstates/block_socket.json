@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ebr:block/block_socket"
+    },
+    "facing=east": {
+      "model": "ebr:block/block_socket",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ebr:block/block_socket",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ebr:block/block_socket",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "ebr:block/block_socket",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "ebr:block/block_socket",
+      "x": 90
+    }
+  }
+}

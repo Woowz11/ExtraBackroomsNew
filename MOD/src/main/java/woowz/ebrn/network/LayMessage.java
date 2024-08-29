@@ -52,7 +52,7 @@ public class LayMessage {
 			return;
 		if (type == 0) {
 
-			PressLayKeyProcedure.execute(entity);
+			PressLayKeyProcedure.execute(world, x, y, z, entity);
 		}
 	}
 

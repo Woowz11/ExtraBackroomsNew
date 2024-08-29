@@ -66,10 +66,10 @@ public class BlockMetalRailing1Block extends Block implements SimpleWaterloggedB
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return switch (state.getValue(FACING)) {
-			default -> box(0, 0, 15, 16, 16, 16);
-			case NORTH -> box(0, 0, 0, 16, 16, 1);
-			case EAST -> box(15, 0, 0, 16, 16, 16);
-			case WEST -> box(0, 0, 0, 1, 16, 16);
+			default -> box(0, 8, 15, 16, 16, 16);
+			case NORTH -> box(0, 8, 0, 16, 16, 1);
+			case EAST -> box(15, 8, 0, 16, 16, 16);
+			case WEST -> box(0, 8, 0, 1, 16, 16);
 		};
 	}
 
