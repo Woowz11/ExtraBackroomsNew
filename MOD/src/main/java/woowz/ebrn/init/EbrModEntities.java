@@ -9,6 +9,7 @@ import woowz.ebrn.entity.RatEntity;
 import woowz.ebrn.entity.ProjectileRockEntity;
 import woowz.ebrn.entity.PhenomenEntity;
 import woowz.ebrn.entity.HowlerEntity;
+import woowz.ebrn.entity.HowlerCrawlEntity;
 import woowz.ebrn.entity.FlyEntity;
 import woowz.ebrn.entity.CockroachEntity;
 import woowz.ebrn.entity.CentipedeEntity;
@@ -49,12 +50,14 @@ public class EbrModEntities {
 			EntityType.Builder.<RatEntity>of(RatEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(RatEntity::new)
 
 					.sized(0.3f, 0.3f));
-	public static final RegistryObject<EntityType<HowlerEntity>> HOWLER = register("howler",
-			EntityType.Builder.<HowlerEntity>of(HowlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(HowlerEntity::new).fireImmune().sized(0.8f, 2.4f));
 	public static final RegistryObject<EntityType<PhenomenEntity>> PHENOMEN = register("phenomen",
 			EntityType.Builder.<PhenomenEntity>of(PhenomenEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(128).setUpdateInterval(3).setCustomClientFactory(PhenomenEntity::new).fireImmune().sized(0.6f, 3.5f));
 	public static final RegistryObject<EntityType<ProjectileRockEntity>> PROJECTILE_ROCK = register("projectile_projectile_rock",
 			EntityType.Builder.<ProjectileRockEntity>of(ProjectileRockEntity::new, MobCategory.MISC).setCustomClientFactory(ProjectileRockEntity::new).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
+	public static final RegistryObject<EntityType<HowlerEntity>> HOWLER = register("howler",
+			EntityType.Builder.<HowlerEntity>of(HowlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(HowlerEntity::new).fireImmune().sized(0.8f, 1.9f));
+	public static final RegistryObject<EntityType<HowlerCrawlEntity>> HOWLER_CRAWL = register("howler_crawl", EntityType.Builder.<HowlerCrawlEntity>of(HowlerCrawlEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true)
+			.setTrackingRange(64).setUpdateInterval(3).setCustomClientFactory(HowlerCrawlEntity::new).fireImmune().sized(0.8f, 1.9f));
 
 	private static <T extends Entity> RegistryObject<EntityType<T>> register(String registryname, EntityType.Builder<T> entityTypeBuilder) {
 		return REGISTRY.register(registryname, () -> (EntityType<T>) entityTypeBuilder.build(registryname));
@@ -68,8 +71,9 @@ public class EbrModEntities {
 			CentipedeEntity.init();
 			FlyEntity.init();
 			RatEntity.init();
-			HowlerEntity.init();
 			PhenomenEntity.init();
+			HowlerEntity.init();
+			HowlerCrawlEntity.init();
 		});
 	}
 
@@ -80,7 +84,8 @@ public class EbrModEntities {
 		event.put(CENTIPEDE.get(), CentipedeEntity.createAttributes().build());
 		event.put(FLY.get(), FlyEntity.createAttributes().build());
 		event.put(RAT.get(), RatEntity.createAttributes().build());
-		event.put(HOWLER.get(), HowlerEntity.createAttributes().build());
 		event.put(PHENOMEN.get(), PhenomenEntity.createAttributes().build());
+		event.put(HOWLER.get(), HowlerEntity.createAttributes().build());
+		event.put(HOWLER_CRAWL.get(), HowlerCrawlEntity.createAttributes().build());
 	}
 }

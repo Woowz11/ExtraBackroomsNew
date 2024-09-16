@@ -12,8 +12,8 @@ public class GeneratorCeilingLampProcedure {
 		BlockState on = Blocks.AIR.defaultBlockState();
 		BlockState off = Blocks.AIR.defaultBlockState();
 		if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == EbrModBlocks.BLOCK_CEILING_LAMP_GENERATOR.get()) {
-			if (Math.random() > 0.85) {
-				if (Math.random() > 0.5) {
+			if (RandomProcedure.execute() > 0.95) {
+				if (RandomProcedure.execute() > 0.5) {
 					on = EbrModBlocks.BLOCK_CEILING_LAMP_GLITCHING.get().defaultBlockState();
 				} else {
 					on = EbrModBlocks.BLOCK_CEILING_LAMP_GLITCHING_OFF.get().defaultBlockState();
@@ -26,9 +26,9 @@ public class GeneratorCeilingLampProcedure {
 			on = EbrModBlocks.BLOCK_CEILING_LAMP_OFF.get().defaultBlockState();
 			off = EbrModBlocks.BLOCK_CEILING_LAMP.get().defaultBlockState();
 		}
-		if (Math.random() < 0.9) {
+		if (RandomProcedure.execute() > 0.05) {
 			world.setBlock(BlockPos.containing(x, y, z), on, 3);
-		} else if (Math.random() > 0.025) {
+		} else {
 			world.setBlock(BlockPos.containing(x, y, z), off, 3);
 		}
 		if ((world.getBlockState(BlockPos.containing(x, y + 1, z))).getBlock() == Blocks.AIR) {

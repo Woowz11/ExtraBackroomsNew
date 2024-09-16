@@ -391,6 +391,7 @@ import woowz.ebrn.block.BlockPipesCornerBlock;
 import woowz.ebrn.block.BlockPipesBlock;
 import woowz.ebrn.block.BlockPipeBlock;
 import woowz.ebrn.block.BlockPipeAngleBlock;
+import woowz.ebrn.block.BlockPipe9Block;
 import woowz.ebrn.block.BlockPipe8ValveBlock;
 import woowz.ebrn.block.BlockPipe8Block;
 import woowz.ebrn.block.BlockPipe7Block;
@@ -1398,4 +1399,5 @@ public class EbrModBlocks {
 	public static final RegistryObject<Block> BLOCK_DOOR_3_OPEN = REGISTRY.register("block_door_3_open", () -> new BlockDoor3OpenBlock());
 	public static final RegistryObject<Block> BLOCK_DOOR_3_MIRRORED_OPEN = REGISTRY.register("block_door_3_mirrored_open", () -> new BlockDoor3MirroredOpenBlock());
 	public static final RegistryObject<Block> BLOCK_TRAPDOOR_OPEN = REGISTRY.register("block_trapdoor_open", () -> new BlockTrapdoorOpenBlock());
+	public static final RegistryObject<Block> BLOCK_PIPE_9 = REGISTRY.register("block_pipe_9", () -> new BlockPipe9Block());
 }

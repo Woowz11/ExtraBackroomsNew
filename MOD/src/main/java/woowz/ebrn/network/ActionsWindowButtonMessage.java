@@ -6,7 +6,6 @@ import woowz.ebrn.procedures.StandUpProcedure;
 import woowz.ebrn.procedures.PressSitKeyProcedure;
 import woowz.ebrn.procedures.PressLayKeyProcedure;
 import woowz.ebrn.procedures.OpenNutritionalWindowProcedureProcedure;
-import woowz.ebrn.procedures.OpenCraftingWindowProcedureProcedure;
 import woowz.ebrn.EbrMod;
 
 import net.minecraftforge.network.NetworkEvent;
@@ -79,10 +78,6 @@ public class ActionsWindowButtonMessage {
 			StandUpProcedure.execute(entity);
 		}
 		if (buttonID == 8) {
-
-			OpenCraftingWindowProcedureProcedure.execute(world, x, y, z, entity);
-		}
-		if (buttonID == 9) {
 
 			OpenNutritionalWindowProcedureProcedure.execute(world, x, y, z, entity);
 		}

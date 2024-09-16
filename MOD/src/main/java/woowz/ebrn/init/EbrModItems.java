@@ -857,7 +857,6 @@ public class EbrModItems {
 	public static final RegistryObject<Item> CENTIPEDE_SPAWN_EGG = REGISTRY.register("centipede_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.CENTIPEDE, -12045785, -1261694, new Item.Properties()));
 	public static final RegistryObject<Item> FLY_SPAWN_EGG = REGISTRY.register("fly_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.FLY, -16777216, -3355444, new Item.Properties()));
 	public static final RegistryObject<Item> RAT_SPAWN_EGG = REGISTRY.register("rat_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.RAT, -10267065, -3759208, new Item.Properties()));
-	public static final RegistryObject<Item> HOWLER_SPAWN_EGG = REGISTRY.register("howler_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.HOWLER, -1, -16777216, new Item.Properties()));
 	public static final RegistryObject<Item> PHENOMEN_SPAWN_EGG = REGISTRY.register("phenomen_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.PHENOMEN, -1, -10276815, new Item.Properties()));
 	public static final RegistryObject<Item> BLOCK_CEILING_LAMP_GLITCHING_OFF = block(EbrModBlocks.BLOCK_CEILING_LAMP_GLITCHING_OFF);
 	public static final RegistryObject<Item> BLOCK_DOOR_OPEN = block(EbrModBlocks.BLOCK_DOOR_OPEN);
@@ -869,6 +868,9 @@ public class EbrModItems {
 	public static final RegistryObject<Item> BLOCK_DOOR_3_OPEN = block(EbrModBlocks.BLOCK_DOOR_3_OPEN);
 	public static final RegistryObject<Item> BLOCK_DOOR_3_MIRRORED_OPEN = block(EbrModBlocks.BLOCK_DOOR_3_MIRRORED_OPEN);
 	public static final RegistryObject<Item> BLOCK_TRAPDOOR_OPEN = block(EbrModBlocks.BLOCK_TRAPDOOR_OPEN);
+	public static final RegistryObject<Item> BLOCK_PIPE_9 = block(EbrModBlocks.BLOCK_PIPE_9);
+	public static final RegistryObject<Item> HOWLER_SPAWN_EGG = REGISTRY.register("howler_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.HOWLER, -1, -16777216, new Item.Properties()));
+	public static final RegistryObject<Item> HOWLER_CRAWL_SPAWN_EGG = REGISTRY.register("howler_crawl_spawn_egg", () -> new ForgeSpawnEggItem(EbrModEntities.HOWLER_CRAWL, -1, -16777216, new Item.Properties()));
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));

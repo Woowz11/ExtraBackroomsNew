@@ -1,8 +1,9 @@
 {
-  "parent": "block/cube_all",
+  "parent": "ebr:custom/model2_scaffolding",
   "textures": {
     "all": "ebr:block/scaffolding",
-    "particle": "ebr:block/invisible"
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/scaffolding"
   },
   "render_type": "cutout"
 }

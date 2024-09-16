@@ -1,10 +1,11 @@
 Mcreator 2023.4.52316
 
-Item Tooltips        [?] - https://mcreator.net/plugin/92306/item-tooltips
-World Renderer       [1.4.6] - https://mcreator.net/plugin/93491/custom-fog-plugin-forge-1182-1192
-Shaders Utils        [1.4.1] - https://mcreator.net/plugin/99849/shaders-utils
-VectorUtils          [1.5.1] - https://mcreator.net/plugin/95370/vector-utils-100-forge-1165-1182-1192-fabric-1165
-Procedures Plus+     [1.4] - https://mcreator.net/plugin/95170/procedures-plus-forge-1165-1182-1192
-Player Poses         [1.4] - https://mcreator.net/plugin/105286/player-poses
-Snails Plugin        [1.5.0] - https://mcreator.net/plugin/103400/snails-plugin-1201
-Forge Mixins Support [1.2] - https://mcreator.net/plugin/104607/forge-mixins-support
+Item Tooltips           [?    ] - https://mcreator.net/plugin/92306/item-tooltips
+World Renderer          [1.4.6] - https://mcreator.net/plugin/93491/custom-fog-plugin-forge-1182-1192
+Shaders Utils           [1.4.1] - https://mcreator.net/plugin/99849/shaders-utils
+VectorUtils             [1.5.1] - https://mcreator.net/plugin/95370/vector-utils-100-forge-1165-1182-1192-fabric-1165
+Procedures Plus+        [1.4  ] - https://mcreator.net/plugin/95170/procedures-plus-forge-1165-1182-1192
+Player Poses            [1.4  ] - https://mcreator.net/plugin/105286/player-poses
+Snails Plugin           [1.5.0] - https://mcreator.net/plugin/103400/snails-plugin-1201
+Forge Mixins Support    [1.2  ] - https://mcreator.net/plugin/104607/forge-mixins-support
+Nerdy's GeckoLib Plugin [5.6.6] - https://mcreator.net/plugin/91484/nerdys-geckolib-plugin-forge-1182-1192

@@ -582,6 +582,7 @@ public class EbrModTabs {
 					tabData.accept(EbrModBlocks.BLOCK_MINECRAFT_COBBLESTONE_MOSSY.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_MINECRAFT_OBSIDIAN.get().asItem());
 					tabData.accept(EbrModBlocks.BLOCK_SKYBOX.get().asItem());
+					tabData.accept(EbrModBlocks.BLOCK_PIPE_9.get().asItem());
 				}).withSearchBar());
 		event.registerCreativeModeTab(new ResourceLocation("ebr", "ebr_category_items"),
 				builder -> builder.title(Component.translatable("item_group.ebr.ebr_category_items")).icon(() -> new ItemStack(EbrModItems.ITEM_KNIFE.get())).displayItems((parameters, tabData) -> {
@@ -793,8 +794,9 @@ public class EbrModTabs {
 					tabData.accept(EbrModItems.CENTIPEDE_SPAWN_EGG.get());
 					tabData.accept(EbrModItems.FLY_SPAWN_EGG.get());
 					tabData.accept(EbrModItems.RAT_SPAWN_EGG.get());
-					tabData.accept(EbrModItems.HOWLER_SPAWN_EGG.get());
 					tabData.accept(EbrModItems.PHENOMEN_SPAWN_EGG.get());
+					tabData.accept(EbrModItems.HOWLER_SPAWN_EGG.get());
+					tabData.accept(EbrModItems.HOWLER_CRAWL_SPAWN_EGG.get());
 				}).withSearchBar());
 	}
 }

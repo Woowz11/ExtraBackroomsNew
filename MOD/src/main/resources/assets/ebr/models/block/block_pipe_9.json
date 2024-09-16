@@ -1,0 +1,9 @@
+{
+  "parent": "ebr:custom/model2_pipes",
+  "textures": {
+    "all": "ebr:block/pipes2",
+    "particle": "ebr:block/invisible",
+    "0": "ebr:block/pipes2"
+  },
+  "render_type": "cutout"
+}

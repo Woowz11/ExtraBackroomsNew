@@ -30,7 +30,6 @@ public class ActionsWindowScreen extends AbstractContainerScreen<ActionsWindowMe
 	Button button_kriknut;
 	Button button_pomolitsia;
 	Button button_vstat;
-	Button button_kraftit;
 	Button button_sostoianiie;
 
 	public ActionsWindowScreen(ActionsWindowMenu container, Inventory inventory, Component text) {
@@ -138,20 +137,12 @@ public class ActionsWindowScreen extends AbstractContainerScreen<ActionsWindowMe
 		}).bounds(this.leftPos + 7, this.topPos + 15, 56, 20).build();
 		guistate.put("button:button_vstat", button_vstat);
 		this.addRenderableWidget(button_vstat);
-		button_kraftit = Button.builder(Component.translatable("gui.ebr.actions_window.button_kraftit"), e -> {
+		button_sostoianiie = Button.builder(Component.translatable("gui.ebr.actions_window.button_sostoianiie"), e -> {
 			if (true) {
 				EbrMod.PACKET_HANDLER.sendToServer(new ActionsWindowButtonMessage(8, x, y, z));
 				ActionsWindowButtonMessage.handleButtonAction(entity, 8, x, y, z);
 			}
-		}).bounds(this.leftPos + 39, this.topPos + 83, 67, 20).build();
-		guistate.put("button:button_kraftit", button_kraftit);
-		this.addRenderableWidget(button_kraftit);
-		button_sostoianiie = Button.builder(Component.translatable("gui.ebr.actions_window.button_sostoianiie"), e -> {
-			if (true) {
-				EbrMod.PACKET_HANDLER.sendToServer(new ActionsWindowButtonMessage(9, x, y, z));
-				ActionsWindowButtonMessage.handleButtonAction(entity, 9, x, y, z);
-			}
-		}).bounds(this.leftPos + 129, this.topPos + 83, 72, 20).build();
+		}).bounds(this.leftPos + 88, this.topPos + 83, 72, 20).build();
 		guistate.put("button:button_sostoianiie", button_sostoianiie);
 		this.addRenderableWidget(button_sostoianiie);
 	}
